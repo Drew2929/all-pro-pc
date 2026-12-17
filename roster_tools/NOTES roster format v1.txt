@@ -1,0 +1,11 @@
+APF 2K8 Roster.ROS format notes (v1, Nov 5 2026)
+- Big-endian. Strings: UTF-16BE, null-terminated, pool 0x1F5738..0x2302FE; free zero space 0x230300..0x258000 (~160 KB).
+- Pointers are self-relative: target = field_address + value - 1.
+- Players: 2251 records x 332 bytes from offset 882. +118 last name ptr, +122 first name ptr, +3 = height (inches).
+  Bytes +174..+303 look like face/body sliders (centered 0x7F). Ratings not found yet (probably bit-packed around +128..+166).
+- Teams: records x 384 bytes from 753745. +207 team name, +211 city code, +215 id. 24 league teams (0-23),
+  slots 24-31 ONLN, 32-33 Americans/Villains, 34-39 USER slots. Stadium name/description strings also in the pool.
+- Uniform colors are NOT in the textures (jerseys/numbers are color masks); still looking for the color table.
+- TESTED in-game: rewriting every first name to "Rexglue" showed up correctly on team select. No checksum problem.
+- Original roster backup: Documents\apf2k8\_backups\00000001-before-roster-test-1642 (restored after test).
+Tool: ros_names_v1.py (export / apply names.csv / testall).

@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFL Prime Time 2027 Franchise</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--panel2:#1c2330;--line:#2a3340;--text:#e6edf3;--dim:#8b98a8;--acc:#e8b84a;--win:#3fb950;--loss:#f0545c;--blue:#4c9be8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 "Segoe UI",system-ui,sans-serif}
+header{display:flex;align-items:center;gap:18px;padding:14px 22px;background:linear-gradient(90deg,#1a2230,#11161e);border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{margin:0;font-size:20px;letter-spacing:.5px}
+header .rec{font-size:28px;font-weight:700;color:var(--acc)}
+header .meta{color:var(--dim)}
+nav{display:flex;gap:4px;padding:8px 16px;background:var(--panel);border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav button{background:none;border:0;color:var(--dim);padding:8px 14px;border-radius:6px;font:inherit;cursor:pointer}
+nav button.on,nav button:hover{background:var(--panel2);color:var(--text)}
+main{padding:20px 22px;max-width:1200px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:16px}
+.card h2{margin:0 0 12px;font-size:16px;color:var(--acc);text-transform:uppercase;letter-spacing:1px}
+.row{display:flex;gap:16px;flex-wrap:wrap}
+.row>.card{flex:1;min-width:300px}
+.btn{background:var(--acc);color:#111;border:0;border-radius:6px;padding:9px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer;margin:4px 6px 4px 0}
+.btn.sec{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.btn:disabled{opacity:.4;cursor:default}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--dim);font-weight:600;font-size:12px;text-transform:uppercase}
+tr.me td{background:#2a2410}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.matchup{display:flex;align-items:center;gap:18px;font-size:22px;font-weight:700;margin:6px 0 12px}
+.matchup .at{color:var(--dim);font-size:16px}
+input[type=number]{width:70px;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:7px;font:inherit}
+select{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:7px;font:inherit;max-width:100%}
+.w{color:var(--win)} .l{color:var(--loss)} .dim{color:var(--dim)}
+.msg{padding:10px 14px;border-radius:8px;background:var(--panel2);border-left:4px solid var(--acc);margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.team{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px;cursor:pointer}
+.team:hover{border-color:var(--acc)}
+.ovr{display:inline-block;min-width:34px;text-align:center;border-radius:5px;padding:1px 6px;font-weight:700}
+.scroll{overflow-x:auto}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header id="hdr"><h1>NFL PRIME TIME 2027 FRANCHISE</h1></header>
+<nav id="nav"></nav>
+<main id="main">Loading…</main>
+<script>
+const $ = s => document.querySelector(s);
+let S = null, page = 'game', flash = '';
+async function api(path, body){
+  const r = await fetch(path, body===undefined ? {} : {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+  const j = await r.json(); if(!r.ok) throw new Error(j.error||r.status); return j;
+}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ovrColor = o => o>=90?'#3fb950':o>=80?'#7ee787':o>=70?'#e8b84a':o>=60?'#d29922':'#8b98a8';
+const ovr = o => `<span class="ovr" style="background:${ovrColor(o)}22;color:${ovrColor(o)}">${o}</span>`;
+function tn(t){ return S && S.names ? S.names[t] : t; }
+async function load(){ try{ S = await api('/api/state'); render(); }catch(e){ $('#main').innerHTML = `<div class="msg">${esc(e.message)}</div>`; } }
+function setFlash(m){ flash = m; }
+async function act(path, body, after){
+  try{ const r = await api(path, body); if(r.new!==undefined) S = r; else if(after) await after(r); else await load(); }
+  catch(e){ setFlash('⚠ ' + e.message); }
+  render();
+}
+function header(){
+  if(!S || S.new){ $('#hdr').innerHTML = '<h1>NFL PRIME TIME 2027 FRANCHISE</h1><span class="meta">Pick your team to start</span>'; $('#nav').innerHTML=''; return; }
+  $('#hdr').innerHTML = `<h1>${esc(S.name)}</h1><span class="rec">${S.record}</span><span class="meta">${S.season} season · ${S.week_label}</span>`;
+  const pages = [['game','Game Season'],['home','This Week'],['schedule','Schedule'],['standings','Standings'],['playoffs','Playoffs'],['stats','Stats'],['roster','Rosters'],['trade','Trades'],['fa','Free Agents'],['power','Power Rankings'],['offseason','Offseason'],['log','History']];
+  $('#nav').innerHTML = pages.map(([k,l]) => `<button class="${page===k?'on':''}" onclick="go('${k}')">${l}</button>`).join('');
+}
+function go(p){ page = p; flash=''; render(); }
+async function render(){
+  header();
+  const m = $('#main');
+  if(!S) return;
+  const f = flash ? `<div class="msg">${esc(flash)}</div>` : '';
+  if(S.new){
+    m.innerHTML = `<div class="card"><h2>Choose your team</h2><p class="dim">Team strength comes from the real ratings in your game roster.</p><div class="grid">${
+      S.teams.map(t => `<div class="team" onclick="startTeam('${t.ab}')"><b>${esc(t.name)}</b><br><span class="dim">${t.div} · strength ${t.strength}</span></div>`).join('')}</div></div>`;
+    return;
+  }
+  const fn = {game, home, schedule, standings, playoffs, stats, roster, trade, fa, power, offseason, log}[page];
+  m.innerHTML = f + await fn();
+}
+async function startTeam(t){ if(confirm('Start a franchise with the ' + t + '?')) await act('/api/new', {team:t}); }
+function gameRow(g){
+  const done = g.hs !== null;
+  const hw = done && g.hs > g.as_, aw = done && g.as_ > g.hs;
+  const mine = S.team===g.h || S.team===g.a;
+  const k = (g.week!==undefined?g.week:S.week)+':'+g.h+':'+g.a;
+  return `<tr class="${mine?'me':''}"><td>${esc(tn(g.a))}</td><td class="num ${aw?'w':''}">${done?g.as_:''}</td><td class="dim">@</td><td>${esc(tn(g.h))}</td><td class="num ${hw?'w':''}">${done?g.hs:''}</td><td>${done?`<a href="#" onclick="showBox('${k}');return false" class="dim">box</a>`:''}</td></tr>`;
+}
+async function home(){
+  if(S.phase==='offseason'){
+    return `<div class="card"><h2>Season over</h2><p>${S.champion?esc(tn(S.champion))+' won the Super Bowl.':''}</p><button class="btn" onclick="go('offseason')">Go to the offseason</button></div>`;
+  }
+  let my = '';
+  if(S.mine){
+    const [h,a] = S.mine;
+    const g = S.games.find(x => x.h===h && x.a===a);
+    const done = g && g.hs !== null;
+    my = `<div class="card"><h2>Your game · ${S.week_label}</h2>
+      <div class="matchup"><span>${esc(tn(a))}</span><span class="at">at</span><span>${esc(tn(h))}</span></div>
+      ${done ? `<p>Final: ${esc(a)} ${g.as_} – ${esc(h)} ${g.hs}</p>` : `
+      <p class="dim">1) Launch the game, play this matchup in Exhibition (${esc(tn(h))} at home). 2) Type the final score and press Submit.</p>
+      <button class="btn" onclick="act('/api/play',{},r=>setFlash(r.msg))">▶ Play in APF 2K8</button>
+      <div style="margin:12px 0">${esc(a)} <input id="as" type="number" min="0" max="99"> &nbsp; ${esc(h)} <input id="hs" type="number" min="0" max="99">
+      <button class="btn" onclick="submitScore()">Submit score</button></div>
+      <button class="btn sec" onclick="act('/api/sim',{mine:true})">Sim my game</button>`}
+    </div>`;
+  } else {
+    my = `<div class="card"><h2>${S.week_label}</h2><p>${S.phase==='playoffs' ? 'Your season is over — watch the rest of the playoffs.' : 'Bye week.'}</p>
+      <button class="btn" onclick="act('/api/sim',{})">Sim this week</button></div>`;
+  }
+  const others = `<div class="card"><h2>${S.week_label} scoreboard</h2><table>${S.games.map(gameRow).join('')}</table>
+      <div style="margin-top:10px"><button class="btn sec" onclick="act('/api/sim',{})">Sim the other games</button>
+      ${S.phase==='regular'?`<button class="btn sec" onclick="if(confirm('Sim every game (yours too) to the end of the regular season?'))act('/api/simto',{until:'regular',mine:true})">Sim to playoffs</button>`:''}
+      <button class="btn sec" onclick="if(confirm('Sim everything (yours too) to the end of the season?'))act('/api/simto',{until:'all',mine:true})">Sim to end of season</button></div></div>`;
+  return `<div class="row">${my}${others}</div>`;
+}
+async function submitScore(){
+  const hs = $('#hs').value, as = $('#as').value;
+  if(hs==='' || as===''){ setFlash('Type both scores first.'); return render(); }
+  await act('/api/score', {hs:+hs, as:+as});
+}
+async function schedule(){
+  return `<div class="card"><h2>${S.season} schedule</h2><table><tr><th>Wk</th><th>Opponent</th><th>Result</th></tr>${S.sched.map(g => {
+    if(!g.h) return `<tr><td>${g.week}</td><td class="dim">BYE</td><td></td></tr>`;
+    const home = g.h===S.team, opp = home ? g.a : g.h;
+    let res = '';
+    if(g.hs!==null){ const us = home?g.hs:g.as_, them = home?g.as_:g.hs; res = `<span class="${us>them?'w':us<them?'l':''}">${us>them?'W':us<them?'L':'T'} ${us}-${them}</span>`; }
+    return `<tr class="${g.week-1===S.week&&S.phase==='regular'?'me':''}"><td>${g.week}</td><td>${home?'vs':'@'} ${esc(tn(opp))}</td><td>${res}</td></tr>`;
+  }).join('')}</table></div>`;
+}
+async function standings(){
+  const st = S.standings;
+  const div = d => `<div class="card"><h2>${d}</h2><table><tr><th>Team</th><th class="num">W</th><th class="num">L</th><th class="num">T</th><th class="num">PF</th><th class="num">PA</th><th class="num">Div</th></tr>${
+    S.divs[d].slice().sort((a,b)=>st[b].pct-st[a].pct || (st[b].pf-st[b].pa)-(st[a].pf-st[a].pa)).map(t => { const x = st[t];
+      return `<tr class="${t===S.team?'me':''}"><td>${esc(x.name)}</td><td class="num">${x.w}</td><td class="num">${x.l}</td><td class="num">${x.t}</td><td class="num">${x.pf}</td><td class="num">${x.pa}</td><td class="num">${x.dw}-${x.dl}</td></tr>`; }).join('')}</table></div>`;
+  return ['AFC','NFC'].map(c => `<div class="row">${Object.keys(S.divs).filter(d=>d.startsWith(c)).map(div).join('')}</div>`).join('');
+}
+async function playoffs(){
+  const P = S.playoffs;
+  if(!P) return `<div class="card"><h2>Playoffs</h2><p class="dim">The bracket appears after week 18.</p></div>`;
+  const names = {18:'Wild Card',19:'Divisional',20:'Conference Championships',21:'Super Bowl'};
+  let out = `<div class="row">${['AFC','NFC'].map(c => `<div class="card"><h2>${c} seeds</h2><ol>${P.seeds[c].map(t=>`<li class="${t===S.team?'w':''}">${esc(tn(t))}</li>`).join('')}</ol></div>`).join('')}</div>`;
+  for(const w of [18,19,20,21]){
+    const r = P.rounds[w]; if(!r) continue;
+    out += `<div class="card"><h2>${names[w]}</h2><table>${r.map(([h,a]) => { const res = S.po[w+':'+h+':'+a];
+      return gameRow({h, a, week:w, hs: res ? res[0] : null, as_: res ? res[1] : null}); }).join('')}</table></div>`;
+  }
+  if(S.champion) out = `<div class="msg">🏆 ${esc(tn(S.champion))} won the Super Bowl.</div>` + out;
+  return out;
+}
+
+let statsTab = 'passing', statsTeam = null, statsSeason = null, statsPart = 'regular';
+const STAT_COLS = {
+  passing: [['p_cmp','CMP'],['p_att','ATT'],['p_yds','YDS'],['p_td','TD'],['p_int','INT']],
+  rushing: [['r_att','ATT'],['r_yds','YDS'],['r_td','TD']],
+  receiving: [['rec','REC'],['rc_yds','YDS'],['rc_td','TD']],
+  sacks: [['tkl','TKL'],['sck','SACK'],['ff','FF']],
+  ints: [['tkl','TKL'],['int','INT'],['ff','FF']],
+  tackles: [['tkl','TKL'],['sck','SACK'],['int','INT']],
+  fg: [['fg_m','FGM'],['fg_a','FGA'],['xp_m','XPM'],['xp_a','XPA']]
+};
+const n0 = v => v===undefined?0:v;
+function statTable(rows, cols, withTeam){
+  return `<div class="scroll"><table><tr><th>#</th><th>Player</th><th>Pos</th>${withTeam?'<th>Team</th>':''}<th class="num">GP</th>${cols.map(c=>`<th class="num">${c[1]}</th>`).join('')}</tr>${
+    rows.map((r,i)=>`<tr class="${r.team===S.team?'me':''}"><td>${i+1}</td><td><a href="#" onclick="showCareer('${r.id}','${esc(r.name).replace(/'/g,'')}');return false">${esc(r.name)}</a></td><td>${r.pos}</td>${withTeam?`<td>${r.team||''}</td>`:''}<td class="num">${n0(r.gp)}</td>${cols.map(c=>`<td class="num">${n0(r[c[0]])}</td>`).join('')}</tr>`).join('')}</table></div>`;
+}
+async function stats(){
+  statsSeason = statsSeason || String(S.season);
+  const q = `season=${statsSeason}&part=${statsPart}`;
+  const L = await api('/api/stats?' + q);
+  const tabs = [['passing','Passing'],['rushing','Rushing'],['receiving','Receiving'],['sacks','Sacks'],['ints','Interceptions'],['tackles','Tackles'],['fg','Kicking'],['team','Team stats']];
+  const seasons = (L.seasons.length?L.seasons:[statsSeason]).map(s=>`<option ${s===statsSeason?'selected':''}>${s}</option>`).join('');
+  let out = `<div class="card"><h2>Player stats</h2>
+    <select onchange="statsSeason=this.value;render()">${seasons}</select>
+    <select onchange="statsPart=this.value;render()"><option value="regular" ${statsPart==='regular'?'selected':''}>Regular season</option><option value="playoffs" ${statsPart==='playoffs'?'selected':''}>Playoffs</option></select>
+    <div style="margin:10px 0">${tabs.map(([k,l])=>`<button class="btn sec" style="${statsTab===k?'border-color:var(--acc);color:var(--acc)':''}" onclick="statsTab='${k}';render()">${l}</button>`).join('')}</div>`;
+  if(statsTab==='team'){
+    statsTeam = statsTeam || S.team;
+    const T = await api(`/api/stats?${q}&team=${statsTeam}`);
+    const opts = Object.keys(S.names).sort().map(t => `<option value="${t}" ${t===statsTeam?'selected':''}>${esc(S.names[t])}</option>`).join('');
+    const groups = [['Passing', r=>r.p_att, STAT_COLS.passing],['Rushing', r=>r.r_att, STAT_COLS.rushing],['Receiving', r=>r.rec, STAT_COLS.receiving],['Defense', r=>r.tkl!==undefined, STAT_COLS.tackles],['Kicking', r=>r.fg_a, STAT_COLS.fg]];
+    out += `<select onchange="statsTeam=this.value;render()">${opts}</select>`;
+    for(const [name, f, cols] of groups){ const rows = T.rows.filter(f); if(rows.length) out += `<h2 style="margin-top:14px">${name}</h2>` + statTable(rows, cols, false); }
+    out += '</div>';
+  } else {
+    const rows = L.leaders[statsTab] || [];
+    out += rows.length ? statTable(rows, STAT_COLS[statsTab], true) : '<p class="dim">No games played yet this season.</p>';
+    out += '</div>';
+    if(L.awards && statsPart==='regular'){
+      const A = L.awards; const row = (l,a)=> a?`<tr><td>${l}</td><td>${esc(a.name)}</td><td>${a.pos}</td><td>${a.team}</td><td class="dim">${esc(a.line)}</td></tr>`:'';
+      out += `<div class="card"><h2>Awards race</h2><table>${row('MVP',A.mvp)}${row('Offensive Player of the Year',A.opoy)}${row('Defensive Player of the Year',A.dpoy)}${row('Offensive Rookie of the Year',A.oroy)}${row('Defensive Rookie of the Year',A.droy)}</table><p class="dim">Standings after the regular season decide the winners; this is where it stands now.</p></div>`;
+    }
+  }
+  return out;
+}
+async function showBox(k){
+  const B = await api('/api/box?k=' + encodeURIComponent(k));
+  const [w,h,a] = k.split(':');
+  const line = r => r.p_att ? `${r.p_cmp}/${r.p_att}, ${r.p_yds} yds, ${r.p_td} TD, ${r.p_int} INT` : r.r_att>(r.rec||0) ? `${r.r_att} car, ${r.r_yds} yds, ${r.r_td} TD` : r.rec ? `${r.rec} rec, ${r.rc_yds} yds, ${r.rc_td} TD` : r.fg_a!==undefined ? `FG ${r.fg_m}/${r.fg_a}, XP ${r.xp_m}/${r.xp_a}` : r.punts ? `${r.punts} punts` : `${n0(r.tkl)} tkl, ${n0(r.sck)} sck, ${n0(r.int)} INT`;
+  setFlash('');
+  $('#main').innerHTML = `<div class="card"><h2>Box score · ${esc(tn(a))} at ${esc(tn(h))}</h2><table><tr><th>Player</th><th>Pos</th><th>Line</th></tr>${B.rows.map(r=>`<tr><td>${esc(r.name)}</td><td>${r.pos}</td><td>${line(r)}</td></tr>`).join('')}</table><button class="btn sec" onclick="render()">Back</button></div>`;
+}
+async function showCareer(id, name){
+  const C = await api('/api/career?id=' + id);
+  const cols = [['p_yds','Pass yds'],['p_td','Pass TD'],['p_int','INT'],['r_yds','Rush yds'],['r_td','Rush TD'],['rec','Rec'],['rc_yds','Rec yds'],['rc_td','Rec TD'],['tkl','Tkl'],['sck','Sacks'],['int','Picks']];
+  const used = cols.filter(c => C.rows.some(r => n0(r[c[0]])>0));
+  const tot = {}; for(const r of C.rows) for(const c of used) tot[c[0]] = (tot[c[0]]||0) + n0(r[c[0]]);
+  $('#main').innerHTML = `<div class="card"><h2>${esc(name)} · career</h2><div class="scroll"><table><tr><th>Season</th><th>Team</th><th class="num">GP</th>${used.map(c=>`<th class="num">${c[1]}</th>`).join('')}</tr>${
+    C.rows.map(r=>`<tr><td>${r.season}</td><td>${r.team}</td><td class="num">${n0(r.gp)}</td>${used.map(c=>`<td class="num">${n0(r[c[0]])}</td>`).join('')}</tr>`).join('')}<tr><td><b>Total</b></td><td></td><td class="num">${C.rows.reduce((s,r)=>s+n0(r.gp),0)}</td>${used.map(c=>`<td class="num"><b>${tot[c[0]]}</b></td>`).join('')}</tr></table></div><button class="btn sec" onclick="render()">Back</button></div>`;
+}
+let rosterTeam = null;
+async function roster(){
+  rosterTeam = rosterTeam || S.team;
+  const r = await api('/api/team?t=' + rosterTeam);
+  const keys = ['spd','str','agl','cat','pac','pst','rbk','pbk','tkl','cvr','prs','kpw','kac'];
+  const opts = Object.keys(S.names).sort().map(t => `<option value="${t}" ${t===rosterTeam?'selected':''}>${esc(S.names[t])}</option>`).join('');
+  return `<div class="card"><h2>Roster</h2><select onchange="rosterTeam=this.value;render()">${opts}</select> <span class="dim">Team strength ${r.strength}</span>
+    <div class="scroll"><table><tr><th>#</th><th>Name</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th>${keys.map(k=>`<th class="num" title="${r.labels[k]}">${k.toUpperCase()}</th>`).join('')}</tr>${
+    r.players.map(p => `<tr><td>${p.num}</td><td>${esc(p.name)}</td><td>${p.pos}</td><td class="num">${p.age}</td><td class="num">${ovr(p.ovr)}</td>${keys.map(k=>`<td class="num">${p.r[k]}</td>`).join('')}</tr>`).join('')}</table></div>
+    <p class="dim">Age is estimated from years in the league.</p></div>`;
+}
+let tradeTeam = null;
+async function trade(){
+  const mine = await api('/api/team?t=' + S.team);
+  tradeTeam = tradeTeam || Object.keys(S.names).find(t=>t!==S.team);
+  const theirs = await api('/api/team?t=' + tradeTeam);
+  const pl = ps => ps.slice().sort((a,b)=>b.ovr-a.ovr).map(p => `<option value="${p.id}">${p.pos} ${esc(p.name)} — OVR ${p.ovr}, age ${p.age}</option>`).join('');
+  return `<div class="card"><h2>Propose a trade (one for one)</h2>
+    <p class="dim">The other team accepts when what they get is worth at least what they give (rating, age, QBs count extra). An accepted trade is written straight into your game roster — close APF 2K8 first. A backup is made every time.</p>
+    <div class="row"><div><b>You give</b><br><select id="give">${pl(mine.players)}</select></div>
+    <div><b>Team</b><br><select onchange="tradeTeam=this.value;render()">${Object.keys(S.names).filter(t=>t!==S.team).sort().map(t=>`<option value="${t}" ${t===tradeTeam?'selected':''}>${esc(S.names[t])}</option>`).join('')}</select></div>
+    <div><b>You get</b><br><select id="get">${pl(theirs.players)}</select></div></div>
+    <button class="btn sec" onclick="tradeAsk(true)">Would they accept?</button> <button class="btn" onclick="tradeAsk(false)">Propose trade</button></div>`;
+}
+async function tradeAsk(dry){
+  const body = {give:+$('#give').value, team:tradeTeam, get:+$('#get').value, dry};
+  if(!dry && !confirm('Make this trade? It changes your game roster (backup is made).')) return;
+  await act('/api/trade', body, r => setFlash(r.msg + (r.ok && !dry ? ' Done — it is in your game roster now.' : '')));
+}
+async function fa(){
+  const [list, mine] = await Promise.all([api('/api/fa'), api('/api/team?t=' + S.team)]);
+  const rel = mine.players.slice().sort((a,b)=>a.ovr-b.ovr).map(p => `<option value="${p.id}">${p.pos} ${esc(p.name)} — OVR ${p.ovr}</option>`).join('');
+  return `<div class="card"><h2>Free agents</h2><p class="dim">Rosters are full (42), so signing someone releases one of your players into free agency. Written to your game roster — close APF 2K8 first.</p>
+    <p>Release: <select id="rel">${rel}</select></p>
+    <div class="scroll"><table><tr><th>Name</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th><th></th></tr>${
+    list.map(p => `<tr><td>${esc(p.name)}</td><td>${p.pos}</td><td class="num">${p.age}</td><td class="num">${ovr(p.ovr)}</td><td><button class="btn sec" onclick="sign(${p.id},'${esc(p.name).replace(/'/g,'')}')">Sign</button></td></tr>`).join('')}</table></div></div>`;
+}
+async function sign(id, name){
+  const rel = +$('#rel').value;
+  if(!confirm('Sign ' + name + ' and release the selected player?')) return;
+  await act('/api/sign', {release: rel, fa: id}, r => setFlash(r.msg));
+}
+async function power(){
+  const p = await api('/api/power');
+  return `<div class="card"><h2>Power rankings (roster strength)</h2><table><tr><th>#</th><th>Team</th><th class="num">Strength</th><th class="num">Record</th></tr>${
+    p.map((x,i) => `<tr class="${x.t===S.team?'me':''}"><td>${i+1}</td><td>${esc(x.name)}</td><td class="num">${x.s}</td><td class="num">${S.standings[x.t].w}-${S.standings[x.t].l}</td></tr>`).join('')}</table></div>`;
+}
+async function game(){
+  const gs = S.game_season;
+  let out = `<div class="card"><h2>Play the season in the game</h2>
+   <ol><li>Start the game and play a <b>Season</b> (Season mode) as the ${esc(S.name)}. Play or sim every week and the playoffs.</li>
+   <li>Save the season in the game, then press <b>Import season</b> here: every score, the standings, the champion and every player's real stats come in.</li>
+   <li>Go to <b>Offseason</b>: retirements and the rookie draft, then <b>Finish offseason</b> writes it into the game roster.</li>
+   <li>In the game start a <b>NEW Season</b>. It is now ${S.season + (S.phase==='regular'?0:1)}.</li></ol>
+   <p class="dim">Season save found: ${S.season_file?esc(S.season_file):'none yet'}</p>
+   ${S.phase==='regular' ? `<button class="btn" onclick="if(confirm('Import the finished ${S.season} season from the game save?'))act('/api/import',{},async r=>{await load();setFlash('Imported: '+tn(r.champion)+' won the championship. You went '+r.record+'. '+r.players+' players with stats.');page='stats';})">Import ${S.season} season from the game</button>
+     <button class="btn sec" onclick="act('/api/play',{},r=>setFlash(r.msg))">▶ Start the game</button>` :
+     `<p>The ${S.season} season is in. ${S.champion?esc(tn(S.champion))+' won the championship.':''}</p><button class="btn" onclick="go('offseason')">Go to the offseason</button>`}
+   ${gs?`<p class="dim">Last import: ${esc(gs.imported)} (${gs.games} games)</p>`:''}</div>`;
+  return out;
+}
+async function offseason(){
+  let out = '';
+  const D = S.draft;
+  if(S.phase === 'offseason'){
+    out += `<div class="card"><h2>${S.season} offseason</h2><p>Players age a year (young players improve, veterans decline), older players retire, and the ${S.season+1} draft is held: ${3} rounds, worst record picks first, you pick for the ${esc(S.name)}.</p>
+      <button class="btn" onclick="act('/api/offseason_start',{})">Start the offseason</button></div>`;
+  } else if(S.phase === 'draft' && D){
+    const done = D.current >= D.order.length;
+    const cur = done ? null : D.order[D.current];
+    const mine = cur && cur.team === S.team;
+    const avail = D.prospects.filter(p => !p.drafted_by);
+    const myPicks = D.order.filter(p => p.team===S.team);
+    out += `<div class="card"><h2>${D.year} draft ${done?'· complete':'· round '+cur.round+', pick '+cur.pick}</h2>
+      ${done ? `<p>The draft is over. <b>Close the game</b>, then finish the offseason: aging, retirements and every pick are written into the game roster (backup first).</p>
+        <button class="btn" onclick="if(confirm('Write the offseason into the game roster? Close the game first.'))act('/api/offseason_finish',{},async r=>{await load();setFlash('Done: '+r.report.retired.length+' retired, '+r.report.drafted.length+' rookies drafted. Start a NEW Season in the game.');})">Finish offseason</button>`
+      : mine ? `<p><b>You're on the clock.</b> Pick a player below.</p><button class="btn sec" onclick="act('/api/draft_auto',{})">Auto-pick best for my needs</button>` : ''}
+      <p class="dim">Your picks: ${myPicks.map(p=>'R'+p.round+' #'+p.pick+(p.player!==null?' '+esc(D.prospects.find(x=>x.pid===p.player).name):'')).join(' · ')}</p></div>
+      <div class="row"><div class="card"><h2>Best available</h2><div class="scroll"><table><tr><th>Name</th><th>Pos</th><th>College</th><th class="num">Age</th><th class="num">Grade</th><th></th></tr>${
+        avail.slice(0,60).map(p=>`<tr><td>${esc(p.name)}</td><td>${p.pos}</td><td>${esc(p.college)}</td><td class="num">${p.age}</td><td class="num">${ovr(p.ovr)}</td><td>${mine?`<button class="btn sec" onclick="act('/api/draft_pick',{pid:${p.pid}})">Draft</button>`:''}</td></tr>`).join('')}</table></div></div>
+      <div class="card"><h2>Draft board</h2><div class="scroll"><table><tr><th>Pick</th><th>Team</th><th>Player</th><th>Pos</th><th class="num">Grade</th></tr>${
+        D.order.filter(p=>p.player!==null).slice(-40).reverse().map(p=>{const x=D.prospects.find(q=>q.pid===p.player);return `<tr class="${p.team===S.team?'me':''}"><td>R${p.round} #${p.pick}</td><td>${p.team}</td><td>${esc(x.name)}</td><td>${x.pos}</td><td class="num">${x.ovr}</td></tr>`}).join('')}</table></div></div></div>
+      <div class="card"><h2>Retiring this offseason (${D.retire.length})</h2><p class="dim">${D.retire.map(r=>esc(r.name)+' ('+r.team+' '+r.pos+', '+r.age+')').join(' · ')}</p></div>`;
+  } else {
+    out += `<div class="card"><h2>Offseason</h2><p class="dim">Opens after the championship (import the season from the game, or finish it here).</p></div>`;
+  }
+  const R = S.last_report;
+  if(R){
+    out += `<div class="card"><h2>Last offseason</h2><p><b>Your rookies:</b> ${R.drafted.filter(d=>d.team===S.team).map(d=>esc(d.name)+' ('+d.pos+', R'+d.round+')').join(' · ')||'none'}</p>
+      <p class="dim"><b>Retired:</b> ${R.retired.map(r=>esc(r.name)+' ('+r.team+')').join(' · ')}</p></div>`;
+  }
+  if(S.last_offseason && S.last_offseason.length){
+    out += `<div class="card"><h2>Your players last offseason</h2><table><tr><th>Name</th><th>Pos</th><th class="num">Age</th><th class="num">Before</th><th class="num">After</th></tr>${
+      S.last_offseason.slice().reverse().map(c => `<tr><td>${esc(c.name)}</td><td>${c.pos}</td><td class="num">${c.age}</td><td class="num">${c.before}</td><td class="num ${c.after>c.before?'w':c.after<c.before?'l':''}">${c.after}</td></tr>`).join('')}</table></div>`;
+  }
+  return out;
+}
+async function log(){
+  return `<div class="card"><h2>Franchise history</h2>${S.history.length?`<table><tr><th>Season</th><th>Your record</th><th>Champion</th><th>MVP</th></tr>${S.history.map(h=>`<tr><td>${h.season}</td><td>${h.my_record}</td><td>${esc(tn(h.champion))}</td><td class="dim">${h.awards&&h.awards.mvp?'MVP '+esc(h.awards.mvp.name)+' ('+h.awards.mvp.team+')':''}</td></tr>`).join('')}</table>`:''}
+    <ul>${S.log.slice().reverse().map(l=>`<li>${esc(l)}</li>`).join('')}</ul>
+    <button class="btn sec" onclick="if(confirm('Start a brand new franchise? The current one is kept as a backup file.'))act('/api/reset',{})">New franchise</button></div>`;
+}
+load();
+</script>
+</body>
+</html>
