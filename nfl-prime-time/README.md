@@ -1,12 +1,13 @@
 # NFL Prime Time
 
-**NFL Prime Time was made by drew 2121.** Built on top of a base mod by BTZero.
+**NFL Prime Time was made by drew 2121.**
 
 A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC.
 
 > **Bring your own files.** Nothing here contains the game. You need:
 > 1. your own All-Pro Football 2K8 (Xbox 360) disc files: `default.xex`, `0A`, `0B`, `1A`, `1B`;
-> 2. the base mod: your own download of BTZero's *Legacy Edition* **v0.8.0**. It is not included here either.
+> 2. the base mod: your own download of *Legacy Edition* **v0.8.0**. It is a separate fan mod by another author, which NFL Prime Time is
+>    installed on top of. It is not included here, and its author has no part in NFL Prime Time.
 
 ## The grass
 
@@ -76,7 +77,7 @@ A hobby project, tested on one PC. The installer was checked against a clean v0.
 ## Credits
 
 - NFL Prime Time: drew 2121
-- The base mod, Legacy Edition: BTZero
+- The base mod, Legacy Edition v0.8.0: its own author, not part of this project
 - ReXGlue SDK: Tom Clay, with parts from the Xenia project
 - `files/tools/h7a.c` and the roster knowledge: 2K Football Mod Tools / 2K5 Mod Studio (MIT, see `THIRD_PARTY.txt`)
 - Schedules: nflverse/nfldata
