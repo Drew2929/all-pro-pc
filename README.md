@@ -13,7 +13,7 @@ Fan-made tools for playing **All-Pro Football 2K8** on a Windows PC through a Re
 
 | Folder | What it is |
 |---|---|
-| [`nfl-prime-time/`](nfl-prime-time/README.md) | **NFL Prime Time**: the 2026 NFL mod, with an installer that adds it to your own copy of the base mod and your own game files |
+| [`nfl-prime-time/`](nfl-prime-time/README.md) | **NFL Prime Time** by drew 2121: the 2026 NFL mod, with an installer that adds it to your own copy of the base mod and your own game files |
 | `franchise/` | A franchise mode that runs beside the game: reads your Season save, keeps history, runs the offseason (aging, retirements, a 3-round draft) and writes the result into **your own** roster file |
 | `roster_tools/` | Python scripts that read and edit an APF 2K8 `Roster.ROS` you already have: players, teams, colours, names, appearance |
 | `port/` | The small app shell (settings dialog, crash report) for a ReXGlue port of your own game dump, with its CMake files |
