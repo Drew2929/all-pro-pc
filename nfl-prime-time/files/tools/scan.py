@@ -1,4 +1,4 @@
-# every picture in the game: label in the old build (fnv over 8 bytes) -> label in Legacy Edition (xxh3, seeded)
+# every picture in the game: label in the old build (fnv over 8 bytes) -> label in the base mod (xxh3, seeded)
 import sys,os,struct,ctypes,multiprocessing as mp
 sys.path.insert(0,os.path.expanduser('~/mnt/APF-2K8-Mod-Studio/app/tools'))
 import apf_outer,apf_inner,xxhash

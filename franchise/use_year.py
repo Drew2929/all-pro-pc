@@ -8,7 +8,7 @@ never regenerated, so your real roster is always recoverable.
 Close the game first (it reads the roster at launch).
 """
 import argparse, os, shutil, sys
-import apf_franchise_v3 as B
+import prime_time_franchise_v3 as B
 PROJ=os.path.dirname(os.path.dirname(B.SAVES))
 HIST=os.path.join(PROJ,'bin','rosters-history')
 ACTIVE=B.DEFAULT_ROSTER

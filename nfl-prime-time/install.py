@@ -1,6 +1,6 @@
 """Puts NFL Prime Time into YOUR OWN copy of "All Pro Football 2K8: Legacy Edition - Early Access v0.8.0".
 
-    python install.py "C:\\Games\\APF 2K8 Legacy Edition"
+    python install.py "C:\\Games\\NFL Prime Time"
 
 Options:
     --check       only says whether the folder fits, changes nothing
@@ -8,7 +8,7 @@ Options:
     --video       also use Drew's graphics settings (made for a Radeon RX 9070 XT)
 
 Every file that is changed or replaced is first copied to _before_prime_time in that folder.
-Neither the game nor Legacy Edition is included: changes.json holds only line numbers and Prime Time's own lines.
+Neither the game nor the base mod is included: changes.json holds only line numbers and Prime Time's own lines.
 """
 import argparse, hashlib, json, shutil, sys
 from pathlib import Path
@@ -18,7 +18,7 @@ sha = lambda b: hashlib.sha256(b).hexdigest()
 
 
 def plan(root):
-    """The new contents of Legacy Edition's files, and what does not fit."""
+    """The new contents of the base mod's files, and what does not fit."""
     todo, done, bad = {}, 0, []
     for name, c in json.loads((HERE / 'changes.json').read_text(encoding='utf-8'))['files'].items():
         p = root / name
@@ -69,6 +69,7 @@ def main():
     for p in (HERE.parent / 'franchise').iterdir():
         if p.is_file(): todo[root / 'franchise' / p.name] = p.read_bytes()
     todo[root / 'build_prime_time.ps1'] = (HERE / 'build_prime_time.ps1').read_bytes()
+    todo[root / 'assets' / 'legacy_loading.png'] = (HERE / 'loading.png').read_bytes()  # the name the game looks for
     b = root / 'bin'
     hair = b / 'hair_styles.txt'; have = hair.read_text(encoding='utf-8').splitlines() if hair.is_file() else []
     more = [l for l in (HERE / 'settings' / 'hair_styles.txt').read_text(encoding='utf-8').splitlines() if l and l not in have]

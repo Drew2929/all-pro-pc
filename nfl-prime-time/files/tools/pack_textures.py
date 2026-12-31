@@ -1,4 +1,4 @@
-# his pictures (old labels) -> Legacy Edition pack (new labels, sharp copies get a .hires marker)
+# his pictures (old labels) -> the base mod's pack (new labels, sharp copies get a .hires marker)
 import os,sys,re,multiprocessing as mp
 from PIL import Image
 src,dst,tsv=sys.argv[1:4]; M={}

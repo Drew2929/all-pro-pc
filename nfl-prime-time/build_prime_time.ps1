@@ -1,4 +1,4 @@
-# Builds NFL Prime Time in a Legacy Edition v0.8.0 folder that install.py has been run on.
+# Builds NFL Prime Time in the folder that install.py has been run on.
 #   powershell -ExecutionPolicy Bypass -File build_prime_time.ps1            the game and the launcher
 #   ... -LauncherOnly    only the launcher          ... -Shaders    also compile the ray tracing shaders anew
 param([switch]$LauncherOnly, [switch]$Shaders)
@@ -12,10 +12,13 @@ if ($Shaders) {
   }
 }
 if (-not $LauncherOnly) {
-  # Legacy Edition's own build: checks your game files, finds the tools, recompiles the game on this PC.
+  $game = Join-Path $bin 'NFL Prime Time Game.exe'; $built = Join-Path $bin '2K8 Legacy Edition.exe'   # the name the base build gives it
+  if ((Test-Path $game) -and -not (Test-Path $built)) { Move-Item $game $built }   # so a second build knows it is not the first
+  # The base mod's own build: checks your game files, finds the tools, recompiles the game on this PC.
   & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $root 'source\build.ps1')
-  if ($LASTEXITCODE) { throw 'The game did not build. See build.log.' }
-  Copy-Item -Force (Join-Path $bin '2K8 Legacy Edition.exe') (Join-Path $bin 'NFL Prime Time Game.exe')
+  $failed = $LASTEXITCODE
+  if (Test-Path $built) { Move-Item -Force $built $game }
+  if ($failed) { throw 'The game did not build. See build.log.' }
 }
 $l = Join-Path $root 'launcher'; $f = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319"
 $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"

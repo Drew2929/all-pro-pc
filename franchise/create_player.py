@@ -8,7 +8,7 @@ in-engine capstone we build together.
     python create_player.py --name "My Player" --pos QB --team KC --ovr 70 --num 7 --age 22
 """
 import argparse, os, random, shutil
-import apf_franchise_v3 as B
+import prime_time_franchise_v3 as B
 import historical_rosters as H   # Repack, templates, write_player
 
 PROJ=os.path.dirname(os.path.dirname(B.SAVES)); HIST=os.path.join(PROJ,'bin','rosters-history')

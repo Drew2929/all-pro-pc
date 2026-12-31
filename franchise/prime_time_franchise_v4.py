@@ -14,10 +14,10 @@ Rookies and replacements are written into free-agent records: a drafted rookie t
 the same position, who becomes a free agent. A retired player's team signs the best free agent at his position.
 Every roster keeps the shape the game needs (2 QB, 1 K, 1 P, 5 WR...), no team gets more than 11 star players, and
 every new name is stored INSIDE the roster's string pool (strings outside it crash Season mode).
-usage: python apf_franchise_v4.py [--roster PATH] [--save PATH] [--port 8728] [--no-browser]
+usage: python prime_time_franchise_v4.py [--roster PATH] [--save PATH] [--port 8728] [--no-browser]
 """
 import argparse, datetime, glob, http.server, json, os, random, struct, threading, urllib.parse, webbrowser
-import apf_franchise_v3 as B
+import prime_time_franchise_v3 as B
 import season_reader_v1 as SR
 
 HERE = os.path.dirname(os.path.abspath(__file__))

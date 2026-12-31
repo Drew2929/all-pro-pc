@@ -1,14 +1,14 @@
-"""APF 2K8 Franchise (v3: + player stats, leaders, awards, careers; v2: broadcast ticker text for ReShade) - a season/franchise companion for All-Pro Football 2K8 (ReXGlue PC recomp).
+"""NFL Prime Time Franchise (v3: + player stats, leaders, awards, careers; v2: broadcast ticker text for ReShade) - a season/franchise companion for All-Pro Football 2K8 (ReXGlue PC recomp).
 
 Runs a small local web server (Python standard library only) and opens the franchise screen in your browser.
 - Reads team rosters and player ratings straight from the game's Roster.ROS.
 - NFL schedule (17 games, 18 weeks, real divisions), standings, 14-team playoffs, Super Bowl.
-- Your games: play them in APF 2K8 (button launches the game), then type the final score. Or let the computer sim it.
+- Your games: play them in NFL Prime Time (button launches the game), then type the final score. Or let the computer sim it.
 - Every other game is simulated from the real roster ratings.
 - Trades and free-agent signings swap players between teams IN THE GAME'S ROSTER (backup made first).
 - Offseason: players age, progress or decline; the new ratings are written into the game's roster (backup first).
 Franchise save: Documents\\apf2k8\\franchise\\franchise_v1.json
-usage: python apf_franchise_v3.py [--roster PATH] [--save PATH] [--port 8728] [--no-browser]
+usage: python prime_time_franchise_v3.py [--roster PATH] [--save PATH] [--port 8728] [--no-browser]
 """
 import argparse, datetime, http.server, json, math, os, random, shutil, struct, subprocess, sys, threading, \
     urllib.parse, webbrowser
@@ -901,7 +901,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
             with F.lock:
                 writes_roster = u.path in ('/api/trade', '/api/sign', '/api/offseason')
                 if writes_roster and game_running() and not body.get('dry'):
-                    return self.send(409, {'error': 'Close APF 2K8 first - the game has the roster open.'})
+                    return self.send(409, {'error': 'Close NFL Prime Time first - the game has the roster open.'})
                 if u.path == '/api/new':
                     F.new(body['team']); return self.send(200, F.view())
                 if u.path == '/api/score':
@@ -931,7 +931,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
                     F.write_ticker()
                     if os.name == 'nt' and os.path.exists(PLAY_BAT):
                         subprocess.Popen(['cmd', '/c', 'start', '', PLAY_BAT], cwd=os.path.dirname(PLAY_BAT))
-                        return self.send(200, dict(ok=True, msg='Launching APF 2K8...'))
+                        return self.send(200, dict(ok=True, msg='Launching NFL Prime Time...'))
                     return self.send(200, dict(ok=False, msg='Launch the game yourself: ' + PLAY_BAT))
                 if u.path == '/api/reset':
                     if os.path.exists(F.save_path):
@@ -953,7 +953,7 @@ def main():
     Handler.F = Franchise(a.roster, a.save)
     srv = http.server.ThreadingHTTPServer(('127.0.0.1', a.port), Handler)
     url = f'http://127.0.0.1:{a.port}/'
-    print('APF 2K8 Franchise running at', url)
+    print('NFL Prime Time Franchise running at', url)
     print('Roster:', a.roster); print('Franchise save:', a.save)
     print('Keep this window open while you use the franchise. Close it to quit.')
     if not a.no_browser:

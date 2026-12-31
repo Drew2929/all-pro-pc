@@ -4,8 +4,8 @@ the salary cap. Standalone test runs a FA period off the live roster + a veteran
 the signings, verifying every team stays under the cap.
 """
 import random
-import apf_franchise_v3 as B
-import apf_franchise_v4 as V
+import prime_time_franchise_v3 as B
+import prime_time_franchise_v4 as V
 import contracts as C
 
 STARTERS = {'QB':1,'HB':2,'FB':1,'WR':3,'TE':1,'T':2,'G':2,'C':1,'DE':2,'DT':2,'OLB':2,'ILB':2,'CB':3,'FS':1,'SS':1,'K':1,'P':1}

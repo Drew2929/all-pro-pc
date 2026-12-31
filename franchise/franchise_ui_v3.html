@@ -105,7 +105,7 @@ async function home(){
       <div class="matchup"><span>${esc(tn(a))}</span><span class="at">at</span><span>${esc(tn(h))}</span></div>
       ${done ? `<p>Final: ${esc(a)} ${g.as_} – ${esc(h)} ${g.hs}</p>` : `
       <p class="dim">1) Launch the game, play this matchup in Exhibition (${esc(tn(h))} at home). 2) Type the final score and press Submit.</p>
-      <button class="btn" onclick="act('/api/play',{},r=>setFlash(r.msg))">▶ Play in APF 2K8</button>
+      <button class="btn" onclick="act('/api/play',{},r=>setFlash(r.msg))">▶ Play in NFL Prime Time</button>
       <div style="margin:12px 0">${esc(a)} <input id="as" type="number" min="0" max="99"> &nbsp; ${esc(h)} <input id="hs" type="number" min="0" max="99">
       <button class="btn" onclick="submitScore()">Submit score</button></div>
       <button class="btn sec" onclick="act('/api/sim',{mine:true})">Sim my game</button>`}
@@ -232,7 +232,7 @@ async function trade(){
   const theirs = await api('/api/team?t=' + tradeTeam);
   const pl = ps => ps.slice().sort((a,b)=>b.ovr-a.ovr).map(p => `<option value="${p.id}">${p.pos} ${esc(p.name)} — OVR ${p.ovr}, age ${p.age}</option>`).join('');
   return `<div class="card"><h2>Propose a trade (one for one)</h2>
-    <p class="dim">The other team accepts when what they get is worth at least what they give (rating, age, QBs count extra). An accepted trade is written straight into your game roster — close APF 2K8 first. A backup is made every time.</p>
+    <p class="dim">The other team accepts when what they get is worth at least what they give (rating, age, QBs count extra). An accepted trade is written straight into your game roster — close NFL Prime Time first. A backup is made every time.</p>
     <div class="row"><div><b>You give</b><br><select id="give">${pl(mine.players)}</select></div>
     <div><b>Team</b><br><select onchange="tradeTeam=this.value;render()">${Object.keys(S.names).filter(t=>t!==S.team).sort().map(t=>`<option value="${t}" ${t===tradeTeam?'selected':''}>${esc(S.names[t])}</option>`).join('')}</select></div>
     <div><b>You get</b><br><select id="get">${pl(theirs.players)}</select></div></div>
@@ -246,7 +246,7 @@ async function tradeAsk(dry){
 async function fa(){
   const [list, mine] = await Promise.all([api('/api/fa'), api('/api/team?t=' + S.team)]);
   const rel = mine.players.slice().sort((a,b)=>a.ovr-b.ovr).map(p => `<option value="${p.id}">${p.pos} ${esc(p.name)} — OVR ${p.ovr}</option>`).join('');
-  return `<div class="card"><h2>Free agents</h2><p class="dim">Rosters are full (42), so signing someone releases one of your players into free agency. Written to your game roster — close APF 2K8 first.</p>
+  return `<div class="card"><h2>Free agents</h2><p class="dim">Rosters are full (42), so signing someone releases one of your players into free agency. Written to your game roster — close NFL Prime Time first.</p>
     <p>Release: <select id="rel">${rel}</select></p>
     <div class="scroll"><table><tr><th>Name</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th><th></th></tr>${
     list.map(p => `<tr><td>${esc(p.name)}</td><td>${p.pos}</td><td class="num">${p.age}</td><td class="num">${ovr(p.ovr)}</td><td><button class="btn sec" onclick="sign(${p.id},'${esc(p.name).replace(/'/g,'')}')">Sign</button></td></tr>`).join('')}</table></div></div>`;

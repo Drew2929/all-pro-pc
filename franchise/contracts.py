@@ -4,7 +4,7 @@ from overall, position and age; a cap per team drives free agency and re-signing
 prints the league cap table and sample contracts off the live roster.
 """
 import random
-import apf_franchise_v3 as B
+import prime_time_franchise_v3 as B
 
 CAP = 255.0  # team salary cap, $M (modern NFL ballpark)
 POS_MULT = {'QB':1.35,'DE':1.12,'WR':1.10,'CB':1.10,'T':1.06,'DT':1.00,'OLB':1.00,'ILB':0.90,

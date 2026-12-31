@@ -1,4 +1,4 @@
-# Sliders that NFL Prime Time sets differently from Legacy Edition v0.8.0: name value
+# Sliders that NFL Prime Time sets differently from the base mod: name value
 human_kickoff_power 55.0
 human_punt_power 55.0
 human_kick_accuracy 55.0

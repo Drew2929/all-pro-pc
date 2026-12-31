@@ -1,11 +1,11 @@
 # NFL Prime Time
 
-A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC, built on top of the fan mod
-**All Pro Football 2K8: Legacy Edition v0.8.0** by BTZero.
+A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC, built on top of a fan mod by BTZero
+(the "base mod" below).
 
 > **Bring your own files.** Nothing here contains the game. You need:
 > 1. your own All-Pro Football 2K8 (Xbox 360) disc files: `default.xex`, `0A`, `0B`, `1A`, `1B`;
-> 2. your own download of Legacy Edition **v0.8.0**, from its author. It is not included here either.
+> 2. the base mod: your own download of BTZero's *Legacy Edition* **v0.8.0**. It is not included here either.
 
 ## What it does
 
@@ -20,23 +20,23 @@ A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC, built on top of the
 
 ## Install
 
-1. Extract a fresh Legacy Edition v0.8.0 to a short path such as `C:\Games\APF`.
+1. Extract a fresh copy of the base mod to a short path such as `C:\Games\NFL Prime Time`.
 2. Put your own game files in its `assets` folder.
 3. Install Python 3, then run this from this folder:
 
    ```
-   python install.py "C:\Games\APF"
+   python install.py "C:\Games\NFL Prime Time"
    ```
 
    It checks every file first and changes nothing if the version does not fit. Whatever it replaces is kept in `_before_prime_time`.
    `--check` only looks, `--no-sliders` keeps your sliders, `--video` also uses Drew's graphics settings (made for an RX 9070 XT).
-4. In the Legacy Edition folder, run:
+4. In that same folder, run:
 
    ```
    powershell -ExecutionPolicy Bypass -File build_prime_time.ps1
    ```
 
-   The game is recompiled on your PC from your own `default.xex`. Legacy Edition's readme lists the free build tools this needs.
+   The game is recompiled on your PC from your own `default.xex`. The base mod's readme lists the free build tools this needs.
 5. Start `NFL Prime Time.exe`.
 
 ## What is in this folder
@@ -44,18 +44,19 @@ A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC, built on top of the
 | Path | What it is |
 |---|---|
 | `files/` | Everything written for this mod: source, shaders, menus, art, schedules, launcher, tools |
-| `changes.json` | The edits to Legacy Edition's own files, as line numbers and new lines. None of its original text is in it |
+| `changes.json` | The edits to the base mod's own files, as line numbers and new lines. None of its original text is in it |
 | `settings/` | Sliders, hair styles and graphics settings |
+| `loading.png` | The loading screen |
 | `install.py`, `build_prime_time.ps1` | Put it together on your PC |
 
 ## Not included, and why
 
 - **All-Pro Football 2K8 files**, the built game `.exe`, rosters (`.ROS`) and saves: these are the game or are made from it.
-- **Legacy Edition**: it belongs to its author.
+- **The base mod**: it belongs to its author.
 - **Uniforms, helmets, stadiums, field and snow pictures** made from Madden or 2K files. The scripts that make them from your own games are in `files/tools`; they were written for one PC, so expect to edit paths.
 - **Player face photos and music**: they belong to other people. Put your own MP3s in the `music` folder.
 
-Without those, the game uses Legacy Edition's own looks and roster.
+Without those, the game uses the base mod's own looks and roster.
 
 ## Status
 

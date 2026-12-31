@@ -1,4 +1,4 @@
-# NFL Prime Time changes on top of Legacy Edition's source (run once on a fresh copy)
+# NFL Prime Time changes on top of the base mod's source (run once on a fresh copy)
 import re,sys,os
 S=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','source','src')
 def ed(f,*prs):

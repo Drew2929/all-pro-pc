@@ -7,7 +7,7 @@ usage: python make_roster_v41_star_cap.py <v40.ROS> <out.ROS>"""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'franchise')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'franchise'))
 from ros_players_v1 import Roster, POS
-import apf_franchise_v3 as FR
+import prime_time_franchise_v3 as FR
 src, out = sys.argv[1:3]
 R = Roster(open(src, 'rb').read()); FRR = FR.RosterFile.__new__(FR.RosterFile)
 FRR.d = R.d; FRR.p0 = R.p0; FRR.t0 = R.t0; FRR.np = R.np

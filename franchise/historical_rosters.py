@@ -7,8 +7,8 @@ like a connected history. Writes bin/rosters-history/Roster-<year>.ROS; never to
 roster. A string-pool REPACK reclaims all old name space first so real names fit.
 """
 import argparse, json, os, random, shutil, struct, collections
-import apf_franchise_v3 as B
-import apf_franchise_v4 as V
+import prime_time_franchise_v3 as B
+import prime_time_franchise_v4 as V
 PROJ=os.path.dirname(os.path.dirname(B.SAVES))
 OUT=os.path.join(PROJ,'bin','rosters-history')
 ESPN=os.path.expanduser("~/mnt/AFC/roster.json")
