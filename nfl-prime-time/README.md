@@ -8,13 +8,23 @@ A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC.
 > 1. your own All-Pro Football 2K8 (Xbox 360) disc files: `default.xex`, `0A`, `0B`, `1A`, `1B`;
 > 2. the base mod: your own download of BTZero's *Legacy Edition* **v0.8.0**. It is not included here either.
 
+## The grass
+
+**The standing grass blades are what make this mod.** The field is no longer a flat picture: it is covered in real 3 cm blades,
+and each blade takes the color painted at its root, so the lines, numbers and logos are made of grass too.
+Made for NFL Prime Time by drew 2121.
+
+- On by default, and it works with the ray tracing option off.
+- It needs a graphics card with DirectX ray tracing 1.1, such as a GeForce RTX or a Radeon RX 6000 or newer. On other cards the field stays flat.
+- To turn it off, set `npt_grass = 0` in `bin\video.toml`.
+
 ## What it does
 
 - 2026 teams, head coaches and stadium names, and seasons 2021 to 2026 with 18 weeks and 17 games
 - Season fixes: simulating a week no longer closes the game, Play Game opens the right matchup, season games are played in the real stadium
 - Its own main menu, pause menu, play-call screen, title screen and launcher
 - Madden-style controls: turbo, juke, truck, step back
-- White towels (plain cloth here), weather choice (clear, rain, snow), standing grass, 60 fps replays
+- White towels (plain cloth here), weather choice (clear, rain, snow), 60 fps replays
 - Optional ray tracing (DXR 1.1): shadows, bounced light, helmet reflections. Off by default
 - Its own gameplay sliders and 300 player hair styles
 - Franchise office (`../franchise`): contracts, free agency, draft, create-a-player, historical years
