@@ -9,6 +9,14 @@ A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC.
 > 2. the base mod: your own download of *Legacy Edition* **v0.8.0**. It is a separate fan mod by another author, which NFL Prime Time is
 >    installed on top of. It is not included here, and its author has no part in NFL Prime Time.
 
+## Still in the works
+
+NFL Prime Time is not finished yet. These are being worked on:
+
+- **Career mode**
+- **The draft**
+- **The players**, which still need a little work
+
 ## The grass
 
 **The standing grass blades are what make this mod.** The field is no longer a flat picture: it is covered in real 3 cm blades,
@@ -28,7 +36,7 @@ Made for NFL Prime Time by drew 2121.
 - White towels (plain cloth here), weather choice (clear, rain, snow), 60 fps replays
 - Optional ray tracing (DXR 1.1): shadows, bounced light, helmet reflections. Off by default
 - Its own gameplay sliders and 300 player hair styles
-- Franchise office (`../franchise`): contracts, free agency, draft, create-a-player, historical years
+- Franchise office (`../franchise`): contracts, free agency, create-a-player, historical years, and a draft that is still being worked on
 
 ## Install
 
@@ -51,6 +59,19 @@ Made for NFL Prime Time by drew 2121.
    The game is recompiled on your PC from your own `default.xex`. The base mod's readme lists the free build tools this needs.
 5. Start `NFL Prime Time.exe`.
 
+## Your own player faces
+
+No player faces are included, but the game shows any that you add:
+
+```
+python -m pip install Pillow xxhash
+python add_face.py "C:\Games\NFL Prime Time" "First Last" face.png --tone 3
+```
+
+- `face.png` must be a finished face map: the whole face laid out flat in a square, the way the game's heads use it. An ordinary photo will not line up.
+- The name must be the one in your roster. `--tone` (0 to 5) sets the color of his arms and legs; leave it out to keep them.
+- The faces go into `bin\textures\packs\Real Faces`. Faces made with the base mod's NFL 2K5 importer are not used by NFL Prime Time.
+
 ## What is in this folder
 
 | Path | What it is |
@@ -59,6 +80,7 @@ Made for NFL Prime Time by drew 2121.
 | `changes.json` | The edits to the base mod's own files, as line numbers and new lines. None of its original text is in it |
 | `settings/` | Sliders, hair styles and graphics settings |
 | `loading.png` | The loading screen |
+| `add_face.py` | Gives a player a face picture of your own |
 | `install.py`, `build_prime_time.ps1` | Put it together on your PC |
 
 ## Not included, and why
