@@ -1,0 +1,286 @@
+season,week,round,date,weekday,kickoff_et,away,home,away_team,home_team,away_score,home_score,neutral,stadium
+2026,1,REG,2026-09-09,Wed,20:20,NE,SEA,New England Patriots,Seattle Seahawks,10,13,0,Lumen Field
+2026,1,REG,2026-09-10,Thu,20:35,SF,STL,San Francisco 49ers,Los Angeles Rams,27,7,1,Melbourne Cricket Ground
+2026,1,REG,2026-09-13,Sun,13:00,CHI,CAR,Chicago Bears,Carolina Panthers,59,37,0,Bank of America Stadium
+2026,1,REG,2026-09-13,Sun,13:00,TB,CIN,Tampa Bay Buccaneers,Cincinnati Bengals,27,33,0,Paycor Stadium
+2026,1,REG,2026-09-13,Sun,13:00,NO,DET,New Orleans Saints,Detroit Lions,30,31,0,Ford Field
+2026,1,REG,2026-09-13,Sun,13:00,BUF,HOU,Buffalo Bills,Houston Texans,36,31,0,Reliant Stadium
+2026,1,REG,2026-09-13,Sun,13:00,BAL,IND,Baltimore Ravens,Indianapolis Colts,41,23,0,Lucas Oil Stadium
+2026,1,REG,2026-09-13,Sun,13:00,CLE,JAX,Cleveland Browns,Jacksonville Jaguars,10,34,0,EverBank Stadium
+2026,1,REG,2026-09-13,Sun,13:00,ATL,PIT,Atlanta Falcons,Pittsburgh Steelers,13,20,0,Acrisure Stadium
+2026,1,REG,2026-09-13,Sun,13:00,NYJ,TEN,New York Jets,Tennessee Titans,23,10,0,Nissan Stadium
+2026,1,REG,2026-09-13,Sun,16:25,ARI,SD,Arizona Cardinals,Los Angeles Chargers,26,14,0,SoFi Stadium
+2026,1,REG,2026-09-13,Sun,16:25,MIA,OAK,Miami Dolphins,Las Vegas Raiders,13,27,0,Allegiant Stadium
+2026,1,REG,2026-09-13,Sun,16:25,GB,MIN,Green Bay Packers,Minnesota Vikings,22,39,0,U.S. Bank Stadium
+2026,1,REG,2026-09-13,Sun,16:25,WAS,PHI,Washington Commanders,Philadelphia Eagles,22,24,0,Lincoln Financial Field
+2026,1,REG,2026-09-13,Sun,20:20,DAL,NYG,Dallas Cowboys,New York Giants,20,28,0,MetLife Stadium
+2026,1,REG,2026-09-14,Mon,20:15,DEN,KC,Denver Broncos,Kansas City Chiefs,10,31,0,GEHA Field at Arrowhead Stadium
+2026,2,REG,2026-09-17,Thu,20:15,DET,BUF,Detroit Lions,Buffalo Bills,31,41,0,Highmark Stadium
+2026,2,REG,2026-09-20,Sun,13:00,CAR,ATL,Carolina Panthers,Atlanta Falcons,34,3,0,Mercedes-Benz Stadium
+2026,2,REG,2026-09-20,Sun,13:00,NO,BAL,New Orleans Saints,Baltimore Ravens,24,17,0,M&T Bank Stadium
+2026,2,REG,2026-09-20,Sun,13:00,MIN,CHI,Minnesota Vikings,Chicago Bears,9,3,0,Soldier Field
+2026,2,REG,2026-09-20,Sun,13:00,CIN,HOU,Cincinnati Bengals,Houston Texans,20,6,0,Reliant Stadium
+2026,2,REG,2026-09-20,Sun,13:00,PIT,NE,Pittsburgh Steelers,New England Patriots,3,20,0,Gillette Stadium
+2026,2,REG,2026-09-20,Sun,13:00,GB,NYJ,Green Bay Packers,New York Jets,20,17,0,MetLife Stadium
+2026,2,REG,2026-09-20,Sun,13:00,CLE,TB,Cleveland Browns,Tampa Bay Buccaneers,23,19,0,Raymond James Stadium
+2026,2,REG,2026-09-20,Sun,13:00,PHI,TEN,Philadelphia Eagles,Tennessee Titans,24,20,0,Nissan Stadium
+2026,2,REG,2026-09-20,Sun,16:05,JAX,DEN,Jacksonville Jaguars,Denver Broncos,13,20,0,Empower Field at Mile High
+2026,2,REG,2026-09-20,Sun,16:05,OAK,SD,Las Vegas Raiders,Los Angeles Chargers,26,14,0,SoFi Stadium
+2026,2,REG,2026-09-20,Sun,16:25,SEA,ARI,Seattle Seahawks,Arizona Cardinals,31,7,0,State Farm Stadium
+2026,2,REG,2026-09-20,Sun,16:25,WAS,DAL,Washington Commanders,Dallas Cowboys,20,37,0,AT&T Stadium
+2026,2,REG,2026-09-20,Sun,16:25,MIA,SF,Miami Dolphins,San Francisco 49ers,13,35,0,Levi's Stadium
+2026,2,REG,2026-09-20,Sun,20:20,IND,KC,Indianapolis Colts,Kansas City Chiefs,30,33,0,GEHA Field at Arrowhead Stadium
+2026,2,REG,2026-09-21,Mon,20:15,NYG,STL,New York Giants,Los Angeles Rams,6,28,0,SoFi Stadium
+2026,3,REG,2026-09-24,Thu,20:15,ATL,GB,Atlanta Falcons,Green Bay Packers,35,14,0,Lambeau Field
+2026,3,REG,2026-09-27,Sun,13:00,SD,BUF,Los Angeles Chargers,Buffalo Bills,16,24,0,Highmark Stadium
+2026,3,REG,2026-09-27,Sun,13:00,CAR,CLE,Carolina Panthers,Cleveland Browns,18,21,0,Huntington Bank Field
+2026,3,REG,2026-09-27,Sun,13:00,NYJ,DET,New York Jets,Detroit Lions,24,31,0,Ford Field
+2026,3,REG,2026-09-27,Sun,13:00,HOU,IND,Houston Texans,Indianapolis Colts,17,19,0,Lucas Oil Stadium
+2026,3,REG,2026-09-27,Sun,13:00,NE,JAX,New England Patriots,Jacksonville Jaguars,6,35,0,EverBank Stadium
+2026,3,REG,2026-09-27,Sun,13:00,KC,MIA,Kansas City Chiefs,Miami Dolphins,24,10,0,Hard Rock Stadium
+2026,3,REG,2026-09-27,Sun,13:00,TEN,NYG,Tennessee Titans,New York Giants,7,12,0,MetLife Stadium
+2026,3,REG,2026-09-27,Sun,13:00,CIN,PIT,Cincinnati Bengals,Pittsburgh Steelers,27,30,0,Acrisure Stadium
+2026,3,REG,2026-09-27,Sun,13:00,SEA,WAS,Seattle Seahawks,Washington Commanders,31,33,0,Northwest Stadium
+2026,3,REG,2026-09-27,Sun,16:05,ARI,SF,Arizona Cardinals,San Francisco 49ers,30,36,0,Levi's Stadium
+2026,3,REG,2026-09-27,Sun,16:05,MIN,TB,Minnesota Vikings,Tampa Bay Buccaneers,23,16,0,Raymond James Stadium
+2026,3,REG,2026-09-27,Sun,16:25,BAL,DAL,Baltimore Ravens,Dallas Cowboys,34,31,1,Maracana Stadium
+2026,3,REG,2026-09-27,Sun,16:25,OAK,NO,Las Vegas Raiders,New Orleans Saints,35,27,0,Caesars Superdome
+2026,3,REG,2026-09-27,Sun,20:20,STL,DEN,Los Angeles Rams,Denver Broncos,26,30,0,Empower Field at Mile High
+2026,3,REG,2026-09-28,Mon,20:15,PHI,CHI,Philadelphia Eagles,Chicago Bears,7,27,0,Soldier Field
+2026,4,REG,2026-10-01,Thu,20:15,PIT,CLE,Pittsburgh Steelers,Cleveland Browns,24,27,0,Huntington Bank Field
+2026,4,REG,2026-10-04,Sun,09:30,IND,WAS,Indianapolis Colts,Washington Commanders,30,13,1,Tottenham Hotspur Stadium
+2026,4,REG,2026-10-04,Sun,13:00,TEN,BAL,Tennessee Titans,Baltimore Ravens,18,24,0,M&T Bank Stadium
+2026,4,REG,2026-10-04,Sun,13:00,NE,BUF,New England Patriots,Buffalo Bills,29,26,0,Highmark Stadium
+2026,4,REG,2026-10-04,Sun,13:00,NYJ,CHI,New York Jets,Chicago Bears,12,23,0,Soldier Field
+2026,4,REG,2026-10-04,Sun,13:00,JAX,CIN,Jacksonville Jaguars,Cincinnati Bengals,22,17,0,Paycor Stadium
+2026,4,REG,2026-10-04,Sun,13:00,DAL,HOU,Dallas Cowboys,Houston Texans,34,30,0,Reliant Stadium
+2026,4,REG,2026-10-04,Sun,13:00,ARI,NYG,Arizona Cardinals,New York Giants,24,36,0,MetLife Stadium
+2026,4,REG,2026-10-04,Sun,13:00,STL,PHI,Los Angeles Rams,Philadelphia Eagles,24,20,0,Lincoln Financial Field
+2026,4,REG,2026-10-04,Sun,13:00,GB,TB,Green Bay Packers,Tampa Bay Buccaneers,17,14,0,Raymond James Stadium
+2026,4,REG,2026-10-04,Sun,16:05,MIA,MIN,Miami Dolphins,Minnesota Vikings,10,15,0,U.S. Bank Stadium
+2026,4,REG,2026-10-04,Sun,16:25,KC,OAK,Kansas City Chiefs,Las Vegas Raiders,30,27,0,Allegiant Stadium
+2026,4,REG,2026-10-04,Sun,16:25,SD,SEA,Los Angeles Chargers,Seattle Seahawks,23,30,0,Lumen Field
+2026,4,REG,2026-10-04,Sun,16:25,DEN,SF,Denver Broncos,San Francisco 49ers,14,24,0,Levi's Stadium
+2026,4,REG,2026-10-04,Sun,20:20,DET,CAR,Detroit Lions,Carolina Panthers,26,32,0,Bank of America Stadium
+2026,4,REG,2026-10-05,Mon,20:15,ATL,NO,Atlanta Falcons,New Orleans Saints,45,24,0,Caesars Superdome
+2026,5,REG,2026-10-08,Thu,20:15,TB,DAL,Tampa Bay Buccaneers,Dallas Cowboys,24,16,0,AT&T Stadium
+2026,5,REG,2026-10-11,Sun,09:30,PHI,JAX,Philadelphia Eagles,Jacksonville Jaguars,17,19,1,Tottenham Hotspur Stadium
+2026,5,REG,2026-10-11,Sun,13:00,CHI,GB,Chicago Bears,Green Bay Packers,7,31,0,Lambeau Field
+2026,5,REG,2026-10-11,Sun,13:00,CIN,MIA,Cincinnati Bengals,Miami Dolphins,31,24,0,Hard Rock Stadium
+2026,5,REG,2026-10-11,Sun,13:00,OAK,NE,Las Vegas Raiders,New England Patriots,17,45,0,Gillette Stadium
+2026,5,REG,2026-10-11,Sun,13:00,MIN,NO,Minnesota Vikings,New Orleans Saints,23,13,0,Caesars Superdome
+2026,5,REG,2026-10-11,Sun,13:00,CLE,NYJ,Cleveland Browns,New York Jets,12,17,0,MetLife Stadium
+2026,5,REG,2026-10-11,Sun,13:00,IND,PIT,Indianapolis Colts,Pittsburgh Steelers,22,34,0,Acrisure Stadium
+2026,5,REG,2026-10-11,Sun,13:00,HOU,TEN,Houston Texans,Tennessee Titans,26,3,0,Nissan Stadium
+2026,5,REG,2026-10-11,Sun,13:00,NYG,WAS,New York Giants,Washington Commanders,27,27,0,Northwest Stadium
+2026,5,REG,2026-10-11,Sun,16:05,DEN,SD,Denver Broncos,Los Angeles Chargers,23,17,0,SoFi Stadium
+2026,5,REG,2026-10-11,Sun,16:25,DET,ARI,Detroit Lions,Arizona Cardinals,45,21,0,State Farm Stadium
+2026,5,REG,2026-10-11,Sun,16:25,SF,SEA,San Francisco 49ers,Seattle Seahawks,32,29,0,Lumen Field
+2026,5,REG,2026-10-11,Sun,20:20,BAL,ATL,Baltimore Ravens,Atlanta Falcons,30,23,0,Mercedes-Benz Stadium
+2026,5,REG,2026-10-12,Mon,20:15,BUF,STL,Buffalo Bills,Los Angeles Rams,37,34,0,SoFi Stadium
+2026,6,REG,2026-10-15,Thu,20:15,SEA,DEN,Seattle Seahawks,Denver Broncos,14,17,0,Empower Field at Mile High
+2026,6,REG,2026-10-18,Sun,09:30,HOU,JAX,Houston Texans,Jacksonville Jaguars,34,31,1,Wembley Stadium
+2026,6,REG,2026-10-18,Sun,13:00,CHI,ATL,Chicago Bears,Atlanta Falcons,31,23,0,Mercedes-Benz Stadium
+2026,6,REG,2026-10-18,Sun,13:00,BAL,CLE,Baltimore Ravens,Cleveland Browns,10,13,0,Huntington Bank Field
+2026,6,REG,2026-10-18,Sun,13:00,TEN,IND,Tennessee Titans,Indianapolis Colts,26,20,0,Lucas Oil Stadium
+2026,6,REG,2026-10-18,Sun,13:00,NYJ,NE,New York Jets,New England Patriots,19,26,0,Gillette Stadium
+2026,6,REG,2026-10-18,Sun,13:00,NO,NYG,New Orleans Saints,New York Giants,34,27,0,MetLife Stadium
+2026,6,REG,2026-10-18,Sun,13:00,CAR,PHI,Carolina Panthers,Philadelphia Eagles,25,14,0,Lincoln Financial Field
+2026,6,REG,2026-10-18,Sun,13:00,PIT,TB,Pittsburgh Steelers,Tampa Bay Buccaneers,26,19,0,Raymond James Stadium
+2026,6,REG,2026-10-18,Sun,16:05,ARI,STL,Arizona Cardinals,Los Angeles Rams,18,16,0,SoFi Stadium
+2026,6,REG,2026-10-18,Sun,16:25,SD,KC,Los Angeles Chargers,Kansas City Chiefs,6,22,0,GEHA Field at Arrowhead Stadium
+2026,6,REG,2026-10-18,Sun,16:25,BUF,OAK,Buffalo Bills,Las Vegas Raiders,33,30,0,Allegiant Stadium
+2026,6,REG,2026-10-18,Sun,20:20,DAL,GB,Dallas Cowboys,Green Bay Packers,13,23,0,Lambeau Field
+2026,6,REG,2026-10-19,Mon,20:15,WAS,SF,Washington Commanders,San Francisco 49ers,17,23,0,Levi's Stadium
+2026,7,REG,2026-10-22,Thu,20:15,NE,CHI,New England Patriots,Chicago Bears,24,30,0,Soldier Field
+2026,7,REG,2026-10-25,Sun,09:30,PIT,NO,Pittsburgh Steelers,New Orleans Saints,16,10,1,Stade de France
+2026,7,REG,2026-10-25,Sun,13:00,SF,ATL,San Francisco 49ers,Atlanta Falcons,20,29,0,Mercedes-Benz Stadium
+2026,7,REG,2026-10-25,Sun,13:00,CIN,BAL,Cincinnati Bengals,Baltimore Ravens,35,13,0,M&T Bank Stadium
+2026,7,REG,2026-10-25,Sun,13:00,TB,CAR,Tampa Bay Buccaneers,Carolina Panthers,43,13,0,Bank of America Stadium
+2026,7,REG,2026-10-25,Sun,13:00,NYG,HOU,New York Giants,Houston Texans,27,21,0,Reliant Stadium
+2026,7,REG,2026-10-25,Sun,13:00,IND,MIN,Indianapolis Colts,Minnesota Vikings,10,16,0,U.S. Bank Stadium
+2026,7,REG,2026-10-25,Sun,13:00,MIA,NYJ,Miami Dolphins,New York Jets,28,25,0,MetLife Stadium
+2026,7,REG,2026-10-25,Sun,13:00,CLE,TEN,Cleveland Browns,Tennessee Titans,27,24,0,Nissan Stadium
+2026,7,REG,2026-10-25,Sun,16:05,DEN,ARI,Denver Broncos,Arizona Cardinals,30,16,0,State Farm Stadium
+2026,7,REG,2026-10-25,Sun,16:25,GB,DET,Green Bay Packers,Detroit Lions,17,20,0,Ford Field
+2026,7,REG,2026-10-25,Sun,16:25,STL,OAK,Los Angeles Rams,Las Vegas Raiders,35,21,0,Allegiant Stadium
+2026,7,REG,2026-10-25,Sun,20:20,KC,SEA,Kansas City Chiefs,Seattle Seahawks,3,20,0,Lumen Field
+2026,7,REG,2026-10-26,Mon,20:15,DAL,PHI,Dallas Cowboys,Philadelphia Eagles,38,21,0,Lincoln Financial Field
+2026,8,REG,2026-10-29,Thu,20:15,CAR,GB,Carolina Panthers,Green Bay Packers,19,27,0,Lambeau Field
+2026,8,REG,2026-11-01,Sun,13:00,BAL,BUF,Baltimore Ravens,Buffalo Bills,10,36,0,Highmark Stadium
+2026,8,REG,2026-11-01,Sun,13:00,TEN,CIN,Tennessee Titans,Cincinnati Bengals,36,43,0,Paycor Stadium
+2026,8,REG,2026-11-01,Sun,13:00,ARI,DAL,Arizona Cardinals,Dallas Cowboys,33,30,0,AT&T Stadium
+2026,8,REG,2026-11-01,Sun,13:00,MIN,DET,Minnesota Vikings,Detroit Lions,15,19,0,Ford Field
+2026,8,REG,2026-11-01,Sun,13:00,IND,JAX,Indianapolis Colts,Jacksonville Jaguars,7,42,0,EverBank Stadium
+2026,8,REG,2026-11-01,Sun,13:00,OAK,NYJ,Las Vegas Raiders,New York Jets,38,33,0,MetLife Stadium
+2026,8,REG,2026-11-01,Sun,13:00,CLE,PIT,Cleveland Browns,Pittsburgh Steelers,6,27,0,Acrisure Stadium
+2026,8,REG,2026-11-01,Sun,13:00,ATL,TB,Atlanta Falcons,Tampa Bay Buccaneers,0,16,0,Raymond James Stadium
+2026,8,REG,2026-11-01,Sun,16:05,SD,STL,Los Angeles Chargers,Los Angeles Rams,9,24,0,SoFi Stadium
+2026,8,REG,2026-11-01,Sun,16:25,KC,DEN,Kansas City Chiefs,Denver Broncos,24,28,0,Empower Field at Mile High
+2026,8,REG,2026-11-01,Sun,16:25,NE,MIA,New England Patriots,Miami Dolphins,24,19,0,Hard Rock Stadium
+2026,8,REG,2026-11-01,Sun,20:20,PHI,WAS,Philadelphia Eagles,Washington Commanders,10,27,0,Northwest Stadium
+2026,8,REG,2026-11-02,Mon,20:15,CHI,SEA,Chicago Bears,Seattle Seahawks,34,17,0,Lumen Field
+2026,9,REG,2026-11-05,Thu,20:15,JAX,BAL,Jacksonville Jaguars,Baltimore Ravens,33,10,0,M&T Bank Stadium
+2026,9,REG,2026-11-08,Sun,09:30,CIN,ATL,Cincinnati Bengals,Atlanta Falcons,34,17,1,Bernabeu
+2026,9,REG,2026-11-08,Sun,13:00,DEN,CAR,Denver Broncos,Carolina Panthers,26,21,0,Bank of America Stadium
+2026,9,REG,2026-11-08,Sun,13:00,DAL,IND,Dallas Cowboys,Indianapolis Colts,27,23,0,Lucas Oil Stadium
+2026,9,REG,2026-11-08,Sun,13:00,NYJ,KC,New York Jets,Kansas City Chiefs,12,35,0,GEHA Field at Arrowhead Stadium
+2026,9,REG,2026-11-08,Sun,13:00,DET,MIA,Detroit Lions,Miami Dolphins,19,9,0,Hard Rock Stadium
+2026,9,REG,2026-11-08,Sun,13:00,CLE,NO,Cleveland Browns,New Orleans Saints,22,23,0,Caesars Superdome
+2026,9,REG,2026-11-08,Sun,13:00,NYG,PHI,New York Giants,Philadelphia Eagles,19,11,0,Lincoln Financial Field
+2026,9,REG,2026-11-08,Sun,13:00,STL,WAS,Los Angeles Rams,Washington Commanders,20,13,0,Northwest Stadium
+2026,9,REG,2026-11-08,Sun,16:05,HOU,SD,Houston Texans,Los Angeles Chargers,44,22,0,SoFi Stadium
+2026,9,REG,2026-11-08,Sun,16:25,GB,NE,Green Bay Packers,New England Patriots,45,27,0,Gillette Stadium
+2026,9,REG,2026-11-08,Sun,16:25,ARI,SEA,Arizona Cardinals,Seattle Seahawks,3,17,0,Lumen Field
+2026,9,REG,2026-11-08,Sun,16:25,OAK,SF,Las Vegas Raiders,San Francisco 49ers,17,38,0,Levi's Stadium
+2026,9,REG,2026-11-08,Sun,20:20,TB,CHI,Tampa Bay Buccaneers,Chicago Bears,24,27,0,Soldier Field
+2026,9,REG,2026-11-09,Mon,20:15,BUF,MIN,Buffalo Bills,Minnesota Vikings,23,6,0,U.S. Bank Stadium
+2026,10,REG,2026-11-12,Thu,20:15,WAS,NYG,Washington Commanders,New York Giants,24,21,0,MetLife Stadium
+2026,10,REG,2026-11-15,Sun,09:30,NE,DET,New England Patriots,Detroit Lions,10,35,1,FC Bayern Munich Stadium
+2026,10,REG,2026-11-15,Sun,13:00,KC,ATL,Kansas City Chiefs,Atlanta Falcons,35,13,0,Mercedes-Benz Stadium
+2026,10,REG,2026-11-15,Sun,13:00,HOU,CLE,Houston Texans,Cleveland Browns,24,27,0,Huntington Bank Field
+2026,10,REG,2026-11-15,Sun,13:00,MIN,GB,Minnesota Vikings,Green Bay Packers,30,10,0,Lambeau Field
+2026,10,REG,2026-11-15,Sun,13:00,MIA,IND,Miami Dolphins,Indianapolis Colts,22,24,0,Lucas Oil Stadium
+2026,10,REG,2026-11-15,Sun,13:00,CAR,NO,Carolina Panthers,New Orleans Saints,20,17,0,Caesars Superdome
+2026,10,REG,2026-11-15,Sun,13:00,BUF,NYJ,Buffalo Bills,New York Jets,31,12,0,MetLife Stadium
+2026,10,REG,2026-11-15,Sun,13:00,JAX,TEN,Jacksonville Jaguars,Tennessee Titans,40,23,0,Nissan Stadium
+2026,10,REG,2026-11-15,Sun,16:05,STL,ARI,Los Angeles Rams,Arizona Cardinals,34,6,0,State Farm Stadium
+2026,10,REG,2026-11-15,Sun,16:05,SEA,OAK,Seattle Seahawks,Las Vegas Raiders,21,13,0,Allegiant Stadium
+2026,10,REG,2026-11-15,Sun,16:25,SF,DAL,San Francisco 49ers,Dallas Cowboys,46,40,0,AT&T Stadium
+2026,10,REG,2026-11-15,Sun,20:20,PIT,CIN,Pittsburgh Steelers,Cincinnati Bengals,18,38,0,Paycor Stadium
+2026,10,REG,2026-11-16,Mon,20:15,SD,BAL,Los Angeles Chargers,Baltimore Ravens,23,20,0,M&T Bank Stadium
+2026,11,REG,2026-11-19,Thu,20:15,IND,HOU,Indianapolis Colts,Houston Texans,3,26,0,Reliant Stadium
+2026,11,REG,2026-11-22,Sun,13:00,MIA,BUF,Miami Dolphins,Buffalo Bills,9,26,0,Highmark Stadium
+2026,11,REG,2026-11-22,Sun,13:00,BAL,CAR,Baltimore Ravens,Carolina Panthers,33,35,0,Bank of America Stadium
+2026,11,REG,2026-11-22,Sun,13:00,NO,CHI,New Orleans Saints,Chicago Bears,13,21,0,Soldier Field
+2026,11,REG,2026-11-22,Sun,13:00,TEN,DAL,Tennessee Titans,Dallas Cowboys,30,51,0,AT&T Stadium
+2026,11,REG,2026-11-22,Sun,13:00,TB,DET,Tampa Bay Buccaneers,Detroit Lions,21,31,0,Ford Field
+2026,11,REG,2026-11-22,Sun,13:00,ARI,KC,Arizona Cardinals,Kansas City Chiefs,7,34,0,GEHA Field at Arrowhead Stadium
+2026,11,REG,2026-11-22,Sun,13:00,PIT,PHI,Pittsburgh Steelers,Philadelphia Eagles,16,19,0,Lincoln Financial Field
+2026,11,REG,2026-11-22,Sun,16:05,NYJ,SD,New York Jets,Los Angeles Chargers,27,24,0,SoFi Stadium
+2026,11,REG,2026-11-22,Sun,16:25,OAK,DEN,Las Vegas Raiders,Denver Broncos,24,38,0,Empower Field at Mile High
+2026,11,REG,2026-11-22,Sun,16:25,JAX,NYG,Jacksonville Jaguars,New York Giants,18,23,0,MetLife Stadium
+2026,11,REG,2026-11-22,Sun,20:20,MIN,SF,Minnesota Vikings,San Francisco 49ers,10,35,1,Estadio Banorte
+2026,11,REG,2026-11-23,Mon,20:15,CIN,WAS,Cincinnati Bengals,Washington Commanders,20,22,0,Northwest Stadium
+2026,12,REG,2026-11-25,Wed,20:00,GB,STL,Green Bay Packers,Los Angeles Rams,13,26,0,SoFi Stadium
+2026,12,REG,2026-11-26,Thu,13:00,CHI,DET,Chicago Bears,Detroit Lions,39,35,0,Ford Field
+2026,12,REG,2026-11-26,Thu,16:30,PHI,DAL,Philadelphia Eagles,Dallas Cowboys,39,38,0,AT&T Stadium
+2026,12,REG,2026-11-26,Thu,20:20,KC,BUF,Kansas City Chiefs,Buffalo Bills,10,13,0,Highmark Stadium
+2026,12,REG,2026-11-27,Fri,15:00,DEN,PIT,Denver Broncos,Pittsburgh Steelers,5,27,0,Acrisure Stadium
+2026,12,REG,2026-11-29,Sun,13:00,NO,CIN,New Orleans Saints,Cincinnati Bengals,9,19,0,Paycor Stadium
+2026,12,REG,2026-11-29,Sun,13:00,BAL,HOU,Baltimore Ravens,Houston Texans,23,26,0,Reliant Stadium
+2026,12,REG,2026-11-29,Sun,13:00,NYG,IND,New York Giants,Indianapolis Colts,34,30,0,Lucas Oil Stadium
+2026,12,REG,2026-11-29,Sun,13:00,TEN,JAX,Tennessee Titans,Jacksonville Jaguars,20,37,0,EverBank Stadium
+2026,12,REG,2026-11-29,Sun,13:00,NYJ,MIA,New York Jets,Miami Dolphins,23,12,0,Hard Rock Stadium
+2026,12,REG,2026-11-29,Sun,13:00,ATL,MIN,Atlanta Falcons,Minnesota Vikings,14,28,0,U.S. Bank Stadium
+2026,12,REG,2026-11-29,Sun,16:05,NE,SD,New England Patriots,Los Angeles Chargers,35,10,0,SoFi Stadium
+2026,12,REG,2026-11-29,Sun,16:25,WAS,ARI,Washington Commanders,Arizona Cardinals,27,17,0,State Farm Stadium
+2026,12,REG,2026-11-29,Sun,16:25,SEA,SF,Seattle Seahawks,San Francisco 49ers,17,20,0,Levi's Stadium
+2026,12,REG,2026-11-29,Sun,20:20,OAK,CLE,Las Vegas Raiders,Cleveland Browns,16,13,0,Huntington Bank Field
+2026,12,REG,2026-11-30,Mon,20:15,CAR,TB,Carolina Panthers,Tampa Bay Buccaneers,38,20,0,Raymond James Stadium
+2026,13,REG,2026-12-03,Thu,20:15,KC,STL,Kansas City Chiefs,Los Angeles Rams,17,10,0,SoFi Stadium
+2026,13,REG,2026-12-06,Sun,13:00,DET,ATL,Detroit Lions,Atlanta Falcons,20,12,0,Mercedes-Benz Stadium
+2026,13,REG,2026-12-06,Sun,13:00,JAX,CHI,Jacksonville Jaguars,Chicago Bears,9,27,0,Soldier Field
+2026,13,REG,2026-12-06,Sun,13:00,CIN,CLE,Cincinnati Bengals,Cleveland Browns,10,27,0,Huntington Bank Field
+2026,13,REG,2026-12-06,Sun,13:00,GB,NO,Green Bay Packers,New Orleans Saints,33,20,0,Caesars Superdome
+2026,13,REG,2026-12-06,Sun,13:00,SF,NYG,San Francisco 49ers,New York Giants,33,23,0,MetLife Stadium
+2026,13,REG,2026-12-06,Sun,13:00,SD,TB,Los Angeles Chargers,Tampa Bay Buccaneers,12,20,0,Raymond James Stadium
+2026,13,REG,2026-12-06,Sun,13:00,WAS,TEN,Washington Commanders,Tennessee Titans,20,27,0,Nissan Stadium
+2026,13,REG,2026-12-06,Sun,16:05,PHI,ARI,Philadelphia Eagles,Arizona Cardinals,38,39,0,State Farm Stadium
+2026,13,REG,2026-12-06,Sun,16:05,MIA,DEN,Miami Dolphins,Denver Broncos,10,41,0,Empower Field at Mile High
+2026,13,REG,2026-12-06,Sun,16:25,CAR,MIN,Carolina Panthers,Minnesota Vikings,17,30,0,U.S. Bank Stadium
+2026,13,REG,2026-12-06,Sun,16:25,BUF,NE,Buffalo Bills,New England Patriots,24,26,0,Gillette Stadium
+2026,13,REG,2026-12-06,Sun,20:20,HOU,PIT,Houston Texans,Pittsburgh Steelers,10,13,0,Acrisure Stadium
+2026,13,REG,2026-12-07,Mon,20:15,DAL,SEA,Dallas Cowboys,Seattle Seahawks,10,36,0,Lumen Field
+2026,14,REG,2026-12-10,Thu,20:15,MIN,NE,Minnesota Vikings,New England Patriots,10,9,0,Gillette Stadium
+2026,14,REG,2026-12-13,Sun,13:00,TB,BAL,Tampa Bay Buccaneers,Baltimore Ravens,33,32,0,M&T Bank Stadium
+2026,14,REG,2026-12-13,Sun,13:00,NO,CAR,New Orleans Saints,Carolina Panthers,35,52,0,Bank of America Stadium
+2026,14,REG,2026-12-13,Sun,13:00,KC,CIN,Kansas City Chiefs,Cincinnati Bengals,20,30,0,Paycor Stadium
+2026,14,REG,2026-12-13,Sun,13:00,ATL,CLE,Atlanta Falcons,Cleveland Browns,13,27,0,Huntington Bank Field
+2026,14,REG,2026-12-13,Sun,13:00,TEN,DET,Tennessee Titans,Detroit Lions,24,31,0,Ford Field
+2026,14,REG,2026-12-13,Sun,13:00,CHI,MIA,Chicago Bears,Miami Dolphins,29,23,0,Hard Rock Stadium
+2026,14,REG,2026-12-13,Sun,13:00,DEN,NYJ,Denver Broncos,New York Jets,24,22,0,MetLife Stadium
+2026,14,REG,2026-12-13,Sun,13:00,IND,PHI,Indianapolis Colts,Philadelphia Eagles,27,0,0,Lincoln Financial Field
+2026,14,REG,2026-12-13,Sun,13:00,HOU,WAS,Houston Texans,Washington Commanders,19,22,0,Northwest Stadium
+2026,14,REG,2026-12-13,Sun,16:05,SD,OAK,Los Angeles Chargers,Las Vegas Raiders,41,18,0,Allegiant Stadium
+2026,14,REG,2026-12-13,Sun,16:25,NYG,SEA,New York Giants,Seattle Seahawks,10,38,0,Lumen Field
+2026,14,REG,2026-12-13,Sun,16:25,STL,SF,Los Angeles Rams,San Francisco 49ers,12,27,0,Levi's Stadium
+2026,14,REG,2026-12-13,Sun,20:20,BUF,GB,Buffalo Bills,Green Bay Packers,40,37,0,Lambeau Field
+2026,14,REG,2026-12-14,Mon,20:15,PIT,JAX,Pittsburgh Steelers,Jacksonville Jaguars,9,27,0,EverBank Stadium
+2026,15,REG,2026-12-17,Thu,20:15,SF,SD,San Francisco 49ers,Los Angeles Chargers,31,21,0,SoFi Stadium
+2026,15,REG,2026-12-19,Sat,17:00,SEA,PHI,Seattle Seahawks,Philadelphia Eagles,25,17,0,Lincoln Financial Field
+2026,15,REG,2026-12-19,Sat,20:20,CHI,BUF,Chicago Bears,Buffalo Bills,28,34,0,Highmark Stadium
+2026,15,REG,2026-12-20,Sun,13:00,CIN,CAR,Cincinnati Bengals,Carolina Panthers,20,45,0,Bank of America Stadium
+2026,15,REG,2026-12-20,Sun,13:00,MIA,GB,Miami Dolphins,Green Bay Packers,7,28,0,Lambeau Field
+2026,15,REG,2026-12-20,Sun,13:00,JAX,HOU,Jacksonville Jaguars,Houston Texans,16,10,0,Reliant Stadium
+2026,15,REG,2026-12-20,Sun,13:00,CLE,NYG,Cleveland Browns,New York Giants,13,21,0,MetLife Stadium
+2026,15,REG,2026-12-20,Sun,13:00,BAL,PIT,Baltimore Ravens,Pittsburgh Steelers,13,13,0,Acrisure Stadium
+2026,15,REG,2026-12-20,Sun,13:00,NO,TB,New Orleans Saints,Tampa Bay Buccaneers,32,20,0,Raymond James Stadium
+2026,15,REG,2026-12-20,Sun,13:00,IND,TEN,Indianapolis Colts,Tennessee Titans,14,20,0,Nissan Stadium
+2026,15,REG,2026-12-20,Sun,13:00,ATL,WAS,Atlanta Falcons,Washington Commanders,22,21,0,Northwest Stadium
+2026,15,REG,2026-12-20,Sun,16:05,NYJ,ARI,New York Jets,Arizona Cardinals,35,14,0,State Farm Stadium
+2026,15,REG,2026-12-20,Sun,16:25,DAL,STL,Dallas Cowboys,Los Angeles Rams,23,30,0,SoFi Stadium
+2026,15,REG,2026-12-20,Sun,16:25,DEN,OAK,Denver Broncos,Las Vegas Raiders,31,30,0,Allegiant Stadium
+2026,15,REG,2026-12-20,Sun,20:20,DET,MIN,Detroit Lions,Minnesota Vikings,27,24,0,U.S. Bank Stadium
+2026,15,REG,2026-12-21,Mon,20:15,NE,KC,New England Patriots,Kansas City Chiefs,23,20,0,GEHA Field at Arrowhead Stadium
+2026,16,REG,2026-12-24,Thu,20:15,HOU,PHI,Houston Texans,Philadelphia Eagles,17,13,0,Lincoln Financial Field
+2026,16,REG,2026-12-25,Fri,13:00,GB,CHI,Green Bay Packers,Chicago Bears,19,21,0,Soldier Field
+2026,16,REG,2026-12-25,Fri,16:30,BUF,DEN,Buffalo Bills,Denver Broncos,24,20,0,Empower Field at Mile High
+2026,16,REG,2026-12-25,Fri,20:15,STL,SEA,Los Angeles Rams,Seattle Seahawks,13,20,0,Lumen Field
+2026,16,REG,2026-12-26,Sat,16:30,CIN,IND,Cincinnati Bengals,Indianapolis Colts,,,0,Lucas Oil Stadium
+2026,16,REG,2026-12-26,Sat,20:00,WAS,MIN,Washington Commanders,Minnesota Vikings,,,0,U.S. Bank Stadium
+2026,16,REG,2026-12-27,Sun,13:00,TB,ATL,Tampa Bay Buccaneers,Atlanta Falcons,,,0,Mercedes-Benz Stadium
+2026,16,REG,2026-12-27,Sun,13:00,CLE,BAL,Cleveland Browns,Baltimore Ravens,,,0,M&T Bank Stadium
+2026,16,REG,2026-12-27,Sun,13:00,SD,MIA,Los Angeles Chargers,Miami Dolphins,,,0,Hard Rock Stadium
+2026,16,REG,2026-12-27,Sun,13:00,ARI,NO,Arizona Cardinals,New Orleans Saints,,,0,Caesars Superdome
+2026,16,REG,2026-12-27,Sun,13:00,NE,NYJ,New England Patriots,New York Jets,,,0,MetLife Stadium
+2026,16,REG,2026-12-27,Sun,13:00,CAR,PIT,Carolina Panthers,Pittsburgh Steelers,,,0,Acrisure Stadium
+2026,16,REG,2026-12-27,Sun,16:05,TEN,OAK,Tennessee Titans,Las Vegas Raiders,,,0,Allegiant Stadium
+2026,16,REG,2026-12-27,Sun,16:25,SF,KC,San Francisco 49ers,Kansas City Chiefs,,,0,GEHA Field at Arrowhead Stadium
+2026,16,REG,2026-12-27,Sun,20:20,JAX,DAL,Jacksonville Jaguars,Dallas Cowboys,,,0,AT&T Stadium
+2026,16,REG,2026-12-28,Mon,20:15,NYG,DET,New York Giants,Detroit Lions,,,0,Ford Field
+2026,17,REG,2026-12-31,Thu,20:15,BAL,CIN,Baltimore Ravens,Cincinnati Bengals,,,0,Paycor Stadium
+2026,17,REG,2027-01-02,Sat,16:30,WAS,JAX,Washington Commanders,Jacksonville Jaguars,,,0,EverBank Stadium
+2026,17,REG,2027-01-02,Sat,20:00,KC,SD,Kansas City Chiefs,Los Angeles Chargers,,,0,SoFi Stadium
+2026,17,REG,2027-01-03,Sun,13:00,NO,ATL,New Orleans Saints,Atlanta Falcons,,,0,Mercedes-Benz Stadium
+2026,17,REG,2027-01-03,Sun,13:00,SEA,CAR,Seattle Seahawks,Carolina Panthers,,,0,Bank of America Stadium
+2026,17,REG,2027-01-03,Sun,13:00,IND,CLE,Indianapolis Colts,Cleveland Browns,,,0,Huntington Bank Field
+2026,17,REG,2027-01-03,Sun,13:00,NYG,DAL,New York Giants,Dallas Cowboys,,,0,AT&T Stadium
+2026,17,REG,2027-01-03,Sun,13:00,BUF,MIA,Buffalo Bills,Miami Dolphins,,,0,Hard Rock Stadium
+2026,17,REG,2027-01-03,Sun,13:00,MIN,NYJ,Minnesota Vikings,New York Jets,,,0,MetLife Stadium
+2026,17,REG,2027-01-03,Sun,13:00,STL,TB,Los Angeles Rams,Tampa Bay Buccaneers,,,0,Raymond James Stadium
+2026,17,REG,2027-01-03,Sun,13:00,PIT,TEN,Pittsburgh Steelers,Tennessee Titans,,,0,Nissan Stadium
+2026,17,REG,2027-01-03,Sun,16:05,OAK,ARI,Las Vegas Raiders,Arizona Cardinals,,,0,State Farm Stadium
+2026,17,REG,2027-01-03,Sun,16:25,DET,CHI,Detroit Lions,Chicago Bears,,,0,Soldier Field
+2026,17,REG,2027-01-03,Sun,16:25,PHI,SF,Philadelphia Eagles,San Francisco 49ers,,,0,Levi's Stadium
+2026,17,REG,2027-01-03,Sun,20:20,DEN,NE,Denver Broncos,New England Patriots,,,0,Gillette Stadium
+2026,17,REG,2027-01-04,Mon,20:15,HOU,GB,Houston Texans,Green Bay Packers,,,0,Lambeau Field
+2026,18,REG,2027-01-10,Sun,13:00,SF,ARI,San Francisco 49ers,Arizona Cardinals,,,0,State Farm Stadium
+2026,18,REG,2027-01-10,Sun,13:00,PIT,BAL,Pittsburgh Steelers,Baltimore Ravens,,,0,M&T Bank Stadium
+2026,18,REG,2027-01-10,Sun,13:00,NYJ,BUF,New York Jets,Buffalo Bills,,,0,Highmark Stadium
+2026,18,REG,2027-01-10,Sun,13:00,ATL,CAR,Atlanta Falcons,Carolina Panthers,,,0,Bank of America Stadium
+2026,18,REG,2027-01-10,Sun,13:00,CLE,CIN,Cleveland Browns,Cincinnati Bengals,,,0,Paycor Stadium
+2026,18,REG,2027-01-10,Sun,13:00,SD,DEN,Los Angeles Chargers,Denver Broncos,,,0,Empower Field at Mile High
+2026,18,REG,2027-01-10,Sun,13:00,DET,GB,Detroit Lions,Green Bay Packers,,,0,Lambeau Field
+2026,18,REG,2027-01-10,Sun,13:00,TEN,HOU,Tennessee Titans,Houston Texans,,,0,Reliant Stadium
+2026,18,REG,2027-01-10,Sun,13:00,JAX,IND,Jacksonville Jaguars,Indianapolis Colts,,,0,Lucas Oil Stadium
+2026,18,REG,2027-01-10,Sun,13:00,OAK,KC,Las Vegas Raiders,Kansas City Chiefs,,,0,GEHA Field at Arrowhead Stadium
+2026,18,REG,2027-01-10,Sun,13:00,SEA,STL,Seattle Seahawks,Los Angeles Rams,,,0,SoFi Stadium
+2026,18,REG,2027-01-10,Sun,13:00,CHI,MIN,Chicago Bears,Minnesota Vikings,,,0,U.S. Bank Stadium
+2026,18,REG,2027-01-10,Sun,13:00,MIA,NE,Miami Dolphins,New England Patriots,,,0,Gillette Stadium
+2026,18,REG,2027-01-10,Sun,13:00,TB,NO,Tampa Bay Buccaneers,New Orleans Saints,,,0,Caesars Superdome
+2026,18,REG,2027-01-10,Sun,13:00,PHI,NYG,Philadelphia Eagles,New York Giants,,,0,MetLife Stadium
+2026,18,REG,2027-01-10,Sun,13:00,DAL,WAS,Dallas Cowboys,Washington Commanders,,,0,Northwest Stadium
+2026,19,WC,2027-01-16,Sat,16:30,,,,,,,0,
+2026,19,WC,2027-01-16,Sat,20:00,,,,,,,0,
+2026,19,WC,2027-01-17,Sun,13:00,,,,,,,0,
+2026,19,WC,2027-01-17,Sun,16:30,,,,,,,0,
+2026,19,WC,2027-01-17,Sun,20:00,,,,,,,0,
+2026,19,WC,2027-01-18,Mon,20:15,,,,,,,0,
+2026,20,DIV,2027-01-23,Sat,16:30,,,,,,,0,
+2026,20,DIV,2027-01-23,Sat,20:00,,,,,,,0,
+2026,20,DIV,2027-01-24,Sun,15:00,,,,,,,0,
+2026,20,DIV,2027-01-24,Sun,18:30,,,,,,,0,
+2026,21,CON,2027-01-31,Sun,15:00,,,,,,,0,
+2026,21,CON,2027-01-31,Sun,18:30,,,,,,,0,
+2026,22,SB,2027-02-14,Sun,18:30,,,,,,,1,

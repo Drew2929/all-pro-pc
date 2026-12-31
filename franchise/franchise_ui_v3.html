@@ -318,5 +318,104 @@ async function log(){
 }
 load();
 </script>
+<style>
+.padon :focus{outline:none}
+.padfocus{outline:3px solid #4aa4ff!important;outline-offset:2px;box-shadow:0 0 14px #2f8cff!important;border-radius:6px}
+#padbar{position:fixed;left:0;right:0;bottom:0;display:none;gap:22px;justify-content:center;padding:9px;background:#0a1220ee;border-top:2px solid #2f8cff;font-weight:600;z-index:50}
+.padon #padbar{display:flex}.padon main{padding-bottom:70px}
+#padbar b{display:inline-block;min-width:24px;padding:0 6px;border-radius:12px;border:2px solid;text-align:center;margin-right:6px;line-height:20px}
+#padbox{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:60}
+#padbox .in{background:var(--panel);border:1px solid #2f8cff;border-radius:12px;padding:18px 20px;min-width:420px;max-width:80vw;max-height:80vh;overflow:auto;font-size:17px}
+#padbox .it{padding:9px 14px;border-radius:6px}#padbox .it.on{background:#16407e;outline:2px solid #4aa4ff}
+</style>
+<div id="padbar"><span><b style="color:#76d042">A</b>Select</span><span><b style="color:#ec3838">B</b>Back</span><span><b>LB</b><b>RB</b>Change page</span><span><b>LT</b><b>RT</b>Scroll</span></div>
+<div id="padbox"><div class="in"></div></div>
+<script>
+/* The whole office on a controller: the D-pad or left stick moves a blue frame over every button and list, A presses it. */
+(() => {
+  const main = document.getElementById('main'), box = document.getElementById('padbox'), inn = box.firstElementChild;
+  let cur = null, key = '', spot = null, held = {}, next = {}, yes = false, pressed = null, list = null, clickByPad = false;
+  const all = () => [...document.querySelectorAll('nav button, main button:not(:disabled), main select, main input, main .team, main [onclick]')].filter(e => e.offsetParent && !e.disabled);
+  const name = e => (e.getAttribute('onclick') || e.getAttribute('onchange') || e.id || '') + '|' + e.tagName;
+  const centre = e => { const r = e.getBoundingClientRect(); return {x: r.left + r.width / 2, y: r.top + r.height / 2, r}; };
+  function mark(e, scroll = true) {
+    document.querySelectorAll('.padfocus').forEach(x => x.classList.remove('padfocus'));
+    cur = e; if (!e) return;
+    key = name(e); e.classList.add('padfocus');
+    if (scroll) e.scrollIntoView({block: 'nearest', inline: 'nearest'});
+    const c = centre(e); if (scroll && e.closest('main') && (c.r.bottom > innerHeight - 70 || c.r.top < 0)) scrollBy(0, c.y - innerHeight / 2);
+    spot = {x: centre(e).x, y: centre(e).y};
+  }
+  function find() {                     // the page is written again after every step: the same button, else the nearest one
+    if (cur && cur.isConnected && cur.offsetParent) { if (!cur.classList.contains('padfocus')) cur.classList.add('padfocus'); return cur; }
+    const L = all(); if (!L.length) return null;
+    const inMain = L.filter(e => e.closest('main'));
+    let e = L.find(x => name(x) === key);
+    if (!e && spot && inMain.length) e = inMain.reduce((a, b) => { const p = centre(a), q = centre(b); return Math.hypot(q.x - spot.x, q.y - spot.y) < Math.hypot(p.x - spot.x, p.y - spot.y) ? b : a; });
+    mark(e || inMain[0] || L[0], false); return cur;
+  }
+  function move(dx, dy) {
+    if (list) { if (dy) { list.at = Math.max(0, Math.min(list.items.length - 1, list.at + dy)); draw(); } return; }
+    const e = find(); if (!e) return;
+    if (e.type === 'number' && e.dataset.on) { if (dy) e.value = Math.max(0, Math.min(99, (+e.value || 0) - dy)); if (dx) e.value = Math.max(0, Math.min(99, (+e.value || 0) + dx * 7)); return; }
+    const c = centre(e).r; let best = null, cost = 1e9;
+    for (const o of all()) if (o !== e) {
+      const r = o.getBoundingClientRect(); let along, side;
+      if (dx) { along = dx > 0 ? r.left - c.right : c.left - r.right; side = Math.max(0, Math.max(r.top - c.bottom, c.top - r.bottom)); if (side > 0) continue; }
+      else { along = dy > 0 ? r.top - c.bottom : c.top - r.bottom; side = Math.max(0, Math.max(r.left - c.right, c.left - r.right)); }
+      if (along < -4) continue;
+      const v = Math.max(0, along) + side * 2 + (dy ? Math.abs((r.left + r.right) - (c.left + c.right)) * .05 : 0);
+      if (v < cost) cost = v, best = o;
+    }
+    if (best) mark(best); else if (dy) scrollBy({top: dy * 260, behavior: 'smooth'});
+  }
+  function draw() {
+    box.style.display = list ? 'flex' : 'none'; if (!list) return;
+    inn.innerHTML = `<h2 style="margin:0 0 12px;color:var(--acc);font-size:18px">${esc(list.title)}</h2>` + list.items.map((t, i) => `<div class="it ${i === list.at ? 'on' : ''}">${esc(t)}</div>`).join('');
+    const on = inn.querySelector('.on'); if (on) on.scrollIntoView({block: 'nearest'});
+  }
+  const ask = (title, items, at, done) => { list = {title, items, at, done}; draw(); };
+  // "Are you sure?" as a box of the page. A "yes" presses the same button again and lets the question through.
+  const real = window.confirm.bind(window);
+  window.confirm = text => {
+    if (!clickByPad) return real(text);
+    if (yes) { yes = false; return true; }
+    const again = pressed;
+    ask(text, ['No', 'Yes'], 0, i => { if (i !== 1 || !again || !again.isConnected) return; yes = true; clickByPad = true; again.click(); setTimeout(() => yes = false, 1500); });
+    return false;
+  };
+  addEventListener('mousedown', () => { clickByPad = false; document.body.classList.remove('padon'); }, true);
+  function press() {
+    if (list) { const l = list; list = null; draw(); l.done(l.at); return; }
+    const e = find(); if (!e) return;
+    if (e.tagName === 'SELECT') { ask('Choose', [...e.options].map(o => o.text), e.selectedIndex, i => { e.selectedIndex = i; e.dispatchEvent(new Event('change')); }); return; }
+    if (e.type === 'number') { if (e.dataset.on) delete e.dataset.on; else { e.dataset.on = 1; if (e.value === '') e.value = 0; } e.style.background = e.dataset.on ? '#16407e' : ''; return; }
+    clickByPad = true; pressed = e; e.click();
+  }
+  function back() {
+    if (list) { list = null; draw(); return; }
+    if (cur && cur.dataset && cur.dataset.on) { delete cur.dataset.on; cur.style.background = ''; return; }
+    const home = document.querySelector('nav button'); if (home) { clickByPad = true; home.click(); cur = null; key = ''; spot = null; scrollTo(0, 0); }
+  }
+  function page(d) { if (list) return; const n = [...document.querySelectorAll('nav button')]; if (!n.length) return; const i = n.findIndex(b => b.classList.contains('on')); n[(i + d + n.length) % n.length].click(); cur = null; key = ''; spot = null; scrollTo(0, 0); }
+  function tick(t) {
+    requestAnimationFrame(tick);
+    const p = [...navigator.getGamepads()].find(g => g && g.connected && g.buttons.length > 11); if (!p || !document.hasFocus() && !window.padTest) return;
+    const b = i => p.buttons[i] && p.buttons[i].pressed, x = p.axes[0] || 0, y = p.axes[1] || 0, side = Math.abs(x) > Math.abs(y);
+    const now = {up: b(12) || (!side && y < -.55), down: b(13) || (!side && y > .55), left: b(14) || (side && x < -.55), right: b(15) || (side && x > .55), a: b(0), b: b(1), lb: b(4), rb: b(5)};
+    if (Object.values(now).some(Boolean) && !document.body.classList.contains('padon')) { document.body.classList.add('padon'); find(); }
+    const go = {up: () => move(0, -1), down: () => move(0, 1), left: () => move(-1, 0), right: () => move(1, 0), a: press, b: back, lb: () => page(-1), rb: () => page(1)};
+    for (const k in now) {
+      const rep = ['up', 'down', 'left', 'right'].includes(k);
+      if (now[k] && (!held[k] || (rep && t > next[k]))) { next[k] = t + (held[k] ? 90 : 380); go[k](); }
+      held[k] = now[k];
+    }
+    const s = (p.buttons[7] ? p.buttons[7].value : 0) - (p.buttons[6] ? p.buttons[6].value : 0) + (Math.abs(p.axes[3] || 0) > .25 ? p.axes[3] : 0);
+    if (Math.abs(s) > .1) (list ? inn : window).scrollBy(0, s * 18);
+    if (document.body.classList.contains('padon') && !list) find();
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
 </body>
 </html>

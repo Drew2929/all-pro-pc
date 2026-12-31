@@ -1,0 +1,286 @@
+season,week,round,date,weekday,kickoff_et,away,home,away_team,home_team,away_score,home_score,neutral,stadium
+2025,1,REG,2025-09-04,Thu,20:20,DAL,PHI,Dallas Cowboys,Philadelphia Eagles,20,24,0,Lincoln Financial Field
+2025,1,REG,2025-09-05,Fri,20:00,KC,SD,Kansas City Chiefs,Los Angeles Chargers,21,27,1,SoFi Stadium
+2025,1,REG,2025-09-07,Sun,13:00,TB,ATL,Tampa Bay Buccaneers,Atlanta Falcons,23,20,0,Mercedes-Benz Stadium
+2025,1,REG,2025-09-07,Sun,13:00,CIN,CLE,Cincinnati Bengals,Cleveland Browns,17,16,0,FirstEnergy Stadium
+2025,1,REG,2025-09-07,Sun,13:00,MIA,IND,Miami Dolphins,Indianapolis Colts,8,33,0,Lucas Oil Stadium
+2025,1,REG,2025-09-07,Sun,13:00,CAR,JAX,Carolina Panthers,Jacksonville Jaguars,10,26,0,TIAA Bank Stadium
+2025,1,REG,2025-09-07,Sun,13:00,OAK,NE,Las Vegas Raiders,New England Patriots,20,13,0,Gillette Stadium
+2025,1,REG,2025-09-07,Sun,13:00,ARI,NO,Arizona Cardinals,New Orleans Saints,20,13,0,Mercedes-Benz Superdome
+2025,1,REG,2025-09-07,Sun,13:00,PIT,NYJ,Pittsburgh Steelers,New York Jets,34,32,0,MetLife Stadium
+2025,1,REG,2025-09-07,Sun,13:00,NYG,WAS,New York Giants,Washington Commanders,6,21,0,FedExField
+2025,1,REG,2025-09-07,Sun,16:05,TEN,DEN,Tennessee Titans,Denver Broncos,12,20,0,Empower Field at Mile High
+2025,1,REG,2025-09-07,Sun,16:05,SF,SEA,San Francisco 49ers,Seattle Seahawks,17,13,0,Lumen Field
+2025,1,REG,2025-09-07,Sun,16:25,DET,GB,Detroit Lions,Green Bay Packers,13,27,0,Lambeau Field
+2025,1,REG,2025-09-07,Sun,16:25,HOU,STL,Houston Texans,Los Angeles Rams,9,14,0,SoFi Stadium
+2025,1,REG,2025-09-07,Sun,20:20,BAL,BUF,Baltimore Ravens,Buffalo Bills,40,41,0,New Era Field
+2025,1,REG,2025-09-08,Mon,20:15,MIN,CHI,Minnesota Vikings,Chicago Bears,27,24,0,Soldier Field
+2025,2,REG,2025-09-11,Thu,20:15,WAS,GB,Washington Commanders,Green Bay Packers,18,27,0,Lambeau Field
+2025,2,REG,2025-09-14,Sun,13:00,CLE,BAL,Cleveland Browns,Baltimore Ravens,17,41,0,M&T Bank Stadium
+2025,2,REG,2025-09-14,Sun,13:00,JAX,CIN,Jacksonville Jaguars,Cincinnati Bengals,27,31,0,Paycor Stadium
+2025,2,REG,2025-09-14,Sun,13:00,NYG,DAL,New York Giants,Dallas Cowboys,37,40,0,AT&T Stadium
+2025,2,REG,2025-09-14,Sun,13:00,CHI,DET,Chicago Bears,Detroit Lions,21,52,0,Ford Field
+2025,2,REG,2025-09-14,Sun,13:00,NE,MIA,New England Patriots,Miami Dolphins,33,27,0,Hard Rock Stadium
+2025,2,REG,2025-09-14,Sun,13:00,SF,NO,San Francisco 49ers,New Orleans Saints,26,21,0,Mercedes-Benz Superdome
+2025,2,REG,2025-09-14,Sun,13:00,BUF,NYJ,Buffalo Bills,New York Jets,30,10,0,MetLife Stadium
+2025,2,REG,2025-09-14,Sun,13:00,SEA,PIT,Seattle Seahawks,Pittsburgh Steelers,31,17,0,Acrisure Stadium
+2025,2,REG,2025-09-14,Sun,13:00,STL,TEN,Los Angeles Rams,Tennessee Titans,33,19,0,Nissan Stadium
+2025,2,REG,2025-09-14,Sun,16:05,CAR,ARI,Carolina Panthers,Arizona Cardinals,22,27,0,State Farm Stadium
+2025,2,REG,2025-09-14,Sun,16:05,DEN,IND,Denver Broncos,Indianapolis Colts,28,29,0,Lucas Oil Stadium
+2025,2,REG,2025-09-14,Sun,16:25,PHI,KC,Philadelphia Eagles,Kansas City Chiefs,20,17,0,GEHA Field at Arrowhead Stadium
+2025,2,REG,2025-09-14,Sun,20:20,ATL,MIN,Atlanta Falcons,Minnesota Vikings,22,6,0,U.S. Bank Stadium
+2025,2,REG,2025-09-15,Mon,19:00,TB,HOU,Tampa Bay Buccaneers,Houston Texans,20,19,0,NRG Stadium
+2025,2,REG,2025-09-15,Mon,22:00,SD,OAK,Los Angeles Chargers,Las Vegas Raiders,20,9,0,Allegiant Stadium
+2025,3,REG,2025-09-18,Thu,20:15,MIA,BUF,Miami Dolphins,Buffalo Bills,21,31,0,New Era Field
+2025,3,REG,2025-09-21,Sun,13:00,ATL,CAR,Atlanta Falcons,Carolina Panthers,0,30,0,Bank of America Stadium
+2025,3,REG,2025-09-21,Sun,13:00,GB,CLE,Green Bay Packers,Cleveland Browns,10,13,0,FirstEnergy Stadium
+2025,3,REG,2025-09-21,Sun,13:00,HOU,JAX,Houston Texans,Jacksonville Jaguars,10,17,0,TIAA Bank Stadium
+2025,3,REG,2025-09-21,Sun,13:00,CIN,MIN,Cincinnati Bengals,Minnesota Vikings,10,48,0,U.S. Bank Stadium
+2025,3,REG,2025-09-21,Sun,13:00,PIT,NE,Pittsburgh Steelers,New England Patriots,21,14,0,Gillette Stadium
+2025,3,REG,2025-09-21,Sun,13:00,STL,PHI,Los Angeles Rams,Philadelphia Eagles,26,33,0,Lincoln Financial Field
+2025,3,REG,2025-09-21,Sun,13:00,NYJ,TB,New York Jets,Tampa Bay Buccaneers,27,29,0,Raymond James Stadium
+2025,3,REG,2025-09-21,Sun,13:00,IND,TEN,Indianapolis Colts,Tennessee Titans,41,20,0,Nissan Stadium
+2025,3,REG,2025-09-21,Sun,13:00,OAK,WAS,Las Vegas Raiders,Washington Commanders,24,41,0,FedExField
+2025,3,REG,2025-09-21,Sun,16:05,DEN,SD,Denver Broncos,Los Angeles Chargers,20,23,0,SoFi Stadium
+2025,3,REG,2025-09-21,Sun,16:05,NO,SEA,New Orleans Saints,Seattle Seahawks,13,44,0,Lumen Field
+2025,3,REG,2025-09-21,Sun,16:25,DAL,CHI,Dallas Cowboys,Chicago Bears,14,31,0,Soldier Field
+2025,3,REG,2025-09-21,Sun,16:25,ARI,SF,Arizona Cardinals,San Francisco 49ers,15,16,0,Levi's Stadium
+2025,3,REG,2025-09-21,Sun,20:20,KC,NYG,Kansas City Chiefs,New York Giants,22,9,0,MetLife Stadium
+2025,3,REG,2025-09-22,Mon,20:15,DET,BAL,Detroit Lions,Baltimore Ravens,38,30,0,M&T Bank Stadium
+2025,4,REG,2025-09-25,Thu,20:15,SEA,ARI,Seattle Seahawks,Arizona Cardinals,23,20,0,State Farm Stadium
+2025,4,REG,2025-09-28,Sun,09:30,MIN,PIT,Minnesota Vikings,Pittsburgh Steelers,21,24,1,Acrisure Stadium
+2025,4,REG,2025-09-28,Sun,13:00,WAS,ATL,Washington Commanders,Atlanta Falcons,27,34,0,Mercedes-Benz Stadium
+2025,4,REG,2025-09-28,Sun,13:00,NO,BUF,New Orleans Saints,Buffalo Bills,19,31,0,New Era Field
+2025,4,REG,2025-09-28,Sun,13:00,CLE,DET,Cleveland Browns,Detroit Lions,10,34,0,Ford Field
+2025,4,REG,2025-09-28,Sun,13:00,TEN,HOU,Tennessee Titans,Houston Texans,0,26,0,NRG Stadium
+2025,4,REG,2025-09-28,Sun,13:00,CAR,NE,Carolina Panthers,New England Patriots,13,42,0,Gillette Stadium
+2025,4,REG,2025-09-28,Sun,13:00,SD,NYG,Los Angeles Chargers,New York Giants,18,21,0,MetLife Stadium
+2025,4,REG,2025-09-28,Sun,13:00,PHI,TB,Philadelphia Eagles,Tampa Bay Buccaneers,31,25,0,Raymond James Stadium
+2025,4,REG,2025-09-28,Sun,16:05,IND,STL,Indianapolis Colts,Los Angeles Rams,20,27,0,SoFi Stadium
+2025,4,REG,2025-09-28,Sun,16:05,JAX,SF,Jacksonville Jaguars,San Francisco 49ers,26,21,0,Levi's Stadium
+2025,4,REG,2025-09-28,Sun,16:25,BAL,KC,Baltimore Ravens,Kansas City Chiefs,20,37,0,GEHA Field at Arrowhead Stadium
+2025,4,REG,2025-09-28,Sun,16:25,CHI,OAK,Chicago Bears,Las Vegas Raiders,25,24,0,Allegiant Stadium
+2025,4,REG,2025-09-28,Sun,20:20,GB,DAL,Green Bay Packers,Dallas Cowboys,40,40,0,AT&T Stadium
+2025,4,REG,2025-09-29,Mon,19:15,NYJ,MIA,New York Jets,Miami Dolphins,21,27,0,Hard Rock Stadium
+2025,4,REG,2025-09-29,Mon,20:15,CIN,DEN,Cincinnati Bengals,Denver Broncos,3,28,0,Empower Field at Mile High
+2025,5,REG,2025-10-02,Thu,20:15,SF,STL,San Francisco 49ers,Los Angeles Rams,26,23,0,SoFi Stadium
+2025,5,REG,2025-10-05,Sun,09:30,MIN,CLE,Minnesota Vikings,Cleveland Browns,21,17,1,FirstEnergy Stadium
+2025,5,REG,2025-10-05,Sun,13:00,HOU,BAL,Houston Texans,Baltimore Ravens,44,10,0,M&T Bank Stadium
+2025,5,REG,2025-10-05,Sun,13:00,MIA,CAR,Miami Dolphins,Carolina Panthers,24,27,0,Bank of America Stadium
+2025,5,REG,2025-10-05,Sun,13:00,OAK,IND,Las Vegas Raiders,Indianapolis Colts,6,40,0,Lucas Oil Stadium
+2025,5,REG,2025-10-05,Sun,13:00,NYG,NO,New York Giants,New Orleans Saints,14,26,0,Mercedes-Benz Superdome
+2025,5,REG,2025-10-05,Sun,13:00,DAL,NYJ,Dallas Cowboys,New York Jets,37,22,0,MetLife Stadium
+2025,5,REG,2025-10-05,Sun,13:00,DEN,PHI,Denver Broncos,Philadelphia Eagles,21,17,0,Lincoln Financial Field
+2025,5,REG,2025-10-05,Sun,16:05,TEN,ARI,Tennessee Titans,Arizona Cardinals,22,21,0,State Farm Stadium
+2025,5,REG,2025-10-05,Sun,16:05,TB,SEA,Tampa Bay Buccaneers,Seattle Seahawks,38,35,0,Lumen Field
+2025,5,REG,2025-10-05,Sun,16:25,DET,CIN,Detroit Lions,Cincinnati Bengals,37,24,0,Paycor Stadium
+2025,5,REG,2025-10-05,Sun,16:25,WAS,SD,Washington Commanders,Los Angeles Chargers,27,10,0,SoFi Stadium
+2025,5,REG,2025-10-05,Sun,20:20,NE,BUF,New England Patriots,Buffalo Bills,23,20,0,New Era Field
+2025,5,REG,2025-10-06,Mon,20:15,KC,JAX,Kansas City Chiefs,Jacksonville Jaguars,28,31,0,TIAA Bank Stadium
+2025,6,REG,2025-10-09,Thu,20:15,PHI,NYG,Philadelphia Eagles,New York Giants,17,34,0,MetLife Stadium
+2025,6,REG,2025-10-12,Sun,09:30,DEN,NYJ,Denver Broncos,New York Jets,13,11,1,MetLife Stadium
+2025,6,REG,2025-10-12,Sun,13:00,STL,BAL,Los Angeles Rams,Baltimore Ravens,17,3,0,M&T Bank Stadium
+2025,6,REG,2025-10-12,Sun,13:00,DAL,CAR,Dallas Cowboys,Carolina Panthers,27,30,0,Bank of America Stadium
+2025,6,REG,2025-10-12,Sun,13:00,ARI,IND,Arizona Cardinals,Indianapolis Colts,27,31,0,Lucas Oil Stadium
+2025,6,REG,2025-10-12,Sun,13:00,SEA,JAX,Seattle Seahawks,Jacksonville Jaguars,20,12,0,TIAA Bank Stadium
+2025,6,REG,2025-10-12,Sun,13:00,SD,MIA,Los Angeles Chargers,Miami Dolphins,29,27,0,Hard Rock Stadium
+2025,6,REG,2025-10-12,Sun,13:00,NE,NO,New England Patriots,New Orleans Saints,25,19,0,Mercedes-Benz Superdome
+2025,6,REG,2025-10-12,Sun,13:00,CLE,PIT,Cleveland Browns,Pittsburgh Steelers,9,23,0,Acrisure Stadium
+2025,6,REG,2025-10-12,Sun,16:05,TEN,OAK,Tennessee Titans,Las Vegas Raiders,10,20,0,Allegiant Stadium
+2025,6,REG,2025-10-12,Sun,16:25,CIN,GB,Cincinnati Bengals,Green Bay Packers,18,27,0,Lambeau Field
+2025,6,REG,2025-10-12,Sun,16:25,SF,TB,San Francisco 49ers,Tampa Bay Buccaneers,19,30,0,Raymond James Stadium
+2025,6,REG,2025-10-12,Sun,20:20,DET,KC,Detroit Lions,Kansas City Chiefs,17,30,0,GEHA Field at Arrowhead Stadium
+2025,6,REG,2025-10-13,Mon,19:15,BUF,ATL,Buffalo Bills,Atlanta Falcons,14,24,0,Mercedes-Benz Stadium
+2025,6,REG,2025-10-13,Mon,20:15,CHI,WAS,Chicago Bears,Washington Commanders,25,24,0,FedExField
+2025,7,REG,2025-10-16,Thu,20:15,PIT,CIN,Pittsburgh Steelers,Cincinnati Bengals,31,33,0,Paycor Stadium
+2025,7,REG,2025-10-19,Sun,09:30,STL,JAX,Los Angeles Rams,Jacksonville Jaguars,35,7,1,TIAA Bank Stadium
+2025,7,REG,2025-10-19,Sun,13:00,NO,CHI,New Orleans Saints,Chicago Bears,14,26,0,Soldier Field
+2025,7,REG,2025-10-19,Sun,13:00,MIA,CLE,Miami Dolphins,Cleveland Browns,6,31,0,FirstEnergy Stadium
+2025,7,REG,2025-10-19,Sun,13:00,OAK,KC,Las Vegas Raiders,Kansas City Chiefs,0,31,0,GEHA Field at Arrowhead Stadium
+2025,7,REG,2025-10-19,Sun,13:00,PHI,MIN,Philadelphia Eagles,Minnesota Vikings,28,22,0,U.S. Bank Stadium
+2025,7,REG,2025-10-19,Sun,13:00,CAR,NYJ,Carolina Panthers,New York Jets,13,6,0,MetLife Stadium
+2025,7,REG,2025-10-19,Sun,13:00,NE,TEN,New England Patriots,Tennessee Titans,31,13,0,Nissan Stadium
+2025,7,REG,2025-10-19,Sun,16:05,NYG,DEN,New York Giants,Denver Broncos,32,33,0,Empower Field at Mile High
+2025,7,REG,2025-10-19,Sun,16:05,IND,SD,Indianapolis Colts,Los Angeles Chargers,38,24,0,SoFi Stadium
+2025,7,REG,2025-10-19,Sun,16:25,GB,ARI,Green Bay Packers,Arizona Cardinals,27,23,0,State Farm Stadium
+2025,7,REG,2025-10-19,Sun,16:25,WAS,DAL,Washington Commanders,Dallas Cowboys,22,44,0,AT&T Stadium
+2025,7,REG,2025-10-19,Sun,20:20,ATL,SF,Atlanta Falcons,San Francisco 49ers,10,20,0,Levi's Stadium
+2025,7,REG,2025-10-20,Mon,19:00,TB,DET,Tampa Bay Buccaneers,Detroit Lions,9,24,0,Ford Field
+2025,7,REG,2025-10-20,Mon,22:00,HOU,SEA,Houston Texans,Seattle Seahawks,19,27,0,Lumen Field
+2025,8,REG,2025-10-23,Thu,20:15,MIN,SD,Minnesota Vikings,Los Angeles Chargers,10,37,0,SoFi Stadium
+2025,8,REG,2025-10-26,Sun,13:00,MIA,ATL,Miami Dolphins,Atlanta Falcons,34,10,0,Mercedes-Benz Stadium
+2025,8,REG,2025-10-26,Sun,13:00,CHI,BAL,Chicago Bears,Baltimore Ravens,16,30,0,M&T Bank Stadium
+2025,8,REG,2025-10-26,Sun,13:00,BUF,CAR,Buffalo Bills,Carolina Panthers,40,9,0,Bank of America Stadium
+2025,8,REG,2025-10-26,Sun,13:00,NYJ,CIN,New York Jets,Cincinnati Bengals,39,38,0,Paycor Stadium
+2025,8,REG,2025-10-26,Sun,13:00,SF,HOU,San Francisco 49ers,Houston Texans,15,26,0,NRG Stadium
+2025,8,REG,2025-10-26,Sun,13:00,CLE,NE,Cleveland Browns,New England Patriots,13,32,0,Gillette Stadium
+2025,8,REG,2025-10-26,Sun,13:00,NYG,PHI,New York Giants,Philadelphia Eagles,20,38,0,Lincoln Financial Field
+2025,8,REG,2025-10-26,Sun,16:05,TB,NO,Tampa Bay Buccaneers,New Orleans Saints,23,3,0,Mercedes-Benz Superdome
+2025,8,REG,2025-10-26,Sun,16:25,DAL,DEN,Dallas Cowboys,Denver Broncos,24,44,0,Empower Field at Mile High
+2025,8,REG,2025-10-26,Sun,16:25,TEN,IND,Tennessee Titans,Indianapolis Colts,14,38,0,Lucas Oil Stadium
+2025,8,REG,2025-10-26,Sun,20:20,GB,PIT,Green Bay Packers,Pittsburgh Steelers,35,25,0,Acrisure Stadium
+2025,8,REG,2025-10-27,Mon,20:15,WAS,KC,Washington Commanders,Kansas City Chiefs,7,28,0,GEHA Field at Arrowhead Stadium
+2025,9,REG,2025-10-30,Thu,20:15,BAL,MIA,Baltimore Ravens,Miami Dolphins,28,6,0,Hard Rock Stadium
+2025,9,REG,2025-11-02,Sun,13:00,CHI,CIN,Chicago Bears,Cincinnati Bengals,47,42,0,Paycor Stadium
+2025,9,REG,2025-11-02,Sun,13:00,MIN,DET,Minnesota Vikings,Detroit Lions,27,24,0,Ford Field
+2025,9,REG,2025-11-02,Sun,13:00,CAR,GB,Carolina Panthers,Green Bay Packers,16,13,0,Lambeau Field
+2025,9,REG,2025-11-02,Sun,13:00,DEN,HOU,Denver Broncos,Houston Texans,18,15,0,NRG Stadium
+2025,9,REG,2025-11-02,Sun,13:00,ATL,NE,Atlanta Falcons,New England Patriots,23,24,0,Gillette Stadium
+2025,9,REG,2025-11-02,Sun,13:00,SF,NYG,San Francisco 49ers,New York Giants,34,24,0,MetLife Stadium
+2025,9,REG,2025-11-02,Sun,13:00,IND,PIT,Indianapolis Colts,Pittsburgh Steelers,20,27,0,Acrisure Stadium
+2025,9,REG,2025-11-02,Sun,13:00,SD,TEN,Los Angeles Chargers,Tennessee Titans,27,20,0,Nissan Stadium
+2025,9,REG,2025-11-02,Sun,16:05,NO,STL,New Orleans Saints,Los Angeles Rams,10,34,0,SoFi Stadium
+2025,9,REG,2025-11-02,Sun,16:05,JAX,OAK,Jacksonville Jaguars,Las Vegas Raiders,30,29,0,Allegiant Stadium
+2025,9,REG,2025-11-02,Sun,16:25,KC,BUF,Kansas City Chiefs,Buffalo Bills,21,28,0,New Era Field
+2025,9,REG,2025-11-02,Sun,20:20,SEA,WAS,Seattle Seahawks,Washington Commanders,38,14,0,FedExField
+2025,9,REG,2025-11-03,Mon,20:15,ARI,DAL,Arizona Cardinals,Dallas Cowboys,27,17,0,AT&T Stadium
+2025,10,REG,2025-11-06,Thu,20:15,OAK,DEN,Las Vegas Raiders,Denver Broncos,7,10,0,Empower Field at Mile High
+2025,10,REG,2025-11-09,Sun,09:30,ATL,IND,Atlanta Falcons,Indianapolis Colts,25,31,1,Lucas Oil Stadium
+2025,10,REG,2025-11-09,Sun,13:00,NO,CAR,New Orleans Saints,Carolina Panthers,17,7,0,Bank of America Stadium
+2025,10,REG,2025-11-09,Sun,13:00,NYG,CHI,New York Giants,Chicago Bears,20,24,0,Soldier Field
+2025,10,REG,2025-11-09,Sun,13:00,JAX,HOU,Jacksonville Jaguars,Houston Texans,29,36,0,NRG Stadium
+2025,10,REG,2025-11-09,Sun,13:00,BUF,MIA,Buffalo Bills,Miami Dolphins,13,30,0,Hard Rock Stadium
+2025,10,REG,2025-11-09,Sun,13:00,BAL,MIN,Baltimore Ravens,Minnesota Vikings,27,19,0,U.S. Bank Stadium
+2025,10,REG,2025-11-09,Sun,13:00,CLE,NYJ,Cleveland Browns,New York Jets,20,27,0,MetLife Stadium
+2025,10,REG,2025-11-09,Sun,13:00,NE,TB,New England Patriots,Tampa Bay Buccaneers,28,23,0,Raymond James Stadium
+2025,10,REG,2025-11-09,Sun,16:05,ARI,SEA,Arizona Cardinals,Seattle Seahawks,22,44,0,Lumen Field
+2025,10,REG,2025-11-09,Sun,16:25,STL,SF,Los Angeles Rams,San Francisco 49ers,42,26,0,Levi's Stadium
+2025,10,REG,2025-11-09,Sun,16:25,DET,WAS,Detroit Lions,Washington Commanders,44,22,0,FedExField
+2025,10,REG,2025-11-09,Sun,20:20,PIT,SD,Pittsburgh Steelers,Los Angeles Chargers,10,25,0,SoFi Stadium
+2025,10,REG,2025-11-10,Mon,20:15,PHI,GB,Philadelphia Eagles,Green Bay Packers,10,7,0,Lambeau Field
+2025,11,REG,2025-11-13,Thu,20:15,NYJ,NE,New York Jets,New England Patriots,14,27,0,Gillette Stadium
+2025,11,REG,2025-11-16,Sun,09:30,WAS,MIA,Washington Commanders,Miami Dolphins,13,16,1,Hard Rock Stadium
+2025,11,REG,2025-11-16,Sun,13:00,CAR,ATL,Carolina Panthers,Atlanta Falcons,30,27,0,Mercedes-Benz Stadium
+2025,11,REG,2025-11-16,Sun,13:00,TB,BUF,Tampa Bay Buccaneers,Buffalo Bills,32,44,0,New Era Field
+2025,11,REG,2025-11-16,Sun,13:00,SD,JAX,Los Angeles Chargers,Jacksonville Jaguars,6,35,0,TIAA Bank Stadium
+2025,11,REG,2025-11-16,Sun,13:00,CHI,MIN,Chicago Bears,Minnesota Vikings,19,17,0,U.S. Bank Stadium
+2025,11,REG,2025-11-16,Sun,13:00,GB,NYG,Green Bay Packers,New York Giants,27,20,0,MetLife Stadium
+2025,11,REG,2025-11-16,Sun,13:00,CIN,PIT,Cincinnati Bengals,Pittsburgh Steelers,12,34,0,Acrisure Stadium
+2025,11,REG,2025-11-16,Sun,13:00,HOU,TEN,Houston Texans,Tennessee Titans,16,13,0,Nissan Stadium
+2025,11,REG,2025-11-16,Sun,16:05,SF,ARI,San Francisco 49ers,Arizona Cardinals,41,22,0,State Farm Stadium
+2025,11,REG,2025-11-16,Sun,16:05,SEA,STL,Seattle Seahawks,Los Angeles Rams,19,21,0,SoFi Stadium
+2025,11,REG,2025-11-16,Sun,16:25,BAL,CLE,Baltimore Ravens,Cleveland Browns,23,16,0,FirstEnergy Stadium
+2025,11,REG,2025-11-16,Sun,16:25,KC,DEN,Kansas City Chiefs,Denver Broncos,19,22,0,Empower Field at Mile High
+2025,11,REG,2025-11-16,Sun,20:20,DET,PHI,Detroit Lions,Philadelphia Eagles,9,16,0,Lincoln Financial Field
+2025,11,REG,2025-11-17,Mon,20:15,DAL,OAK,Dallas Cowboys,Las Vegas Raiders,33,16,0,Allegiant Stadium
+2025,12,REG,2025-11-20,Thu,20:15,BUF,HOU,Buffalo Bills,Houston Texans,19,23,0,NRG Stadium
+2025,12,REG,2025-11-23,Sun,13:00,NYJ,BAL,New York Jets,Baltimore Ravens,10,23,0,M&T Bank Stadium
+2025,12,REG,2025-11-23,Sun,13:00,PIT,CHI,Pittsburgh Steelers,Chicago Bears,28,31,0,Soldier Field
+2025,12,REG,2025-11-23,Sun,13:00,NE,CIN,New England Patriots,Cincinnati Bengals,26,20,0,Paycor Stadium
+2025,12,REG,2025-11-23,Sun,13:00,NYG,DET,New York Giants,Detroit Lions,27,34,0,Ford Field
+2025,12,REG,2025-11-23,Sun,13:00,MIN,GB,Minnesota Vikings,Green Bay Packers,6,23,0,Lambeau Field
+2025,12,REG,2025-11-23,Sun,13:00,IND,KC,Indianapolis Colts,Kansas City Chiefs,20,23,0,GEHA Field at Arrowhead Stadium
+2025,12,REG,2025-11-23,Sun,13:00,SEA,TEN,Seattle Seahawks,Tennessee Titans,30,24,0,Nissan Stadium
+2025,12,REG,2025-11-23,Sun,16:05,JAX,ARI,Jacksonville Jaguars,Arizona Cardinals,27,24,0,State Farm Stadium
+2025,12,REG,2025-11-23,Sun,16:05,CLE,OAK,Cleveland Browns,Las Vegas Raiders,24,10,0,Allegiant Stadium
+2025,12,REG,2025-11-23,Sun,16:25,PHI,DAL,Philadelphia Eagles,Dallas Cowboys,21,24,0,AT&T Stadium
+2025,12,REG,2025-11-23,Sun,16:25,ATL,NO,Atlanta Falcons,New Orleans Saints,24,10,0,Mercedes-Benz Superdome
+2025,12,REG,2025-11-23,Sun,20:20,TB,STL,Tampa Bay Buccaneers,Los Angeles Rams,7,34,0,SoFi Stadium
+2025,12,REG,2025-11-24,Mon,20:15,CAR,SF,Carolina Panthers,San Francisco 49ers,9,20,0,Levi's Stadium
+2025,13,REG,2025-11-27,Thu,13:00,GB,DET,Green Bay Packers,Detroit Lions,31,24,0,Ford Field
+2025,13,REG,2025-11-27,Thu,16:30,KC,DAL,Kansas City Chiefs,Dallas Cowboys,28,31,0,AT&T Stadium
+2025,13,REG,2025-11-27,Thu,20:20,CIN,BAL,Cincinnati Bengals,Baltimore Ravens,32,14,0,M&T Bank Stadium
+2025,13,REG,2025-11-28,Fri,15:00,CHI,PHI,Chicago Bears,Philadelphia Eagles,24,15,0,Lincoln Financial Field
+2025,13,REG,2025-11-30,Sun,13:00,STL,CAR,Los Angeles Rams,Carolina Panthers,28,31,0,Bank of America Stadium
+2025,13,REG,2025-11-30,Sun,13:00,SF,CLE,San Francisco 49ers,Cleveland Browns,26,8,0,FirstEnergy Stadium
+2025,13,REG,2025-11-30,Sun,13:00,HOU,IND,Houston Texans,Indianapolis Colts,20,16,0,Lucas Oil Stadium
+2025,13,REG,2025-11-30,Sun,13:00,NO,MIA,New Orleans Saints,Miami Dolphins,17,21,0,Hard Rock Stadium
+2025,13,REG,2025-11-30,Sun,13:00,ATL,NYJ,Atlanta Falcons,New York Jets,24,27,0,MetLife Stadium
+2025,13,REG,2025-11-30,Sun,13:00,ARI,TB,Arizona Cardinals,Tampa Bay Buccaneers,17,20,0,Raymond James Stadium
+2025,13,REG,2025-11-30,Sun,13:00,JAX,TEN,Jacksonville Jaguars,Tennessee Titans,25,3,0,Nissan Stadium
+2025,13,REG,2025-11-30,Sun,16:05,MIN,SEA,Minnesota Vikings,Seattle Seahawks,0,26,0,Lumen Field
+2025,13,REG,2025-11-30,Sun,16:25,OAK,SD,Las Vegas Raiders,Los Angeles Chargers,14,31,0,SoFi Stadium
+2025,13,REG,2025-11-30,Sun,16:25,BUF,PIT,Buffalo Bills,Pittsburgh Steelers,26,7,0,Acrisure Stadium
+2025,13,REG,2025-11-30,Sun,20:20,DEN,WAS,Denver Broncos,Washington Commanders,27,26,0,FedExField
+2025,13,REG,2025-12-01,Mon,20:15,NYG,NE,New York Giants,New England Patriots,15,33,0,Gillette Stadium
+2025,14,REG,2025-12-04,Thu,20:15,DAL,DET,Dallas Cowboys,Detroit Lions,30,44,0,Ford Field
+2025,14,REG,2025-12-07,Sun,13:00,SEA,ATL,Seattle Seahawks,Atlanta Falcons,37,9,0,Mercedes-Benz Stadium
+2025,14,REG,2025-12-07,Sun,13:00,PIT,BAL,Pittsburgh Steelers,Baltimore Ravens,27,22,0,M&T Bank Stadium
+2025,14,REG,2025-12-07,Sun,13:00,CIN,BUF,Cincinnati Bengals,Buffalo Bills,34,39,0,New Era Field
+2025,14,REG,2025-12-07,Sun,13:00,TEN,CLE,Tennessee Titans,Cleveland Browns,31,29,0,FirstEnergy Stadium
+2025,14,REG,2025-12-07,Sun,13:00,IND,JAX,Indianapolis Colts,Jacksonville Jaguars,19,36,0,TIAA Bank Stadium
+2025,14,REG,2025-12-07,Sun,13:00,WAS,MIN,Washington Commanders,Minnesota Vikings,0,31,0,U.S. Bank Stadium
+2025,14,REG,2025-12-07,Sun,13:00,MIA,NYJ,Miami Dolphins,New York Jets,34,10,0,MetLife Stadium
+2025,14,REG,2025-12-07,Sun,13:00,NO,TB,New Orleans Saints,Tampa Bay Buccaneers,24,20,0,Raymond James Stadium
+2025,14,REG,2025-12-07,Sun,16:05,DEN,OAK,Denver Broncos,Las Vegas Raiders,24,17,0,Allegiant Stadium
+2025,14,REG,2025-12-07,Sun,16:25,STL,ARI,Los Angeles Rams,Arizona Cardinals,45,17,0,State Farm Stadium
+2025,14,REG,2025-12-07,Sun,16:25,CHI,GB,Chicago Bears,Green Bay Packers,21,28,0,Lambeau Field
+2025,14,REG,2025-12-07,Sun,20:20,HOU,KC,Houston Texans,Kansas City Chiefs,20,10,0,GEHA Field at Arrowhead Stadium
+2025,14,REG,2025-12-08,Mon,20:15,PHI,SD,Philadelphia Eagles,Los Angeles Chargers,19,22,0,SoFi Stadium
+2025,15,REG,2025-12-11,Thu,20:15,ATL,TB,Atlanta Falcons,Tampa Bay Buccaneers,29,28,0,Raymond James Stadium
+2025,15,REG,2025-12-14,Sun,13:00,CLE,CHI,Cleveland Browns,Chicago Bears,3,31,0,Soldier Field
+2025,15,REG,2025-12-14,Sun,13:00,BAL,CIN,Baltimore Ravens,Cincinnati Bengals,24,0,0,Paycor Stadium
+2025,15,REG,2025-12-14,Sun,13:00,ARI,HOU,Arizona Cardinals,Houston Texans,20,40,0,NRG Stadium
+2025,15,REG,2025-12-14,Sun,13:00,NYJ,JAX,New York Jets,Jacksonville Jaguars,20,48,0,TIAA Bank Stadium
+2025,15,REG,2025-12-14,Sun,13:00,SD,KC,Los Angeles Chargers,Kansas City Chiefs,16,13,0,GEHA Field at Arrowhead Stadium
+2025,15,REG,2025-12-14,Sun,13:00,BUF,NE,Buffalo Bills,New England Patriots,35,31,0,Gillette Stadium
+2025,15,REG,2025-12-14,Sun,13:00,WAS,NYG,Washington Commanders,New York Giants,29,21,0,MetLife Stadium
+2025,15,REG,2025-12-14,Sun,13:00,OAK,PHI,Las Vegas Raiders,Philadelphia Eagles,0,31,0,Lincoln Financial Field
+2025,15,REG,2025-12-14,Sun,16:25,GB,DEN,Green Bay Packers,Denver Broncos,26,34,0,Empower Field at Mile High
+2025,15,REG,2025-12-14,Sun,16:25,DET,STL,Detroit Lions,Los Angeles Rams,34,41,0,SoFi Stadium
+2025,15,REG,2025-12-14,Sun,16:25,CAR,NO,Carolina Panthers,New Orleans Saints,17,20,0,Mercedes-Benz Superdome
+2025,15,REG,2025-12-14,Sun,16:25,IND,SEA,Indianapolis Colts,Seattle Seahawks,16,18,0,Lumen Field
+2025,15,REG,2025-12-14,Sun,16:25,TEN,SF,Tennessee Titans,San Francisco 49ers,24,37,0,Levi's Stadium
+2025,15,REG,2025-12-14,Sun,20:20,MIN,DAL,Minnesota Vikings,Dallas Cowboys,34,26,0,AT&T Stadium
+2025,15,REG,2025-12-15,Mon,20:15,MIA,PIT,Miami Dolphins,Pittsburgh Steelers,15,28,0,Acrisure Stadium
+2025,16,REG,2025-12-18,Thu,20:15,STL,SEA,Los Angeles Rams,Seattle Seahawks,37,38,0,Lumen Field
+2025,16,REG,2025-12-20,Sat,17:00,PHI,WAS,Philadelphia Eagles,Washington Commanders,29,18,0,FedExField
+2025,16,REG,2025-12-20,Sat,20:20,GB,CHI,Green Bay Packers,Chicago Bears,16,22,0,Soldier Field
+2025,16,REG,2025-12-21,Sun,13:00,TB,CAR,Tampa Bay Buccaneers,Carolina Panthers,20,23,0,Bank of America Stadium
+2025,16,REG,2025-12-21,Sun,13:00,BUF,CLE,Buffalo Bills,Cleveland Browns,23,20,0,FirstEnergy Stadium
+2025,16,REG,2025-12-21,Sun,13:00,SD,DAL,Los Angeles Chargers,Dallas Cowboys,34,17,0,AT&T Stadium
+2025,16,REG,2025-12-21,Sun,13:00,CIN,MIA,Cincinnati Bengals,Miami Dolphins,45,21,0,Hard Rock Stadium
+2025,16,REG,2025-12-21,Sun,13:00,NYJ,NO,New York Jets,New Orleans Saints,6,29,0,Mercedes-Benz Superdome
+2025,16,REG,2025-12-21,Sun,13:00,MIN,NYG,Minnesota Vikings,New York Giants,16,13,0,MetLife Stadium
+2025,16,REG,2025-12-21,Sun,13:00,KC,TEN,Kansas City Chiefs,Tennessee Titans,9,26,0,Nissan Stadium
+2025,16,REG,2025-12-21,Sun,16:05,ATL,ARI,Atlanta Falcons,Arizona Cardinals,26,19,0,State Farm Stadium
+2025,16,REG,2025-12-21,Sun,16:05,JAX,DEN,Jacksonville Jaguars,Denver Broncos,34,20,0,Empower Field at Mile High
+2025,16,REG,2025-12-21,Sun,16:25,PIT,DET,Pittsburgh Steelers,Detroit Lions,29,24,0,Ford Field
+2025,16,REG,2025-12-21,Sun,16:25,OAK,HOU,Las Vegas Raiders,Houston Texans,21,23,0,NRG Stadium
+2025,16,REG,2025-12-21,Sun,20:20,NE,BAL,New England Patriots,Baltimore Ravens,28,24,0,M&T Bank Stadium
+2025,16,REG,2025-12-22,Mon,20:15,SF,IND,San Francisco 49ers,Indianapolis Colts,48,27,0,Lucas Oil Stadium
+2025,17,REG,2025-12-25,Thu,13:00,DAL,WAS,Dallas Cowboys,Washington Commanders,30,23,0,FedExField
+2025,17,REG,2025-12-25,Thu,16:30,DET,MIN,Detroit Lions,Minnesota Vikings,10,23,0,U.S. Bank Stadium
+2025,17,REG,2025-12-25,Thu,20:15,DEN,KC,Denver Broncos,Kansas City Chiefs,20,13,0,GEHA Field at Arrowhead Stadium
+2025,17,REG,2025-12-27,Sat,16:30,HOU,SD,Houston Texans,Los Angeles Chargers,20,16,0,SoFi Stadium
+2025,17,REG,2025-12-27,Sat,20:00,BAL,GB,Baltimore Ravens,Green Bay Packers,41,24,0,Lambeau Field
+2025,17,REG,2025-12-28,Sun,13:00,SEA,CAR,Seattle Seahawks,Carolina Panthers,27,10,0,Bank of America Stadium
+2025,17,REG,2025-12-28,Sun,13:00,ARI,CIN,Arizona Cardinals,Cincinnati Bengals,14,37,0,Paycor Stadium
+2025,17,REG,2025-12-28,Sun,13:00,PIT,CLE,Pittsburgh Steelers,Cleveland Browns,6,13,0,FirstEnergy Stadium
+2025,17,REG,2025-12-28,Sun,13:00,JAX,IND,Jacksonville Jaguars,Indianapolis Colts,23,17,0,Lucas Oil Stadium
+2025,17,REG,2025-12-28,Sun,13:00,TB,MIA,Tampa Bay Buccaneers,Miami Dolphins,17,20,0,Hard Rock Stadium
+2025,17,REG,2025-12-28,Sun,13:00,NE,NYJ,New England Patriots,New York Jets,42,10,0,MetLife Stadium
+2025,17,REG,2025-12-28,Sun,13:00,NO,TEN,New Orleans Saints,Tennessee Titans,34,26,0,Nissan Stadium
+2025,17,REG,2025-12-28,Sun,16:05,NYG,OAK,New York Giants,Las Vegas Raiders,34,10,0,Allegiant Stadium
+2025,17,REG,2025-12-28,Sun,16:25,PHI,BUF,Philadelphia Eagles,Buffalo Bills,13,12,0,New Era Field
+2025,17,REG,2025-12-28,Sun,20:20,CHI,SF,Chicago Bears,San Francisco 49ers,38,42,0,Levi's Stadium
+2025,17,REG,2025-12-29,Mon,20:15,STL,ATL,Los Angeles Rams,Atlanta Falcons,24,27,0,Mercedes-Benz Stadium
+2025,18,REG,2026-01-03,Sat,16:30,CAR,TB,Carolina Panthers,Tampa Bay Buccaneers,14,16,0,Raymond James Stadium
+2025,18,REG,2026-01-03,Sat,20:00,SEA,SF,Seattle Seahawks,San Francisco 49ers,13,3,0,Levi's Stadium
+2025,18,REG,2026-01-04,Sun,13:00,NO,ATL,New Orleans Saints,Atlanta Falcons,17,19,0,Mercedes-Benz Stadium
+2025,18,REG,2026-01-04,Sun,13:00,CLE,CIN,Cleveland Browns,Cincinnati Bengals,20,18,0,Paycor Stadium
+2025,18,REG,2026-01-04,Sun,13:00,IND,HOU,Indianapolis Colts,Houston Texans,30,38,0,NRG Stadium
+2025,18,REG,2026-01-04,Sun,13:00,TEN,JAX,Tennessee Titans,Jacksonville Jaguars,7,41,0,TIAA Bank Stadium
+2025,18,REG,2026-01-04,Sun,13:00,GB,MIN,Green Bay Packers,Minnesota Vikings,3,16,0,U.S. Bank Stadium
+2025,18,REG,2026-01-04,Sun,13:00,DAL,NYG,Dallas Cowboys,New York Giants,17,34,0,MetLife Stadium
+2025,18,REG,2026-01-04,Sun,16:25,NYJ,BUF,New York Jets,Buffalo Bills,8,35,0,New Era Field
+2025,18,REG,2026-01-04,Sun,16:25,DET,CHI,Detroit Lions,Chicago Bears,19,16,0,Soldier Field
+2025,18,REG,2026-01-04,Sun,16:25,SD,DEN,Los Angeles Chargers,Denver Broncos,3,19,0,Empower Field at Mile High
+2025,18,REG,2026-01-04,Sun,16:25,ARI,STL,Arizona Cardinals,Los Angeles Rams,20,37,0,SoFi Stadium
+2025,18,REG,2026-01-04,Sun,16:25,KC,OAK,Kansas City Chiefs,Las Vegas Raiders,12,14,0,Allegiant Stadium
+2025,18,REG,2026-01-04,Sun,16:25,MIA,NE,Miami Dolphins,New England Patriots,10,38,0,Gillette Stadium
+2025,18,REG,2026-01-04,Sun,16:25,WAS,PHI,Washington Commanders,Philadelphia Eagles,24,17,0,Lincoln Financial Field
+2025,18,REG,2026-01-04,Sun,20:20,BAL,PIT,Baltimore Ravens,Pittsburgh Steelers,24,26,0,Acrisure Stadium
+2025,19,WC,2026-01-10,Sat,16:30,STL,CAR,Los Angeles Rams,Carolina Panthers,34,31,0,Bank of America Stadium
+2025,19,WC,2026-01-10,Sat,20:00,GB,CHI,Green Bay Packers,Chicago Bears,27,31,0,Soldier Field
+2025,19,WC,2026-01-11,Sun,13:00,BUF,JAX,Buffalo Bills,Jacksonville Jaguars,27,24,0,TIAA Bank Stadium
+2025,19,WC,2026-01-11,Sun,16:30,SF,PHI,San Francisco 49ers,Philadelphia Eagles,23,19,0,Lincoln Financial Field
+2025,19,WC,2026-01-11,Sun,20:00,SD,NE,Los Angeles Chargers,New England Patriots,3,16,0,Gillette Stadium
+2025,19,WC,2026-01-12,Mon,20:00,HOU,PIT,Houston Texans,Pittsburgh Steelers,30,6,0,Acrisure Stadium
+2025,20,DIV,2026-01-17,Sat,16:30,BUF,DEN,Buffalo Bills,Denver Broncos,30,33,0,Empower Field at Mile High
+2025,20,DIV,2026-01-17,Sat,20:00,SF,SEA,San Francisco 49ers,Seattle Seahawks,6,41,0,Lumen Field
+2025,20,DIV,2026-01-18,Sun,15:00,HOU,NE,Houston Texans,New England Patriots,16,28,0,Gillette Stadium
+2025,20,DIV,2026-01-18,Sun,18:30,STL,CHI,Los Angeles Rams,Chicago Bears,20,17,0,Soldier Field
+2025,21,CON,2026-01-25,Sun,15:00,NE,DEN,New England Patriots,Denver Broncos,10,7,0,Empower Field at Mile High
+2025,21,CON,2026-01-25,Sun,18:30,STL,SEA,Los Angeles Rams,Seattle Seahawks,27,31,0,Lumen Field
+2025,22,SB,2026-02-08,Sun,18:30,SEA,NE,Seattle Seahawks,New England Patriots,29,13,1,Levi's Stadium

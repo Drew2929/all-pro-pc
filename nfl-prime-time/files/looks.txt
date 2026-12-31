@@ -1,0 +1,4 @@
+# name|key|default|help|choice 0|choice 1|...   key: --option for the game, dir:folder (renamed with _ when off), or madden_look
+Madden grass|dir:bin/stadiums/Madden Grass|1|Madden's standing grass on the field. The team logos, lines and end zones stay.|Off|On
+Weather|--npt_weather|0|Every game in this weather. As scheduled leaves it to the game. Covered stadiums stay dry.|As scheduled|Clear|Rain|Snow
+Towels|--npt_towels|1|Players wear a towel on the belt.|Off|Some players|Everyone

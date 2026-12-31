@@ -1,0 +1,1762 @@
+{
+ "for": "All Pro Football 2K8: Legacy Edition - Early Access v0.8.0",
+ "files": {
+  "source/CMakeLists.txt": {
+   "encoding": "utf-8",
+   "before": "7c2e4f6fbf61743315b064635a42e4890a673e4b637009d7cc0c7486a93fc02e",
+   "after": "458c269c31f71a7731c71728f8c8df13a756bda8aa2f8663112e069790664b85",
+   "ops": [
+    {
+     "line": 180,
+     "remove": 0,
+     "add": [
+      "    src/npt_replay.cpp",
+      "    src/npt_towel.cpp"
+     ]
+    },
+    {
+     "line": 201,
+     "remove": 0,
+     "add": [
+      "    src/npt_test.cpp",
+      "    src/npt_controls.cpp",
+      "    src/npt_size.cpp",
+      "    src/npt_playcall.cpp",
+      "    src/npt_rt.cpp",
+      "    src/npt_menu.cpp"
+     ]
+    }
+   ]
+  },
+  "source/all_pro_football_2k8_manifest.toml": {
+   "encoding": "utf-8",
+   "before": "671696a7c93aef6ff7401dd75a3be9ea946c680fbdf73caa4af23dde9bb0931c",
+   "after": "19ee7deb692475cc0170bc775d9a98c94734143951d100eb06c503eac212bb20",
+   "ops": [
+    {
+     "line": 970,
+     "remove": 0,
+     "add": [
+      "",
+      "# NFL Prime Time: the current teams keep their place in name order when Team Select opens (Season games).",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A67A78",
+      "name = \"TeamSelect_84A67A78\"",
+      "registers = [\"r31\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A67BF0",
+      "name = \"TeamSelect_84A67A78\"",
+      "registers = [\"r31\"]"
+     ]
+    },
+    {
+     "line": 3210,
+     "remove": 0,
+     "add": [
+      "registers = [\"r30\"]"
+     ]
+    },
+    {
+     "line": 6005,
+     "remove": 0,
+     "add": [
+      "# NFL Prime Time: the week counts the 32-team season still missed (src/season_native.cpp).",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x849F4A80",
+      "name = \"Season2004_849F4A80\"",
+      "registers = [\"r26\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x849F4C40",
+      "name = \"Season2004_849F4C40\"",
+      "registers = [\"r26\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x849F4D38",
+      "name = \"Season2004_849F4D38\"",
+      "registers = [\"r27\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A52CDC",
+      "name = \"Season2004_84A52CDC\"",
+      "registers = [\"r11\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A54FE4",
+      "name = \"Season2004_84A54FE4\"",
+      "registers = [\"r3\"]",
+      "jump_address_on_true = 0x84A54FF4",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A556FC",
+      "name = \"Season2004_84A556FC\"",
+      "registers = [\"r11\"]",
+      "jump_address_on_true = 0x84A5570C",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A557A4",
+      "name = \"Season2004_84A557A4\"",
+      "registers = [\"r3\"]",
+      "jump_address_on_true = 0x84A557B4",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A55C78",
+      "name = \"Season2004_84A55C78\"",
+      "registers = [\"r3\"]",
+      "jump_address_on_true = 0x84A55C88",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A55CFC",
+      "name = \"Season2004_84A55CFC\"",
+      "registers = [\"r11\", \"r3\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84A55D14",
+      "name = \"Season2004_84A55D14\"",
+      "registers = [\"r11\", \"r3\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x8496A998",
+      "name = \"Season2004_8496A998\"",
+      "registers = [\"r3\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x8496A230",
+      "name = \"Season2004_8496A230\"",
+      "registers = [\"r3\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x8496A268",
+      "name = \"Season2004_8496A268\"",
+      "registers = [\"r3\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x8496AEDC",
+      "name = \"Season2004_8496AEDC\"",
+      "registers = [\"r28\"]",
+      ""
+     ]
+    },
+    {
+     "line": 6846,
+     "remove": 0,
+     "add": [
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x8467B8F0",
+      "name = \"NptFrameInterval_8467B8F0\"",
+      "registers = [\"r3\", \"r4\", \"r5\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x846EF6F4",
+      "name = \"NptNavPiece_846EF6F4\"",
+      "registers = [\"r27\", \"r31\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x846EF710",
+      "name = \"NptNavPiece_846EF710\"",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84B10458",
+      "name = \"NptTowelRoom_84B10458\"",
+      "registers = [\"r11\", \"r30\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84B104F8",
+      "name = \"NptTowel_84B104F8\"",
+      "registers = [\"r30\", \"r31\"]"
+     ]
+    },
+    {
+     "line": 7907,
+     "remove": 0,
+     "add": [
+      "# The size kind capped at the game's three (src/npt_size.cpp): index r9 of the route-break tables in 8491DE38, r28 of the",
+      "# table written by 84910E50, the result of the getter 84744A40.",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x8491E020",
+      "name = \"NptSize_8491E020\"",
+      "registers = [\"r9\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84910E78",
+      "name = \"NptSize_84910E78\"",
+      "registers = [\"r28\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84744A48",
+      "name = \"NptSize_84744A48\"",
+      "registers = [\"r3\"]",
+      "",
+      "# The picture before the menus (src/npt_rt.cpp): in 84683DC0, after the field has been sent (bl 84B66E48).",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84683DC0",
+      "name = \"NptClean_84683DC0\"",
+      "registers = []",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x846EF638",
+      "name = \"NptClean_846EF638\"",
+      "registers = []",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x846914EC",
+      "name = \"NptStage_846914EC\"",
+      "registers = []",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x846914F0",
+      "name = \"NptStage_846914F0\"",
+      "registers = []",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84691500",
+      "name = \"NptStage_84691500\"",
+      "registers = []",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84691510",
+      "name = \"NptStage_84691510\"",
+      "registers = []",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84691518",
+      "name = \"NptStage_84691518\"",
+      "registers = []",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84691530",
+      "name = \"NptStage_84691530\"",
+      "registers = []",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84B287B8",
+      "name = \"NptClean_84B287B8\"",
+      "registers = [\"r3\"]",
+      "return_on_true = true",
+      "",
+      "# The buttons with the ball (src/npt_controls.cpp), in the pad reader 847B4870 before the codes are looked up.",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x847B5138",
+      "name = \"NptControls_847B5138\"",
+      "registers = [\"r31\", \"r25\"]",
+      "",
+      "# A sound channel the console could not give (src/npt_size.cpp): 84B39758 used it anyway (crash of 26 Dec 17:10, null in 84BF2E70).",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x84B39A1C",
+      "name = \"NptVoice_84B39A1C\"",
+      "registers = [\"r1\", \"r3\"]",
+      "jump_address_on_true = 0x84B39B30",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x847B5598",
+      "name = \"NptControls_847B5598\"",
+      "registers = [\"r9\", \"r31\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x8472AEE0",
+      "name = \"NptPlaycall_8472AEE0\"",
+      "registers = [\"r1\", \"r24\", \"r30\", \"r31\"]",
+      "",
+      "[[entrypoint.midasm_hook]]",
+      "address = 0x8472AF50",
+      "name = \"NptPlaycall_8472AF50\"",
+      "registers = [\"r24\"]",
+      ""
+     ]
+    }
+   ]
+  },
+  "source/src/all_pro_football_2k8_app.h": {
+   "encoding": "utf-8",
+   "before": "6c8dd29821b97f0739100d0f097dd0c332cb30c7e0f3b609aa7cf270bd609070",
+   "after": "bbde15a41afc99225c043064510b30f39984ba642c48414a4089de8bedce3766",
+   "ops": [
+    {
+     "line": 16,
+     "remove": 0,
+     "add": [
+      "#include \"npt_test.h\""
+     ]
+    },
+    {
+     "line": 39,
+     "remove": 0,
+     "add": [
+      "void NptMenuConfigureFonts(ImFontAtlas* atlas);  // src/npt_menu.cpp: the main menu in the Prime Time design",
+      "void NptMenuCreate(rex::ui::ImGuiDrawer* drawer, std::function<rex::ui::ImmediateDrawer*()> immediate);"
+     ]
+    },
+    {
+     "line": 114,
+     "remove": 0,
+     "add": [
+      "    NptTestStart(runtime());"
+     ]
+    },
+    {
+     "line": 122,
+     "remove": 0,
+     "add": [
+      "    NptMenuConfigureFonts(atlas);"
+     ]
+    },
+    {
+     "line": 127,
+     "remove": 1,
+     "add": [
+      "    if (window()) window()->SetTitle(\"NFL Prime Time\");"
+     ]
+    },
+    {
+     "line": 133,
+     "remove": 0,
+     "add": [
+      "    NptMenuCreate(drawer, [this] { return immediate_drawer(); });"
+     ]
+    }
+   ]
+  },
+  "source/src/block_stats.cpp": {
+   "encoding": "utf-8",
+   "before": "f34f9d15e03e3258d071257f6ada1911482d5a94bc2f324f8996796c25e3d191",
+   "after": "4b0016c9a24fd65cfc2369a3f599fe0e248932c0fa94ca97a1db9a741f003cb4",
+   "ops": [
+    {
+     "line": 27,
+     "remove": 0,
+     "add": [
+      "#include \"plain_letter.h\""
+     ]
+    },
+    {
+     "line": 151,
+     "remove": 1,
+     "add": [
+      "    s += PlainLetter(c);"
+     ]
+    }
+   ]
+  },
+  "source/src/boot_speed.cpp": {
+   "encoding": "utf-8",
+   "before": "9c3bf68e68afd8c869f67ca2cbcd306020f2374e9db9679ca3123ec596808731",
+   "after": "68b4e8d9056c5bafbbacef7eaa1187cbd759062da44c1a691b8b3c22de31788a",
+   "ops": [
+    {
+     "line": 36,
+     "remove": 0,
+     "add": [
+      "#include <atomic>"
+     ]
+    },
+    {
+     "line": 37,
+     "remove": 0,
+     "add": [
+      "#include <chrono>"
+     ]
+    },
+    {
+     "line": 58,
+     "remove": 0,
+     "add": [
+      "REXCVAR_DEFINE_BOOL(apf_title_prompt, true, \"APF\",",
+      "                    \"Title page: draw our own PRESS (A) TO START prompt and hide the stock blinking Press START text\");"
+     ]
+    },
+    {
+     "line": 71,
+     "remove": 0,
+     "add": [
+      "std::atomic<int64_t> g_title_frame_ms{-100000};  // last frame the title page updated",
+      "std::atomic<int64_t> g_press_ms{-100000};         // last time the stock Press START was positioned",
+      "int64_t NowMs() { return std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now().time_since_epoch()).count(); }"
+     ]
+    },
+    {
+     "line": 92,
+     "remove": 0,
+     "add": [
+      "int64_t NptTitleFrameMs() { return g_title_frame_ms.load(); }  // npt_menu.cpp title prompt",
+      "int64_t NptPressStartMs() { return g_press_ms.load(); }",
+      "bool NptTitlePromptOn() { return REXCVAR_GET(apf_title_prompt); }"
+     ]
+    },
+    {
+     "line": 95,
+     "remove": 2,
+     "add": [
+      "  if (state < 0x40000000u || state >= 0xF0000000u || !IsPressStart(text)) return;",
+      "  g_press_ms = NowMs();  // the title has reached the Press START phase (this fires while the stock text blinks)",
+      "  // Our own prompt (npt_menu.cpp) replaces the stock text: push the stock \"Press START\" off the bottom of the screen.",
+      "  double y = REXCVAR_GET(apf_title_press_start_y);",
+      "  if (REXCVAR_GET(apf_title_prompt)) y = 1600.0;",
+      "  else if (!(y > 0.0 && y < 720.0)) return;"
+     ]
+    },
+    {
+     "line": 113,
+     "remove": 0,
+     "add": [
+      "  g_title_frame_ms = NowMs();  // the title page is updating this frame (the title prompt uses this)"
+     ]
+    }
+   ]
+  },
+  "source/src/box_scores.cpp": {
+   "encoding": "utf-8",
+   "before": "214a7d1c08f6334573be337d3a14c05a22279f50a7a4f51e93e9b5ae9e5db0d3",
+   "after": "32dfb99a50b033e7445b1a606ef31dcffe39d6ee931d55c4873ed3c0e9db1d7e",
+   "ops": [
+    {
+     "line": 39,
+     "remove": 0,
+     "add": [
+      "#include \"plain_letter.h\""
+     ]
+    },
+    {
+     "line": 67,
+     "remove": 1,
+     "add": [
+      "    out.push_back(PlainLetter(c));"
+     ]
+    },
+    {
+     "line": 135,
+     "remove": 1,
+     "add": [
+      "      // NFL Prime Time: time of possession adds the running play from the live game's clock (0x851A2780 +0xC); with no game",
+      "      // loaded (Season > Play Game right after the start: the week's other games are simulated first) that is a null read",
+      "      // and the game closed. The stored seconds (+0x27C) are the whole value then.",
+      "      const float v = id == 96 && !Valid(U32(0x851A278Cu)) ? float(int32_t(U32(stats + 0x27C))) : GuestFloat(kStatValue, {stats, uint64_t(id), 0});"
+     ]
+    }
+   ]
+  },
+  "source/src/broadcast_cards.cpp": {
+   "encoding": "utf-8",
+   "before": "e7d47b3b8f65a93d28e70bcbaadca2a47f72e8cbb9d2a87849ccf7e9b3016f7c",
+   "after": "53476f2a65d05d20761ded258842c54b91fbc15943209884498b2988c12015a4",
+   "ops": [
+    {
+     "line": 56,
+     "remove": 0,
+     "add": [
+      "#include \"plain_letter.h\""
+     ]
+    },
+    {
+     "line": 142,
+     "remove": 1,
+     "add": [
+      "    out.push_back(PlainLetter(c));"
+     ]
+    },
+    {
+     "line": 927,
+     "remove": 16,
+     "add": [
+      "      {\"BILLS\", \"Highmark Stadium\"},",
+      "      {\"DOLPHINS\", \"Hard Rock Stadium\"},",
+      "      {\"PATRIOTS\", \"Gillette Stadium\"},",
+      "      {\"JETS\", \"MetLife Stadium\"},",
+      "      {\"RAVENS\", \"M&T Bank Stadium\"},",
+      "      {\"BENGALS\", \"Paycor Stadium\"},",
+      "      {\"BROWNS\", \"Huntington Bank Field\"},",
+      "      {\"STEELERS\", \"Acrisure Stadium\"},",
+      "      {\"TEXANS\", \"Reliant Stadium\"},",
+      "      {\"COLTS\", \"Lucas Oil Stadium\"},",
+      "      {\"JAGUARS\", \"EverBank Stadium\"},",
+      "      {\"TITANS\", \"Nissan Stadium\"},",
+      "      {\"BRONCOS\", \"Empower Field at Mile High\"},",
+      "      {\"CHIEFS\", \"Arrowhead Stadium\"},",
+      "      {\"RAIDERS\", \"Allegiant Stadium\"},",
+      "      {\"CHARGERS\", \"SoFi Stadium\"},",
+      "      {\"COWBOYS\", \"AT&T Stadium\"},",
+      "      {\"GIANTS\", \"MetLife Stadium\"},",
+      "      {\"EAGLES\", \"Lincoln Financial Field\"},",
+      "      {\"COMMANDERS\", \"Northwest Stadium\"},",
+      "      {\"BEARS\", \"Soldier Field\"},",
+      "      {\"LIONS\", \"Ford Field\"},",
+      "      {\"PACKERS\", \"Lambeau Field\"},",
+      "      {\"VIKINGS\", \"U.S. Bank Stadium\"},",
+      "      {\"FALCONS\", \"Mercedes-Benz Stadium\"},",
+      "      {\"PANTHERS\", \"Bank of America Stadium\"},",
+      "      {\"SAINTS\", \"Caesars Superdome\"},",
+      "      {\"BUCCANEERS\", \"Raymond James Stadium\"},",
+      "      {\"CARDINALS\", \"State Farm Stadium\"},",
+      "      {\"RAMS\", \"SoFi Stadium\"},",
+      "      {\"SEAHAWKS\", \"Lumen Field\"},",
+      "      {\"49ERS\", \"Levi's Stadium\"},"
+     ]
+    }
+   ]
+  },
+  "source/src/broadcast_network.cpp": {
+   "encoding": "utf-8",
+   "before": "ab826a34bd552e943db9d3f8d676ef7b63df6d9299144be4d8578d53cfc2b560",
+   "after": "e372942ee26dc7aeb5986fb51b2a85997013fa5fd12f8df26f653a8c593d9902",
+   "ops": [
+    {
+     "line": 11,
+     "remove": 0,
+     "add": [
+      "#include \"plain_letter.h\""
+     ]
+    },
+    {
+     "line": 43,
+     "remove": 1,
+     "add": [
+      "    out.push_back(PlainLetter(c));"
+     ]
+    }
+   ]
+  },
+  "source/src/broadcast_paint.cpp": {
+   "encoding": "utf-8",
+   "before": "2ba6d5eff3006875e5d544f903086111811591048eca1124113f9936a2f7dd1f",
+   "after": "b2566e0d0d1f6fea43944e3fb67a485c3e16c6f4c8e69d442f912fd15be4ed05",
+   "ops": [
+    {
+     "line": 3111,
+     "remove": 3,
+     "add": [
+      "      {\"Broncos\", \"Denver\", \"CO\"},          {\"Chiefs\", \"Kansas City\", \"MO\"},      {\"Raiders\", \"Las Vegas\", \"NV\"},",
+      "      {\"Chargers\", \"Los Angeles\", \"CA\"},      {\"Cowboys\", \"Dallas\", \"TX\"},          {\"Giants\", \"New York\", \"NY\"},",
+      "      {\"Eagles\", \"Philadelphia\", \"PA\"},     {\"Commanders\", \"Washington\", \"DC\"},     {\"Bears\", \"Chicago\", \"IL\"},"
+     ]
+    },
+    {
+     "line": 3116,
+     "remove": 1,
+     "add": [
+      "      {\"Buccaneers\", \"Tampa Bay\", \"FL\"},    {\"Cardinals\", \"Arizona\", \"AZ\"},       {\"Rams\", \"Los Angeles\", \"CA\"},"
+     ]
+    }
+   ]
+  },
+  "source/src/coach_gameplans.cpp": {
+   "encoding": "utf-8",
+   "before": "38f677f5139f244db37a1e7845c61e6fac20f090f2c54a58c6df3ece06c1e26b",
+   "after": "2dd15c48b168ee6ac0e0379193d0b5cdf5ddefdd81f5824dda221b4b49d21215",
+   "ops": [
+    {
+     "line": 101,
+     "remove": 1,
+     "add": [
+      "    u\"Steelers\", u\"Bills\",   u\"Commanders\", u\"Broncos\",  u\"Buccaneers\", u\"Ravens\", u\"Jets\",     u\"Dolphins\","
+     ]
+    },
+    {
+     "line": 174,
+     "remove": 1,
+     "add": [
+      "    {u\"Commanders\", {38, 60, 50, 55, 75, 42, 40}},"
+     ]
+    }
+   ]
+  },
+  "source/src/crowd_colors.cpp": {
+   "encoding": "utf-8",
+   "before": "8edf592d610532665ab70f3321cfb11f9b92043c60739202b5c45319b4239ddf",
+   "after": "7b714729b6f40e7011d7470ebb7999a2b75f2bd341434eeecd4bac087f7867ae",
+   "ops": [
+    {
+     "line": 148,
+     "remove": 0,
+     "add": [
+      "  // The fans in jerseys all take column 0 (crowd_jerseys.cpp): the home team's own colour, never the visitors'.",
+      "  if (const auto own = std::find(row.begin(), row.end(), 0xFF000000u | home[0]); own != row.end()) std::iter_swap(row.begin(), own);"
+     ]
+    }
+   ]
+  },
+  "source/src/custom_music.cpp": {
+   "encoding": "utf-8",
+   "before": "9a41572c79bb258f023d72f68d8c0b15e68b0598ea6e3a9d76f61b35729dd067",
+   "after": "eb5601d9f6b8ae2df5619b7fc90f35b5891e115a06163d1f96a66b980713b7e5",
+   "ops": [
+    {
+     "line": 2,
+     "remove": 0,
+     "add": [
+      "#include \"npt_test.h\""
+     ]
+    },
+    {
+     "line": 492,
+     "remove": 0,
+     "add": [
+      "    if (NptTestSilent()) master_->SetVolume(0.0f);  // npt_test.cpp: test runs make no sound"
+     ]
+    }
+   ]
+  },
+  "source/src/equipment_editor.cpp": {
+   "encoding": "utf-8",
+   "before": "677bb88d214b0c5415e43b4fd16fa9e237f2a74c35b5ac71d9f912fff213bc89",
+   "after": "6d97ef93e2a72a849804dc2086177e475437ef1d37ec541596823377cdb902a0",
+   "ops": [
+    {
+     "line": 21,
+     "remove": 0,
+     "add": [
+      "",
+      "REXCVAR_DEFINE_INT32(npt_towels,1,\"NPT\",\"Hand towels at the belt: 0 off, 1 some players, 2 everyone\");"
+     ]
+    },
+    {
+     "line": 399,
+     "remove": 0,
+     "add": [
+      "// Who wears one, and where: random players at every position (Drew, 26 Dec 2026: \"random players in different positions\",",
+      "// \"front side back you pick and leave some off\"). The same player always has his the same way. 0 none, 1 front, 2 hip, 3 back, 4-6 the same",
+      "// in the team's color (\"white and the team color\").",
+      "unsigned Towel(uint32_t player){",
+      "  const int mode=REXCVAR_GET(npt_towels);",
+      "  if(mode<=0)return 0;",
+      "  const unsigned position=Bytes(player)[0x34],number=Bytes(player)[0x23]>>1;  // 0 QB 1 K 2 P 3 WR 4 CB 5 FS 6 SS 7 HB 8 FB",
+      "  unsigned draw=(number*131u+position*7u+17u)*2654435761u;draw^=draw>>15;draw*=0x85EBCA6Bu;draw^=draw>>13;",
+      "  static const unsigned kOdds[9]={70,8,8,48,48,45,45,52,30};",
+      "  if(mode==1&&draw%100u>=(position<9?kOdds[position]:30u))return 0;",
+      "  const unsigned where=(draw>>10)%100u;",
+      "  return where<48?2:where<76?1:3;  // always white (Drew, 26 Dec 2026: \"you dont have to put the team colors white is fine\"); 4-6 stay unused",
+      "}",
+      "}",
+      "",
+      "// The towels' pieces and pictures: tools/equipment/towel.py, towel_art.py.",
+      "constexpr const char* kTowelNames[6]={\"apf_towel_front_l\",\"apf_towel_side_l\",\"apf_towel_back_l\",\"apf_towel_fronts_l\",\"apf_towel_sides_l\",\"apf_towel_backs_l\"};",
+      "void NptTestNote(const std::string& text);  // npt_test.cpp",
+      "// The two pictures' records. The player's scene had no pictures of its own, so the game puts their addresses right against an empty",
+      "// place (0059D000 for A79..000): the first time they are moved to where the data lies, found by its own first bytes.",
+      "extern uint32_t g_towel_picture[2];  // equipment_models.cpp",
+      "constexpr uint32_t kTowelPictures=33;",
+      "uint32_t TowelPictures(uint32_t root){",
+      "  if(U(root+0x20)<kTowelPictures)return 0;",
+      "  const uint32_t records=U(root+0x24);",
+      "  if(!Readable(records,0xE0*kTowelPictures))return 0;",
+      "  if(U(records+0x6C)>=0x80000000u)return records;",
+      "  const uint32_t near_=U(root+0x30)>0&&Part(root,0xD613D597)&&!Part(root,0x3DB7D28B)?1u:0u;  // the near body has no far jersey",
+      "  const uint32_t first=g_towel_picture[near_];",
+      "  if(!first)return 0;",
+      "  for(uint32_t k=0;k<kTowelPictures;++k){",
+      "    const uint32_t r=records+k*0xE0,by=first+k*0x1000-U(r+0x6C);",
+      "    for(uint32_t at:{0x6Cu,0x98u,0xA8u})Put(r+at,U(r+at)+by);",
+      "  }",
+      "  return records;"
+     ]
+    },
+    {
+     "line": 424,
+     "remove": 0,
+     "add": [
+      "    }",
+      "  }",
+      "  // NFL Prime Time: a hand towel at the belt (tools/equipment/towel.py), in the trousers' own material.",
+      "  static const uint32_t kTowel[6]={Crc32(kTowelNames[0]),Crc32(kTowelNames[1]),Crc32(kTowelNames[2]),Crc32(kTowelNames[3]),Crc32(kTowelNames[4]),Crc32(kTowelNames[5])};",
+      "  if(side==0&&Part(root,kTowel[0])){",
+      "    const unsigned wears=Towel(player);",
+      "    for(unsigned k=0;k<6;++k)if(uint32_t towel=Part(root,kTowel[k])){",
+      "      const bool on=wears==k+1;",
+      "      if(on){",
+      "        Mirror(Part(root,0xC1876E09),towel);",
+      "        // its own picture, and its own cloth bumps in place of the trousers' seams, laces and wrinkles",
+      "        if(const uint32_t pictures=TowelPictures(root)){",
+      "          Call(0x84B303B0,{towel,0x4E0D5488u,pictures});",
+      "          for(uint32_t bumps:{0x2163DFA2u,0xB4521B70u,0xD776AA9Du,0xD7EE6D2Fu,0xF1A5FDF3u,0xB70C80A5u})Call(0x84B303B0,{towel,bumps,pictures+0xE0u});",
+      "        }",
+      "      }",
+      "      Put(towel+0x14,on?~0u:0u);"
+     ]
+    }
+   ]
+  },
+  "source/src/equipment_models.cpp": {
+   "encoding": "utf-8",
+   "before": "6921587318493b80774ae1b951c51850497bb41e80e28a205a76f3e1e83680a9",
+   "after": "f7580e620c4748fe7abfb530646000c5a2455db17cb0fa9e48384a910ba5de6a",
+   "ops": [
+    {
+     "line": 54,
+     "remove": 0,
+     "add": [
+      "",
+      "void NptTestNote(const std::string& text);  // npt_test.cpp",
+      "uint32_t g_towel_picture[2] = {};  // [far, near body]: read by equipment_editor.cpp"
+     ]
+    },
+    {
+     "line": 279,
+     "remove": 0,
+     "add": [
+      "    end = (end + 4095u) & ~4095u;  // the towels' pictures lie in the tail: a picture starts at a whole 4 KB"
+     ]
+    },
+    {
+     "line": 280,
+     "remove": 1,
+     "add": [
+      "    end = Align32(end + uint32_t(models[m].tail.size()) + 4096u);  // room to start it at a whole 4 KB, wherever the block lies"
+     ]
+    },
+    {
+     "line": 355,
+     "remove": 1,
+     "add": [
+      "    const uint32_t scene = base + p.offset[m], tail = (base + p.tail[m] + 4095u) & ~4095u;"
+     ]
+    },
+    {
+     "line": 358,
+     "remove": 0,
+     "add": [
+      "    // Where the towels' two pictures lie now (tools/equipment/towel.py: they start with their own name).",
+      "    // One store for all: picture k starts k * 4 KB after the first (page 0, found by its number).",
+      "    if (m != kHelmet) for (uint32_t at = 0; at + 0x1000 <= model.tail.size(); at += 0x1000)",
+      "      if (!std::memcmp(model.tail.data() + at, \"NFLPRIMETOWL\", 12) && model.tail[at + 12] == 0) { g_towel_picture[m == kPlayer ? 1 : 0] = tail + at; break; }"
+     ]
+    },
+    {
+     "line": 363,
+     "remove": 0,
+     "add": [
+      "  {char b[200];std::snprintf(b,sizeof b,\"equipment block %08X size %X grown %X, tails at %X %X %X (lengths %zX %zX %zX)\",base,p.size,p.grown,p.tail[0],p.tail[1],p.tail[2],models[0].tail.size(),models[1].tail.size(),models[2].tail.size());NptTestNote(b);}"
+     ]
+    }
+   ]
+  },
+  "source/src/frame_swap.cpp": {
+   "encoding": "utf-8",
+   "before": "0620d8e132f2e354fbb87a82ebe739bd63ecbe43af315ebe1e3d8a95bc7c0879",
+   "after": "67a7e6df66d07ae4c300eeb3fcbfb091b71622403e944c2dcd70cd0bd4b3bf4a",
+   "ops": [
+    {
+     "line": 1,
+     "remove": 0,
+     "add": [
+      "#include <rex/ppc.h>"
+     ]
+    },
+    {
+     "line": 3,
+     "remove": 0,
+     "add": [
+      "void NptTestFrame();  // npt_test.cpp",
+      "void NptRtFrame();    // npt_rt.cpp"
+     ]
+    },
+    {
+     "line": 10,
+     "remove": 1,
+     "add": [
+      "void NptRtSwapWords(uint32_t at);  // npt_rt.cpp: the words VdSwap has just filled",
+      "void NptFacesFrame();  // npt_size.cpp",
+      "void NptControlsFrame();  // npt_controls.cpp",
+      "void FrameStats_84BBDFF8(PPCRegister& r30) {",
+      "  NptRtSwapWords(r30.u32);",
+      "  NptTestFrame();",
+      "  NptRtFrame();",
+      "  NptFacesFrame();",
+      "  NptControlsFrame();"
+     ]
+    }
+   ]
+  },
+  "source/src/game_stats.cpp": {
+   "encoding": "utf-8",
+   "before": "ea77beb91da4a12200dc91880fb4b1f58ad33250091b7a35029dfb96883fc747",
+   "after": "8b33ac97367fae705bc7dcc5d885652a670842dd9b2d8139b92554348519f1bb",
+   "ops": [
+    {
+     "line": 29,
+     "remove": 0,
+     "add": [
+      "#include \"plain_letter.h\""
+     ]
+    },
+    {
+     "line": 96,
+     "remove": 1,
+     "add": [
+      "    out.push_back(PlainLetter(c));"
+     ]
+    }
+   ]
+  },
+  "source/src/helmet_logo.cpp": {
+   "encoding": "utf-8",
+   "before": "13207547f1fbbaa211d2424ce4ba301c81669ab375bc04d6d8d04029d5aad1c4",
+   "after": "b6f7a0a62a332b2d28d53cd75226521403ab76835602a62cb2ff25cca3cb5ac5",
+   "ops": [
+    {
+     "line": 96,
+     "remove": 1,
+     "add": [
+      "__declspec(noinline) size_t FindAll(const uint8_t* base, const MeshKind& kind, const Searcher& searcher,"
+     ]
+    },
+    {
+     "line": 155,
+     "remove": 1,
+     "add": [
+      "__declspec(noinline) void Update(int percent) {"
+     ]
+    },
+    {
+     "line": 188,
+     "remove": 1,
+     "add": [
+      "__declspec(noinline) bool KnownMeshesIntact() {"
+     ]
+    }
+   ]
+  },
+  "source/src/hud_text.cpp": {
+   "encoding": "utf-8",
+   "before": "90a9a68d7adb560f596ade85d5c2e886bb8870784c04a5502f47cbd56ada5568",
+   "after": "2a706d795983de6ebc0d41e8a2d6f8641e97479b245fcf05d3610b8c953af854",
+   "ops": [
+    {
+     "line": 35,
+     "remove": 0,
+     "add": [
+      "void NptHudStarts(int who);  // npt_rt.cpp"
+     ]
+    },
+    {
+     "line": 36,
+     "remove": 0,
+     "add": [
+      "  NptHudStarts(0);"
+     ]
+    }
+   ]
+  },
+  "source/src/menu_speed.cpp": {
+   "encoding": "utf-8",
+   "before": "e3ab7aad035b008158b9c59956a79fe9f2983f08604b868657d0694ea51f99fc",
+   "after": "0649a24c03ba842174dbfd7fe12df437f92be9027d552b674468171f33b89703",
+   "ops": [
+    {
+     "line": 27,
+     "remove": 0,
+     "add": [
+      "void NptMenuGuestFrame();  // npt_menu.cpp",
+      ""
+     ]
+    },
+    {
+     "line": 42,
+     "remove": 0,
+     "add": [
+      "  NptMenuGuestFrame();"
+     ]
+    }
+   ]
+  },
+  "source/src/nfl2k5_faces.cpp": {
+   "encoding": "utf-8",
+   "before": "58537752703dacfb23573c80a0f63079fc4e01a4f4251bd4599689ec9b1132c1",
+   "after": "f623f022c746fc5ce49c0363cd5dffc172246ff82d3baec830557596689d39c9",
+   "ops": [
+    {
+     "line": 51,
+     "remove": 0,
+     "add": [
+      "int NptRealFace(uint32_t player);  // npt_size.cpp: his face from Drew's photos, or -1"
+     ]
+    },
+    {
+     "line": 63,
+     "remove": 1,
+     "add": [
+      "constexpr uint32_t kSlots = 108;  // two teams of 53 and some: every player can have his own face (npt_size.cpp)"
+     ]
+    },
+    {
+     "line": 141,
+     "remove": 1,
+     "add": [
+      "    const auto folder = rex::filesystem::GetExecutableFolder() / \"textures\" / \"packs\" / \"Real Faces\";"
+     ]
+    },
+    {
+     "line": 265,
+     "remove": 1,
+     "add": [
+      "  const int real = NptRealFace(player);",
+      "  const int photo = real >= 0 ? real : CyberfaceChoice(player, ImportedPortraitId(U32(player + kImportedPortraitField)));"
+     ]
+    }
+   ]
+  },
+  "source/src/nfl2k5_heads.cpp": {
+   "encoding": "utf-8",
+   "before": "5e1d8aeb0e6587c9ce67f8a0980fa072ae3e2306706f4e3bc46bdbd37a651ed3",
+   "after": "6c1bca8c7dc21e9995bc97442834f6e44ce8661fd150469d1b4cf25af3840871",
+   "ops": [
+    {
+     "line": 35,
+     "remove": 0,
+     "add": [
+      "int NptRealFace(uint32_t player);                        // npt_size.cpp: his face from Drew's photos, or -1"
+     ]
+    },
+    {
+     "line": 55,
+     "remove": 1,
+     "add": [
+      "  const auto path = rex::filesystem::GetExecutableFolder() / \"textures\" / \"packs\" / \"Real Faces\" / \"heads\" /"
+     ]
+    },
+    {
+     "line": 76,
+     "remove": 1,
+     "add": [
+      "  const int real = NptRealFace(player);",
+      "  const int photo = real >= 0 ? real : CyberfaceChoice(player, ImportedPortraitId(m.U32(player + kImportedPortraitField)));"
+     ]
+    }
+   ]
+  },
+  "source/src/practice_stadium.cpp": {
+   "encoding": "utf-8",
+   "before": "79b7ccf5a10511be6c5162e780f615ad17099c5d90e37d4e3253bbccf74e561d",
+   "after": "9d2b7840a4f1c9da0c574a0d2cd4faeb1b436675deba69ed7b4dc6f516d8f758",
+   "ops": [
+    {
+     "line": 156,
+     "remove": 1,
+     "add": [
+      "  // NFL Prime Time: game mode 2 is the Season (seen: mode 2, options 5 on the schedule, 8 in its Team Select), not Practice:",
+      "  // with it here every Season game was played on the practice field. Practice is options 2 / 3.",
+      "  return o == kPractice || o == kPracticeScrimmage;"
+     ]
+    }
+   ]
+  },
+  "source/src/pregame_options.cpp": {
+   "encoding": "utf-8",
+   "before": "bd1cc0a542659199bf52c8f532850b93923839320231a4ecad8fe22dbdc86f71",
+   "after": "a4dfd03f2686ae383ad9dd7e8e2c011cb789b355e04e899b56a2193232f10e8c",
+   "ops": [
+    {
+     "line": 30,
+     "remove": 0,
+     "add": [
+      "#include <cstdio>"
+     ]
+    },
+    {
+     "line": 31,
+     "remove": 0,
+     "add": [
+      "",
+      "REXCVAR_DEFINE_INT32(npt_weather, 0, \"NPT\", \"Weather of every game: 0 as chosen in the game, 1 clear, 2 rain, 3 snow\");"
+     ]
+    },
+    {
+     "line": 196,
+     "remove": 0,
+     "add": [
+      "// NFL Prime Time: every game in the chosen weather (the launcher's Weather row, and tests). The game's own words:",
+      "// precipitation +0x24 (0 none .. 1 heavy), temperature +0x1C (snow at 35 F and below).",
+      "void ForcedWeather() {",
+      "  const int want = REXCVAR_GET(npt_weather);",
+      "  if (want < 1 || want > 3) return;",
+      "  const uint32_t venue = Read(kTeams + 4);",
+      "  if (want > 1 && Readable(venue, 0x18) && Read(venue + 0x14)) return;  // a covered stadium stays dry",
+      "  auto put = [](uint32_t at, float v) { rex::memory::store_and_swap<float>(Mem()->TranslateVirtual<uint8_t*>(at), v); };",
+      "  auto get = [](uint32_t at) { return rex::memory::load_and_swap<float>(Mem()->TranslateVirtual<const uint8_t*>(at)); };",
+      "  put(kOptions + 0x24, want == 1 ? 0.f : 0.8f);",
+      "  const float t = get(kOptions + 0x1C);",
+      "  if (want == 2 && !(t > 40.f)) put(kOptions + 0x1C, 52.f);",
+      "  if (want == 3 && !(t < 32.f)) put(kOptions + 0x1C, 26.f);",
+      "}"
+     ]
+    },
+    {
+     "line": 197,
+     "remove": 0,
+     "add": [
+      "  ForcedWeather();"
+     ]
+    },
+    {
+     "line": 206,
+     "remove": 1,
+     "add": [
+      "void PregameOptions_849D4310() { ForcedWeather(); PregameTemperatureApply(); }"
+     ]
+    }
+   ]
+  },
+  "source/src/roster_editor.cpp": {
+   "encoding": "utf-8",
+   "before": "e75d03dbabb7733945f46902cc7068058ca7c0b8db611d729f03ed50fa7c74e2",
+   "after": "ef1a2a6511fdf6217fabee0b5531f95b569c8ad35d218bdd9fc3839f324871ad",
+   "ops": [
+    {
+     "line": 1545,
+     "remove": 0,
+     "add": [
+      "// NFL Prime Time: the 2026 head coaches"
+     ]
+    },
+    {
+     "line": 1546,
+     "remove": 11,
+     "add": [
+      "    {\"Cardinals\", \"Mike\", \"LaFleur\"},",
+      "    {\"Falcons\", \"Kevin\", \"Stefanski\"},",
+      "    {\"Ravens\", \"Jesse\", \"Minter\"},",
+      "    {\"Bills\", \"Joe\", \"Brady\"},",
+      "    {\"Panthers\", \"Dave\", \"Canales\"},",
+      "    {\"Bears\", \"Ben\", \"Johnson\"},",
+      "    {\"Bengals\", \"Zac\", \"Taylor\"},",
+      "    {\"Browns\", \"Todd\", \"Monken\"},",
+      "    {\"Cowboys\", \"Brian\", \"Schottenheimer\"},",
+      "    {\"Broncos\", \"Sean\", \"Payton\"},",
+      "    {\"Lions\", \"Dan\", \"Campbell\"},",
+      "    {\"Packers\", \"Matt\", \"LaFleur\"},",
+      "    {\"Texans\", \"DeMeco\", \"Ryans\"},",
+      "    {\"Colts\", \"Shane\", \"Steichen\"},",
+      "    {\"Jaguars\", \"Liam\", \"Coen\"},",
+      "    {\"Chiefs\", \"Andy\", \"Reid\"},",
+      "    {\"Raiders\", \"Klint\", \"Kubiak\"},",
+      "    {\"Chargers\", \"Jim\", \"Harbaugh\"},",
+      "    {\"Rams\", \"Sean\", \"McVay\"},",
+      "    {\"Dolphins\", \"Jeff\", \"Hafley\"},",
+      "    {\"Vikings\", \"Kevin\", \"O'Connell\"},",
+      "    {\"Patriots\", \"Mike\", \"Vrabel\"},",
+      "    {\"Saints\", \"Kellen\", \"Moore\"},",
+      "    {\"Giants\", \"John\", \"Harbaugh\"},",
+      "    {\"Jets\", \"Aaron\", \"Glenn\"},",
+      "    {\"Eagles\", \"Nick\", \"Sirianni\"},",
+      "    {\"Steelers\", \"Mike\", \"McCarthy\"},",
+      "    {\"49ers\", \"Kyle\", \"Shanahan\"},",
+      "    {\"Seahawks\", \"Mike\", \"Macdonald\"},",
+      "    {\"Buccaneers\", \"Todd\", \"Bowles\"},",
+      "    {\"Titans\", \"Robert\", \"Saleh\"},",
+      "    {\"Commanders\", \"Dan\", \"Quinn\"},"
+     ]
+    }
+   ]
+  },
+  "source/src/scorebug_overlay.cpp": {
+   "encoding": "utf-8",
+   "before": "9d99b23708535a7d0c9a02123f1e7ce0dbe9324d148e42789a4f4fd5025685ec",
+   "after": "4026bbe06583094470e56228c1dd4a9ce63d7b288a01ff9bd3a1d56192613e6e",
+   "ops": [
+    {
+     "line": 89,
+     "remove": 0,
+     "add": [
+      "REXCVAR_DEFINE_BOOL(apf_scorebug_test_bar, false, \"APF\", \"Testing: force the bottom bar on every screen, with sample data when no game is live\");"
+     ]
+    },
+    {
+     "line": 107,
+     "remove": 0,
+     "add": [
+      "bool NptPlayBoardUp();  // npt_playcall.cpp"
+     ]
+    },
+    {
+     "line": 328,
+     "remove": 1,
+     "add": [
+      "  s.bar = !NptPlayBoardUp() && (NowMs() - g_playcall_ms.load() < 300 || kind == 2 || meter);  // his own play-call board covers the bottom"
+     ]
+    },
+    {
+     "line": 338,
+     "remove": 0,
+     "add": [
+      "  if (REXCVAR_GET(apf_scorebug_test_bar)) {  // testing: force the bar, sample data when no game is live",
+      "    s.bar = true; s.show = true;",
+      "    if (s.away.abbreviation.empty()) {",
+      "      s.away = {\"DAL\", 17, 2, true}; s.home = {\"NO\", 14, 3, false};",
+      "      s.quarter = 3; s.clock = 277.0f; s.play_clock = 25.0f; s.down = \"1st & 10\"; s.ball_on = \"NO 35\";",
+      "    }",
+      "  }"
+     ]
+    },
+    {
+     "line": 921,
+     "remove": 4,
+     "add": [
+      "    // The ESPN PRIME TIME bottom bar (user, 26 Dec 2026, with a mock-up): a dark carbon bar with a red neon glow, each",
+      "    // team's logo, colour, abbreviation and score, timeout pips, a raised \"ESPN | PRIME TIME\" tab, the quarter and",
+      "    // clock, a red play-clock box and a light down-and-distance box."
+     ]
+    },
+    {
+     "line": 927,
+     "remove": 1,
+     "add": [
+      "    scale_ = base;"
+     ]
+    },
+    {
+     "line": 929,
+     "remove": 39,
+     "add": [
+      "    origin_ = ImVec2(left, top);  // full 1280 x 720 units",
+      "    auto dark = [](ImU32 c, float f) {",
+      "      return IM_COL32(int(((c >> IM_COL32_R_SHIFT) & 0xFF) * f), int(((c >> IM_COL32_G_SHIFT) & 0xFF) * f),",
+      "                      int(((c >> IM_COL32_B_SHIFT) & 0xFF) * f), 255);",
+      "    };",
+      "    const bp::Team at = BroadcastTeam(kAwayTeam), ht = BroadcastTeam(kHomeTeam);",
+      "    const float bar_h = 50.f, by1 = 712.f, by0 = by1 - bar_h;",
+      "    const float lightsW = 56.f, teamW = 214.f, qW = 182.f, pcW = 64.f, downW = 300.f, gap = 2.f;",
+      "    const float content = lightsW + 2.f * teamW + qW + pcW + downW + 5.f * gap;",
+      "    const float bx0 = (1280.f - content) * 0.5f, bx1 = bx0 + content;",
+      "    const ImU32 neon = IM_COL32(236, 26, 36, 255), kYel = kYellow, kOff = kPipOff;",
+      "",
+      "    // red neon glow around the whole bar",
+      "    for (int g = 12; g >= 1; --g)",
+      "      List()->AddRect(P(bx0 - g * 1.9f, by0 - g * 1.9f), P(bx1 + g * 1.9f, by1 + g * 1.9f),",
+      "                      IM_COL32(236, 26, 36, int(70.f * (1.f - float(g) / 13.f))), 14.f + g * 1.9f, 0, 2.3f * scale_);",
+      "    // carbon body with a vertical sheen",
+      "    List()->AddRectFilledMultiColor(P(bx0, by0), P(bx1, by1), IM_COL32(34, 37, 44, 255), IM_COL32(34, 37, 44, 255),",
+      "                                    IM_COL32(12, 13, 17, 255), IM_COL32(12, 13, 17, 255));",
+      "    List()->AddRectFilled(P(bx0 + 1.f, by0 + 1.5f), P(bx1 - 1.f, by0 + 3.f), IM_COL32(220, 225, 235, 55));",
+      "    List()->AddRect(P(bx0 - 1.f, by0 - 1.f), P(bx1 + 1.f, by1 + 1.f), neon, 10.f, 0, 2.6f * scale_);",
+      "",
+      "    float x = bx0;",
+      "    // left cap: stadium-light dots on a red glow",
+      "    List()->AddRectFilledMultiColor(P(x, by0), P(x + lightsW, by1), dark(neon, 0.5f), IM_COL32(58, 8, 10, 255),",
+      "                                    IM_COL32(48, 6, 8, 255), dark(neon, 0.42f));",
+      "    for (int r = 0; r < 3; ++r)",
+      "      for (int col = 0; col < 2; ++col)",
+      "        List()->AddCircleFilled(P(x + 19.f + col * 18.f, by0 + 14.f + r * 11.f), 3.2f * scale_, IM_COL32(236, 240, 248, 235), 10);",
+      "    x += lightsW + gap;",
+      "",
+      "    // the two teams",
+      "    auto team = [&](const Side& sd, const bp::Team& tm, float x0, bool home) {",
+      "      const ImU32 c = tm.color;",
+      "      List()->AddRectFilledMultiColor(P(x0, by0), P(x0 + teamW, by1), dark(c, 0.82f), dark(c, 0.82f), dark(c, 0.40f), dark(c, 0.40f));",
+      "      BroadcastCardsTeamLogo(List(), home, P(x0 + 27.f, (by0 + by1) * 0.5f), 40.f * scale_, IM_COL32(255, 255, 255, 255));",
+      "      if (sd.ball) List()->AddCircleFilled(P(x0 + 50.f, by0 + 8.f), 3.4f * scale_, kYel, 12);",
+      "      Text(x0 + 52.f, by0, bar_h - 14.f, 25.f, kWhite, sd.abbreviation, 0.0f);",
+      "      for (int i = 0; i < 3; ++i)",
+      "        List()->AddRectFilled(P(x0 + 52.f + i * 10.f, by1 - 11.f), P(x0 + 52.f + i * 10.f + 7.f, by1 - 8.5f), i < sd.timeouts ? kYel : kOff);",
+      "      const float sb0 = x0 + teamW - 58.f;",
+      "      List()->AddRectFilledMultiColor(P(sb0, by0 + 3.f), P(x0 + teamW - 3.f, by1 - 3.f), IM_COL32(8, 9, 12, 240),",
+      "                                      IM_COL32(8, 9, 12, 240), IM_COL32(0, 0, 0, 240), IM_COL32(0, 0, 0, 240));",
+      "      Text((sb0 + x0 + teamW - 3.f) * 0.5f, by0, bar_h, 27.f, kWhite, std::to_string(sd.score), 0.5f);",
+      "    };",
+      "    team(s.away, at, x, false); x += teamW + gap;",
+      "    team(s.home, ht, x, true);  x += teamW + gap;",
+      "",
+      "    // quarter | clock",
+      "    List()->AddRectFilledMultiColor(P(x, by0), P(x + qW, by1), IM_COL32(22, 24, 30, 255), IM_COL32(22, 24, 30, 255),",
+      "                                    IM_COL32(8, 9, 12, 255), IM_COL32(8, 9, 12, 255));",
+      "    Text(x + qW * 0.33f, by0, bar_h, 22.f, kWhite, Upper(Quarter(s.quarter)), 0.5f);",
+      "    Line(x + qW * 0.5f, by0 + 9.f, x + qW * 0.5f, by1 - 9.f, IM_COL32(120, 122, 130, 220));",
+      "    Text(x + qW * 0.72f, by0, bar_h, 24.f, kWhite, Clock(s.clock), 0.5f);",
+      "    x += qW + gap;",
+      "",
+      "    // play clock in a red box",
+      "    {",
+      "      const std::string pc = PlayClock(s);",
+      "      List()->AddRectFilledMultiColor(P(x, by0), P(x + pcW, by1), IM_COL32(212, 22, 28, 255), IM_COL32(212, 22, 28, 255),",
+      "                                      IM_COL32(150, 10, 14, 255), IM_COL32(150, 10, 14, 255));",
+      "      if (!pc.empty()) Text(x + pcW * 0.5f, by0, bar_h, 25.f, kWhite, pc, 0.5f);",
+      "      x += pcW + gap;"
+     ]
+    },
+    {
+     "line": 969,
+     "remove": 5,
+     "add": [
+      "    // down and distance in a light box"
+     ]
+    },
+    {
+     "line": 975,
+     "remove": 23,
+     "add": [
+      "      List()->AddRectFilledMultiColor(P(x, by0), P(x + downW, by1), IM_COL32(238, 240, 244, 255), IM_COL32(238, 240, 244, 255),",
+      "                                      IM_COL32(198, 201, 208, 255), IM_COL32(198, 201, 208, 255));",
+      "      const std::string dd = !s.down.empty() ? Upper(s.down) : (s.ball_on.empty() ? std::string() : \"ON \" + s.ball_on);",
+      "      if (!dd.empty()) Text(x + downW * 0.5f, by0, bar_h, 24.f, IM_COL32(18, 20, 26, 255), dd, 0.5f);",
+      "      x += downW;"
+     ]
+    },
+    {
+     "line": 999,
+     "remove": 8,
+     "add": [
+      "",
+      "    // raised ESPN | PRIME TIME tab, centred over the bar",
+      "    {",
+      "      const float tw = 300.f, tcx = (bx0 + bx1) * 0.5f, tx0 = tcx - tw * 0.5f, tx1 = tcx + tw * 0.5f;",
+      "      const float ty0 = by0 - 34.f, ty1 = by0 + 6.f;",
+      "      for (int g = 8; g >= 1; --g)",
+      "        List()->AddRect(P(tx0 - g * 1.6f, ty0 - g * 1.6f), P(tx1 + g * 1.6f, ty1), IM_COL32(236, 26, 36, int(58.f * (1.f - float(g) / 9.f))), 10.f + g, 0, 2.f * scale_);",
+      "      List()->AddRectFilledMultiColor(P(tx0, ty0), P(tx1, ty1), IM_COL32(30, 32, 38, 255), IM_COL32(30, 32, 38, 255),",
+      "                                      IM_COL32(10, 11, 15, 255), IM_COL32(10, 11, 15, 255));",
+      "      List()->AddRect(P(tx0, ty0), P(tx1, ty1), neon, 8.f, 0, 2.2f * scale_);",
+      "      const float divx = tcx - 44.f, tyt = ty0 + 7.f;",
+      "      Text(divx - 8.f, tyt, 24.f, 23.f, IM_COL32(228, 30, 36, 255), \"ESPN\", 1.0f);",
+      "      Line(divx, ty0 + 9.f, divx, ty1 - 10.f, IM_COL32(150, 152, 160, 230));",
+      "      Text(divx + 8.f, tyt, 24.f, 22.f, IM_COL32(228, 232, 240, 255), \"PRIME TIME\", 0.0f);",
+      "    }",
+      "",
+      "    if (s.flag) FlagBanner(s, bx0, by0, bx1, by1, 21.f);"
+     ]
+    },
+    {
+     "line": 1237,
+     "remove": 0,
+     "add": [
+      "void NptHudStarts(int who);  // npt_rt.cpp",
+      "void NptPlaycallSceneStart(uint32_t scene);  // npt_playcall.cpp"
+     ]
+    },
+    {
+     "line": 1238,
+     "remove": 0,
+     "add": [
+      "  NptHudStarts(1);",
+      "  NptPlaycallSceneStart(r3.u32);"
+     ]
+    }
+   ]
+  },
+  "source/src/season_2004.h": {
+   "encoding": "utf-8",
+   "before": "e1e9eb884f5979ce99fd3241c95469075b664c2c4ab1dafa0aa1723780c0a403",
+   "after": "a9cf091f0c638b9ceb8aecaf97a87d3db483fbdf02dc1a25d3621392e0fa0299",
+   "ops": [
+    {
+     "line": 27,
+     "remove": 1,
+     "add": [
+      "    {\"PHI\", \"Eagles\", 4},    {\"WAS\", \"Commanders\", 4},  {\"CHI\", \"Bears\", 5},"
+     ]
+    },
+    {
+     "line": 203,
+     "remove": 1,
+     "add": [
+      "          \"Final playoff qualification requires every result\");"
+     ]
+    },
+    {
+     "line": 496,
+     "remove": 1,
+     "add": [
+      "  if (year < 2002 || year > 2026)"
+     ]
+    }
+   ]
+  },
+  "source/src/season_native.cpp": {
+   "encoding": "utf-8",
+   "before": "7aa5b5c56d5b373ed7b99976c11509c81bf655f490a07113653db69f754b8d8b",
+   "after": "e96d1fd128aa8a81d858c47edfd5e8ea29ee5116054743e05e7d672ce7c895aa",
+   "ops": [
+    {
+     "line": 77,
+     "remove": 1,
+     "add": [
+      "// Regular-season weeks and all weeks of the schedule in use: 17 / 21 through 2020, 18 / 22 (17 games a team) from 2021",
+      "// (NFL Prime Time, 26 Dec 2026). Set by LoadYear from the schedule file, so a season saved with the old 17-week list of",
+      "// those years still loads (schedules/16-games).",
+      "int kRegularWeeks = 17, kTotalWeeks = 21;",
+      "constexpr int kMaxWeeks = 22;"
+     ]
+    },
+    {
+     "line": 143,
+     "remove": 2,
+     "add": [
+      "constexpr int kFirstYear = 2002, kLastYear = 2026;",
+      "int g_year = 2026;"
+     ]
+    },
+    {
+     "line": 176,
+     "remove": 1,
+     "add": [
+      "std::array<std::chrono::sys_days, kMaxWeeks> g_week_start{};"
+     ]
+    },
+    {
+     "line": 221,
+     "remove": 1,
+     "add": [
+      "bool LoadYear(int year, bool sixteen_games = false) {"
+     ]
+    },
+    {
+     "line": 224,
+     "remove": 0,
+     "add": [
+      "  int regular_weeks = 17;"
+     ]
+    },
+    {
+     "line": 231,
+     "remove": 1,
+     "add": [
+      "        games.push_back({regular_weeks + 1 + r, -1, -1, Ymd(x.year, x.month, x.day), x.kickoff});"
+     ]
+    },
+    {
+     "line": 236,
+     "remove": 0,
+     "add": [
+      "    if (sixteen_games) path = ExeDir() / \"schedules\" / \"16-games\" / (std::to_string(year) + \".csv\");"
+     ]
+    },
+    {
+     "line": 274,
+     "remove": 0,
+     "add": [
+      "      if (regular && games.back().week == 18) regular_weeks = 18;"
+     ]
+    },
+    {
+     "line": 276,
+     "remove": 0,
+     "add": [
+      "  const int total_weeks = regular_weeks + 4;"
+     ]
+    },
+    {
+     "line": 278,
+     "remove": 1,
+     "add": [
+      "    if (g.week < 1 || g.week > total_weeks) {"
+     ]
+    },
+    {
+     "line": 282,
+     "remove": 1,
+     "add": [
+      "    regular += g.week <= regular_weeks;"
+     ]
+    },
+    {
+     "line": 284,
+     "remove": 2,
+     "add": [
+      "  if (regular != (regular_weeks == 18 ? 272 : 256)) {",
+      "    REXLOG_ERROR(\"Season2004: {} schedule has {} regular-season games\", year, regular);"
+     ]
+    },
+    {
+     "line": 290,
+     "remove": 1,
+     "add": [
+      "  std::array<sys_days, kMaxWeeks> first{};"
+     ]
+    },
+    {
+     "line": 295,
+     "remove": 2,
+     "add": [
+      "  std::array<sys_days, kMaxWeeks> start{};",
+      "  for (int w = 0; w < total_weeks; ++w) {"
+     ]
+    },
+    {
+     "line": 318,
+     "remove": 0,
+     "add": [
+      "  kRegularWeeks = regular_weeks;",
+      "  kTotalWeeks = total_weeks;"
+     ]
+    },
+    {
+     "line": 556,
+     "remove": 0,
+     "add": [
+      "// NFL Prime Time, 26 Dec 2026: the same inline count (16, or 19 in the playoffs) in the three functions beside 849F4B18, which",
+      "// still stopped at week 16: 849F4A48 (how many games a team has: the Team Schedule page ended one or two games early),",
+      "// 849F4BF8 (the user's next game: the last weeks' games could not be played) and 849F4CF8 (the first game not played yet).",
+      "void Season2004_849F4A80(PPCRegister& r26) { Season2004_849F4B54(r26); }",
+      "void Season2004_849F4C40(PPCRegister& r26) { Season2004_849F4B54(r26); }",
+      "void Season2004_849F4D38(PPCRegister& r27) { Season2004_849F4B54(r27); }",
+      "// The week page treats week index 16 on as a playoff week (at most a few games: no scrolling, its mark hidden).",
+      "void Season2004_84A52CDC(PPCRegister& r11) {",
+      "  if (g_active && int(r11.u32) < kRegularWeeks) r11.u64 = 0;",
+      "}",
+      "bool Season2004_84A54FE4(PPCRegister& r3) { return g_active && int(r3.u32) < kRegularWeeks; }",
+      "bool Season2004_84A556FC(PPCRegister& r11) { return g_active && int(r11.u32) < kRegularWeeks; }",
+      "bool Season2004_84A557A4(PPCRegister& r3) { return g_active && int(r3.u32) < kRegularWeeks; }",
+      "bool Season2004_84A55C78(PPCRegister& r3) { return g_active && int(r3.u32) < kRegularWeeks; }",
+      "// The season page opened with every game played: the last week's last game (stock: week index 15, the final's 18).",
+      "void Season2004_84A55CFC(PPCRegister& r11, PPCRegister& r3) {",
+      "  if (g_active && r3.u32 == 18) r11.u64 = r3.u64 = uint32_t(kTotalWeeks - 1);",
+      "}",
+      "void Season2004_84A55D14(PPCRegister& r11, PPCRegister& r3) {",
+      "  if (g_active && r3.u32 == 15) r11.u64 = r3.u64 = uint32_t(kRegularWeeks - 1);",
+      "}",
+      "",
+      "// The best players of each week are kept in tables of 20 weeks (base 8467E3E0 + 13808: 12 bytes a week at +796, 324 at +1512,",
+      "// cleared for 20 weeks by 84969D58). Our later rounds are weeks 21 and 22: they were written behind the tables, and simulating",
+      "// the Conference round could close the game (26 Dec 2026). Those rounds share the last week of the tables instead.",
+      "void Season2004_8496A998(PPCRegister& r3) {",
+      "  if (!g_active || r3.u32 < 20 || r3.u32 >= 64) return;",
+      "  r3.u64 = 19;",
+      "  StoreU32(uint32_t(CallGuest(0x8467E3E0, {})) + 13808 + 1512 + 324 * 19, 0);",
+      "}",
+      "void Season2004_8496A230(PPCRegister& r3) {",
+      "  if (g_active && r3.u32 >= 20 && r3.u32 < 64) r3.u64 = 19;",
+      "}",
+      "void Season2004_8496A268(PPCRegister& r3) { Season2004_8496A230(r3); }",
+      "// There too: the season's awards are worked out when week index 16 is over; the last regular week here.",
+      "void Season2004_8496AEDC(PPCRegister& r28) {",
+      "  if (!g_active || g_po.on) return;",
+      "  if (int(r28.u32) == kRegularWeeks - 1) r28.u64 = 16;",
+      "  else if (r28.u32 == 16) r28.u64 = 0xFFFF;",
+      "}",
+      ""
+     ]
+    },
+    {
+     "line": 617,
+     "remove": 1,
+     "add": [
+      "      g_year_names[size_t(y)] = AllocWide(Wide(std::to_string(kLastYear - y)));"
+     ]
+    },
+    {
+     "line": 684,
+     "remove": 1,
+     "add": [
+      "  g_year = kLastYear - int(index % kYears);"
+     ]
+    },
+    {
+     "line": 1745,
+     "remove": 1,
+     "add": [
+      "  } else if (!LoadYear(state.year, state.year >= 2021 && state.records.size() < 280)) {"
+     ]
+    },
+    {
+     "line": 2107,
+     "remove": 1,
+     "add": [
+      "  r3.u64 = r3.u32 - 16 + uint32_t(kRegularWeeks) + 1;"
+     ]
+    },
+    {
+     "line": 2138,
+     "remove": 0,
+     "add": [
+      "static std::atomic<bool> g_tree_message{false};"
+     ]
+    },
+    {
+     "line": 2276,
+     "remove": 0,
+     "add": [
+      "  // A message box over the tree (the champion, \"Exit Season?\") is another menu with the focus: our bracket picture, drawn over",
+      "  // everything of the game, goes away for it (NFL Prime Time, 26 Dec 2026: the message was hidden behind it).",
+      "  g_tree_message.store(focused && focused != r3.u32 && nav == 0, std::memory_order_relaxed);"
+     ]
+    },
+    {
+     "line": 2288,
+     "remove": 0,
+     "add": [
+      "  if (g_tree_message.load(std::memory_order_relaxed)) return false;"
+     ]
+    }
+   ]
+  },
+  "source/src/season_sidecar.h": {
+   "encoding": "utf-8",
+   "before": "77df705cbbd7cd545489acf3b0cb8080467557933e07c6137afb86941af38f1a",
+   "after": "1f7a6d8f1a94abbacedd8d8e97f270dbc2440e99993e283f0de82a11ce514eec",
+   "ops": [
+    {
+     "line": 86,
+     "remove": 1,
+     "add": [
+      "  if (!(in >> word >> s.year) || word != \"year\" || s.year < 2002 || s.year > 2026) return fail(\"bad year\");"
+     ]
+    }
+   ]
+  },
+  "source/src/sprint_stride.cpp": {
+   "encoding": "utf-8",
+   "before": "1b8d4c87e750e634510fba477172a9c3cff6253a4a66f2346ca0ca6c1fb51c7c",
+   "after": "457dd2dfb3c1c8add56d16cde791dfa95c2b1380262ff5f32c1c3f573bb1756a",
+   "ops": [
+    {
+     "line": 25,
+     "remove": 0,
+     "add": [
+      "bool NptTurboHeld(uint32_t held);  // npt_controls.cpp: RT with the Madden buttons"
+     ]
+    },
+    {
+     "line": 227,
+     "remove": 1,
+     "add": [
+      "  const uint32_t held = Load<uint32_t>(defensive_line_shift::HeldButtonsAddress(pad));",
+      "  return taps.Update(held, PlayTime()) || NptTurboHeld(held);  // both: the taps are counted in any case"
+     ]
+    }
+   ]
+  },
+  "source/src/stadium_import.cpp": {
+   "encoding": "utf-8",
+   "before": "c17b67c3d1f7b5512f7cee1ca4c6edfca7ccf0f51e5c055cf380aa162e6aa138",
+   "after": "b2deb464ba02b021141f0dba41be6dd8dcdd5b381550445468a2b1d5a72b3186",
+   "ops": [
+    {
+     "line": 394,
+     "remove": 7,
+     "add": [
+      "    {L\"BILLS\", L\"Highmark Stadium\"},         {L\"DOLPHINS\", L\"Hard Rock Stadium\"},",
+      "    {L\"PATRIOTS\", L\"Gillette Stadium\"},          {L\"JETS\", L\"MetLife Stadium (Jets)\"},",
+      "    {L\"RAVENS\", L\"M&T Bank Stadium\"},            {L\"BENGALS\", L\"Paycor Stadium\"},",
+      "    {L\"BROWNS\", L\"Huntington Bank Field\"},    {L\"STEELERS\", L\"Acrisure Stadium\"},",
+      "    {L\"TEXANS\", L\"NRG Stadium\"},             {L\"COLTS\", L\"Lucas Oil Stadium\"},",
+      "    {L\"JAGUARS\", L\"EverBank Stadium\"},             {L\"TITANS\", L\"Nissan Stadium\"},",
+      "    {L\"BRONCOS\", L\"Empower Field at Mile High\"}, {L\"CHIEFS\", L\"GEHA Field at Arrowhead Stadium\"},"
+     ]
+    },
+    {
+     "line": 402,
+     "remove": 1,
+     "add": [
+      "    {L\"COWBOYS\", L\"AT&T Stadium\"},              {L\"GIANTS\", L\"MetLife Stadium\"},"
+     ]
+    },
+    {
+     "line": 404,
+     "remove": 1,
+     "add": [
+      "    {L\"COMMANDERS\", L\"Northwest Stadium\"},              {L\"BEARS\", L\"Soldier Field\"},"
+     ]
+    },
+    {
+     "line": 406,
+     "remove": 5,
+     "add": [
+      "    {L\"VIKINGS\", L\"U.S. Bank Stadium\"}, {L\"FALCONS\", L\"Mercedes-Benz Stadium\"},",
+      "    {L\"PANTHERS\", L\"Bank of America Stadium\"},   {L\"SAINTS\", L\"Caesars Superdome\"},",
+      "    {L\"BUCCANEERS\", L\"Raymond James Stadium\"},   {L\"CARDINALS\", L\"State Farm Stadium\"},",
+      "    {L\"RAMS\", L\"Edward Jones Dome\"},             {L\"49ERS\", L\"Levi's Stadium\"},",
+      "    {L\"SEAHAWKS\", L\"Lumen Field\"},"
+     ]
+    },
+    {
+     "line": 423,
+     "remove": 1,
+     "add": [
+      "  const std::string every = std::string(REXCVAR_GET(apf_test_every_home));"
+     ]
+    }
+   ]
+  },
+  "source/src/team_commentary.h": {
+   "encoding": "utf-8",
+   "before": "43c6b6e53429856a5229c8d495ff3e6bcd491bea025929065b8efa220b1967fa",
+   "after": "36f75b59a6c3a549923632089f71d2d428d9a680c25c6cdf07b9050e6d27ac6f",
+   "ops": [
+    {
+     "line": 31,
+     "remove": 1,
+     "add": [
+      "      \"Chargers\",  \"49ers\",   \"Seahawks\", \"Buccaneers\", \"Titans\", \"Commanders\", \"Browns\",     \"Texans\"};"
+     ]
+    }
+   ]
+  },
+  "source/src/team_playbooks_data.inc": {
+   "encoding": "utf-8",
+   "before": "c71457f50acff37e2c64cdf2d077ce7e6aa5289d47240c0da0a3cb5e1ed8584a",
+   "after": "7b260d19a048bb1b83e57f19234633f6b2e2f9a21f4c7f0987f7399617a404df",
+   "ops": [
+    {
+     "line": 3572,
+     "remove": 1,
+     "add": [
+      "  {u\"Commanders\", kTRedskinsO, kTRedskinsD, kTRedskinsNoHuddle, kTRedskinsHurryUp, kTRedskinsDefenseAudibles},"
+     ]
+    }
+   ]
+  },
+  "source/src/team_select.cpp": {
+   "encoding": "utf-8",
+   "before": "f2f87f3c56d1ac44fdc9326c8ef6d86312ced77759c0c5d807cbb7333b4398a9",
+   "after": "a4f348d4e6a071dd89ca18fed834ea29eafad5f0b63370b37762260f1a2eca7d",
+   "ops": [
+    {
+     "line": 160,
+     "remove": 0,
+     "add": [
+      "}",
+      "",
+      "// NFL Prime Time: the open handlers' setup 84A67890 looks the two current teams up in list 0 and stores the place it finds",
+      "// them at, a raw index; the lookup above reads it as a place in name order. With a roster not in name order that is another",
+      "// team: Season > Play Game opened (and played) other teams than the week's game, and coming back from Team Options changed",
+      "// the teams. 0x84A67A78 (side 0) / 0x84A67BF0 (side 1): the place to be stored -> its place in name order.",
+      "void TeamSelect_84A67A78(PPCRegister& r31) {",
+      "  const std::vector<uint32_t> order = AlphabeticalOrder();",
+      "  const auto at = std::find(order.begin(), order.end(), r31.u32);",
+      "  if (at != order.end()) r31.u64 = uint32_t(at - order.begin());"
+     ]
+    }
+   ]
+  },
+  "source/src/uniform_atlas.cpp": {
+   "encoding": "utf-8",
+   "before": "53e445ec7d52f213a200a541b537650cdd2c27253133199e71372cef5c5ac728",
+   "after": "14fbdc59396e2930b208510efd0dc2d7a7db719ced7ce8dbecbf158dada13071",
+   "ops": [
+    {
+     "line": 30,
+     "remove": 0,
+     "add": [
+      "#include \"npt_rt.h\""
+     ]
+    },
+    {
+     "line": 260,
+     "remove": 0,
+     "add": [
+      "  NptRtDevice(r3.u32);",
+      "  NptRtConstants(r4.u32, r5.u32, r6.u32);"
+     ]
+    },
+    {
+     "line": 302,
+     "remove": 1,
+     "add": [
+      "void UniformAtlas_84B11CB8(PPCRegister& r3) {",
+      "  current_render_node = r3.u32;",
+      "  NptRtNode(r3.u32);",
+      "}"
+     ]
+    },
+    {
+     "line": 322,
+     "remove": 0,
+     "add": [
+      "  NptRtPalette(r3.u32, r4.u32, r5.u32);"
+     ]
+    }
+   ]
+  },
+  "source/src/video_settings.cpp": {
+   "encoding": "utf-8",
+   "before": "edfbfa7bd7adcb340785b7fd5738e054e1e2a1deb66318042433d97d1513625a",
+   "after": "7dbc44a6be246846fdc920891a30c7f2423531c8f784152158b7ac0e898c8d2f",
+   "ops": [
+    {
+     "line": 161,
+     "remove": 0,
+     "add": [
+      "    // Ray tracing (npt_rt.cpp): the game's own 3D scene traced with DXR. Read every frame, so it applies at once.",
+      "    {\"Ray Tracing\",",
+      "     {\"npt_rt\"},",
+      "     true,",
+      "     1,",
+      "     {{\"OFF\", {\"0\"}}, {\"ON\", {\"1\"}}, {\"High\", {\"2\"}}, {\"Path Tracing\", {\"3\"}}}},"
+     ]
+    },
+    {
+     "line": 306,
+     "remove": 1,
+     "add": [
+      "     {{\"Standard\", {\"384\", \"768\"}}, {\"High\", {\"1024\", \"2048\"}}, {\"Ultra\", {\"4096\", \"8192\"}}}},"
+     ]
+    }
+   ]
+  },
+  "source/tools/equipment/build_equipment.py": {
+   "encoding": "utf-8",
+   "before": "f74140bb1941676c8133f2917bc267533393b38e9b76746e03da791aaf688f68",
+   "after": "626f967a34dd90d243da30110e4244b745bbcc2d1676468a4ed290f0b98f831e",
+   "ops": [
+    {
+     "line": 8,
+     "remove": 0,
+     "add": [
+      "import sys",
+      "import os"
+     ]
+    },
+    {
+     "line": 205,
+     "remove": 0,
+     "add": [
+      "    def palette(self,i):",
+      "        \"\"\"The bones a draw's points speak of, in the order of its own list {0x80000000 + how many, pointer, numbers}.\"\"\"",
+      "        if not u32(self.data,self.draw_start+i*48+28):return list(range(len(self.joints)))   # no list: the body's own order",
+      "        at=relative(self.data,self.draw_start+i*48+28);n=u32(self.data,at)&0xFFFF;p=relative(self.data,at+4);return list(struct.unpack_from('>%dI'%n,self.data,p))"
+     ]
+    },
+    {
+     "line": 1140,
+     "remove": 0,
+     "add": [
+      "    if os.environ.get('NPT_TOWEL','1')=='1':",
+      "        import towel",
+      "        towel.add(m,arm)"
+     ]
+    },
+    {
+     "line": 1189,
+     "remove": 0,
+     "add": [
+      "    # The towel's own bone list: six places each behind the body's bones, worked out by the game (src/npt_towel.cpp).",
+      "    for k,s in enumerate(stats):",
+      "        if not s['name'].startswith('towel_'):continue",
+      "        own=layout.place(struct.pack('>8I',0x80000006,0,*[len(m.joints)+i+6*(__import__('towel').NAMES.index(s['name'])%3) for i in range(6)]));layout.point(own+4,own+8)",
+      "        layout.point(at+layout.part_index[k]*48+28,own)"
+     ]
+    },
+    {
+     "line": 1211,
+     "remove": 0,
+     "add": [
+      "    if os.environ.get('NPT_TOWEL','1')=='1':",
+      "        # The towels' two pictures (white cloth; the mask for the team's color): 256 x 256 places filled with bytes of our own, by which",
+      "        # the texture pack \"Towels\" knows them (towel_art.py). src/equipment_editor.cpp hands them to the towel pieces.",
+      "        import towel",
+      "        if u32(data,0x20)!=0:raise ValueError('the player scene has pictures already')",
+      "        table=layout.place(bytes(0xE0*towel.PICTURES))",
+      "        layout.tail.extend(bytes((-len(layout.tail))%4096));at=layout.size+len(layout.tail);layout.tail.extend(towel.picture_store())",
+      "        for k in range(towel.PICTURES):",
+      "            out[table+k*0xE0:table+k*0xE0+0xE0]=towel.PICTURE;put(out,table+k*0xE0,towel.PICTURE_NAME+k);layout.point(table+k*0xE0+0x6C,at+k*4096)",
+      "        put(out,0x20,towel.PICTURES);layout.point(0x24,table)"
+     ]
+    },
+    {
+     "line": 1214,
+     "remove": 0,
+     "add": [
+      "    sys.modules.setdefault('build_equipment',sys.modules['__main__'])"
+     ]
+    },
+    {
+     "line": 1234,
+     "remove": 0,
+     "add": [
+      "    try:",
+      "        import towel",
+      "        (args.output/'towel.txt').write_text(''.join(f\"{n} {k} \"+' '.join('%.4f'%x for p in c for x in p)+' '+' '.join('%.5g'%x for p in towel.CLOTH[(n,k)] for x in p)+'\\n' for (n,k),c in towel.CHAIN.items()))",
+      "    except ImportError: pass"
+     ]
+    }
+   ]
+  }
+ }
+}

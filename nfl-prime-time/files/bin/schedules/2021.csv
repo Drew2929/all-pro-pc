@@ -1,0 +1,286 @@
+season,week,round,date,weekday,kickoff_et,away,home,away_team,home_team,away_score,home_score,neutral,stadium
+2021,1,REG,2021-09-09,Thu,20:20,DAL,TB,Dallas Cowboys,Tampa Bay Buccaneers,29,31,0,Raymond James Stadium
+2021,1,REG,2021-09-12,Sun,13:00,PHI,ATL,Philadelphia Eagles,Atlanta Falcons,32,6,0,Mercedes-Benz Stadium
+2021,1,REG,2021-09-12,Sun,13:00,PIT,BUF,Pittsburgh Steelers,Buffalo Bills,23,16,0,New Era Field
+2021,1,REG,2021-09-12,Sun,13:00,NYJ,CAR,New York Jets,Carolina Panthers,14,19,0,Bank of America Stadium
+2021,1,REG,2021-09-12,Sun,13:00,MIN,CIN,Minnesota Vikings,Cincinnati Bengals,24,27,0,Paul Brown Stadium
+2021,1,REG,2021-09-12,Sun,13:00,SF,DET,San Francisco 49ers,Detroit Lions,41,33,0,Ford Field
+2021,1,REG,2021-09-12,Sun,13:00,JAX,HOU,Jacksonville Jaguars,Houston Texans,21,37,0,NRG Stadium
+2021,1,REG,2021-09-12,Sun,13:00,SEA,IND,Seattle Seahawks,Indianapolis Colts,28,16,0,Lucas Oil Stadium
+2021,1,REG,2021-09-12,Sun,13:00,ARI,TEN,Arizona Cardinals,Tennessee Titans,38,13,0,Nissan Stadium
+2021,1,REG,2021-09-12,Sun,13:00,SD,WAS,Los Angeles Chargers,Washington Football Team,20,16,0,FedExField
+2021,1,REG,2021-09-12,Sun,16:25,CLE,KC,Cleveland Browns,Kansas City Chiefs,29,33,0,GEHA Field at Arrowhead Stadium
+2021,1,REG,2021-09-12,Sun,16:25,MIA,NE,Miami Dolphins,New England Patriots,17,16,0,Gillette Stadium
+2021,1,REG,2021-09-12,Sun,16:25,GB,NO,Green Bay Packers,New Orleans Saints,3,38,1,TIAA Bank Stadium
+2021,1,REG,2021-09-12,Sun,16:25,DEN,NYG,Denver Broncos,New York Giants,27,13,0,MetLife Stadium
+2021,1,REG,2021-09-12,Sun,20:20,CHI,STL,Chicago Bears,Los Angeles Rams,14,34,0,SoFi Stadium
+2021,1,REG,2021-09-13,Mon,20:15,BAL,OAK,Baltimore Ravens,Las Vegas Raiders,27,33,0,Allegiant Stadium
+2021,2,REG,2021-09-16,Thu,20:20,NYG,WAS,New York Giants,Washington Football Team,29,30,0,FedExField
+2021,2,REG,2021-09-19,Sun,13:00,NO,CAR,New Orleans Saints,Carolina Panthers,7,26,0,Bank of America Stadium
+2021,2,REG,2021-09-19,Sun,13:00,CIN,CHI,Cincinnati Bengals,Chicago Bears,17,20,0,Soldier Field
+2021,2,REG,2021-09-19,Sun,13:00,HOU,CLE,Houston Texans,Cleveland Browns,21,31,0,FirstEnergy Stadium
+2021,2,REG,2021-09-19,Sun,13:00,STL,IND,Los Angeles Rams,Indianapolis Colts,27,24,0,Lucas Oil Stadium
+2021,2,REG,2021-09-19,Sun,13:00,DEN,JAX,Denver Broncos,Jacksonville Jaguars,23,13,0,TIAA Bank Stadium
+2021,2,REG,2021-09-19,Sun,13:00,BUF,MIA,Buffalo Bills,Miami Dolphins,35,0,0,Hard Rock Stadium
+2021,2,REG,2021-09-19,Sun,13:00,NE,NYJ,New England Patriots,New York Jets,25,6,0,MetLife Stadium
+2021,2,REG,2021-09-19,Sun,13:00,SF,PHI,San Francisco 49ers,Philadelphia Eagles,17,11,0,Lincoln Financial Field
+2021,2,REG,2021-09-19,Sun,13:00,OAK,PIT,Las Vegas Raiders,Pittsburgh Steelers,26,17,0,Heinz Field
+2021,2,REG,2021-09-19,Sun,16:05,MIN,ARI,Minnesota Vikings,Arizona Cardinals,33,34,0,State Farm Stadium
+2021,2,REG,2021-09-19,Sun,16:05,ATL,TB,Atlanta Falcons,Tampa Bay Buccaneers,25,48,0,Raymond James Stadium
+2021,2,REG,2021-09-19,Sun,16:25,DAL,SD,Dallas Cowboys,Los Angeles Chargers,20,17,0,SoFi Stadium
+2021,2,REG,2021-09-19,Sun,16:25,TEN,SEA,Tennessee Titans,Seattle Seahawks,33,30,0,Lumen Field
+2021,2,REG,2021-09-19,Sun,20:20,KC,BAL,Kansas City Chiefs,Baltimore Ravens,35,36,0,M&T Bank Stadium
+2021,2,REG,2021-09-20,Mon,20:15,DET,GB,Detroit Lions,Green Bay Packers,17,35,0,Lambeau Field
+2021,3,REG,2021-09-23,Thu,20:20,CAR,HOU,Carolina Panthers,Houston Texans,24,9,0,NRG Stadium
+2021,3,REG,2021-09-26,Sun,13:00,WAS,BUF,Washington Football Team,Buffalo Bills,21,43,0,New Era Field
+2021,3,REG,2021-09-26,Sun,13:00,CHI,CLE,Chicago Bears,Cleveland Browns,6,26,0,FirstEnergy Stadium
+2021,3,REG,2021-09-26,Sun,13:00,BAL,DET,Baltimore Ravens,Detroit Lions,19,17,0,Ford Field
+2021,3,REG,2021-09-26,Sun,13:00,ARI,JAX,Arizona Cardinals,Jacksonville Jaguars,31,19,0,TIAA Bank Stadium
+2021,3,REG,2021-09-26,Sun,13:00,SD,KC,Los Angeles Chargers,Kansas City Chiefs,30,24,0,GEHA Field at Arrowhead Stadium
+2021,3,REG,2021-09-26,Sun,13:00,NO,NE,New Orleans Saints,New England Patriots,28,13,0,Gillette Stadium
+2021,3,REG,2021-09-26,Sun,13:00,ATL,NYG,Atlanta Falcons,New York Giants,17,14,0,MetLife Stadium
+2021,3,REG,2021-09-26,Sun,13:00,CIN,PIT,Cincinnati Bengals,Pittsburgh Steelers,24,10,0,Heinz Field
+2021,3,REG,2021-09-26,Sun,13:00,IND,TEN,Indianapolis Colts,Tennessee Titans,16,25,0,Nissan Stadium
+2021,3,REG,2021-09-26,Sun,16:05,NYJ,DEN,New York Jets,Denver Broncos,0,26,0,Empower Field at Mile High
+2021,3,REG,2021-09-26,Sun,16:05,MIA,OAK,Miami Dolphins,Las Vegas Raiders,28,31,0,Allegiant Stadium
+2021,3,REG,2021-09-26,Sun,16:25,TB,STL,Tampa Bay Buccaneers,Los Angeles Rams,24,34,0,SoFi Stadium
+2021,3,REG,2021-09-26,Sun,16:25,SEA,MIN,Seattle Seahawks,Minnesota Vikings,17,30,0,U.S. Bank Stadium
+2021,3,REG,2021-09-26,Sun,20:20,GB,SF,Green Bay Packers,San Francisco 49ers,30,28,0,Levi's Stadium
+2021,3,REG,2021-09-27,Mon,20:15,PHI,DAL,Philadelphia Eagles,Dallas Cowboys,21,41,0,AT&T Stadium
+2021,4,REG,2021-09-30,Thu,20:20,JAX,CIN,Jacksonville Jaguars,Cincinnati Bengals,21,24,0,Paul Brown Stadium
+2021,4,REG,2021-10-03,Sun,13:00,WAS,ATL,Washington Football Team,Atlanta Falcons,34,30,0,Mercedes-Benz Stadium
+2021,4,REG,2021-10-03,Sun,13:00,HOU,BUF,Houston Texans,Buffalo Bills,0,40,0,New Era Field
+2021,4,REG,2021-10-03,Sun,13:00,DET,CHI,Detroit Lions,Chicago Bears,14,24,0,Soldier Field
+2021,4,REG,2021-10-03,Sun,13:00,CAR,DAL,Carolina Panthers,Dallas Cowboys,28,36,0,AT&T Stadium
+2021,4,REG,2021-10-03,Sun,13:00,IND,MIA,Indianapolis Colts,Miami Dolphins,27,17,0,Hard Rock Stadium
+2021,4,REG,2021-10-03,Sun,13:00,CLE,MIN,Cleveland Browns,Minnesota Vikings,14,7,0,U.S. Bank Stadium
+2021,4,REG,2021-10-03,Sun,13:00,NYG,NO,New York Giants,New Orleans Saints,27,21,0,Mercedes-Benz Superdome
+2021,4,REG,2021-10-03,Sun,13:00,TEN,NYJ,Tennessee Titans,New York Jets,24,27,0,MetLife Stadium
+2021,4,REG,2021-10-03,Sun,13:00,KC,PHI,Kansas City Chiefs,Philadelphia Eagles,42,30,0,Lincoln Financial Field
+2021,4,REG,2021-10-03,Sun,16:05,ARI,STL,Arizona Cardinals,Los Angeles Rams,37,20,0,SoFi Stadium
+2021,4,REG,2021-10-03,Sun,16:05,SEA,SF,Seattle Seahawks,San Francisco 49ers,28,21,0,Levi's Stadium
+2021,4,REG,2021-10-03,Sun,16:25,BAL,DEN,Baltimore Ravens,Denver Broncos,23,7,0,Empower Field at Mile High
+2021,4,REG,2021-10-03,Sun,16:25,PIT,GB,Pittsburgh Steelers,Green Bay Packers,17,27,0,Lambeau Field
+2021,4,REG,2021-10-03,Sun,20:20,TB,NE,Tampa Bay Buccaneers,New England Patriots,19,17,0,Gillette Stadium
+2021,4,REG,2021-10-04,Mon,20:15,OAK,SD,Las Vegas Raiders,Los Angeles Chargers,14,28,0,SoFi Stadium
+2021,5,REG,2021-10-07,Thu,20:20,STL,SEA,Los Angeles Rams,Seattle Seahawks,26,17,0,Lumen Field
+2021,5,REG,2021-10-10,Sun,09:30,NYJ,ATL,New York Jets,Atlanta Falcons,20,27,1,Tottenham Stadium
+2021,5,REG,2021-10-10,Sun,13:00,PHI,CAR,Philadelphia Eagles,Carolina Panthers,21,18,0,Bank of America Stadium
+2021,5,REG,2021-10-10,Sun,13:00,GB,CIN,Green Bay Packers,Cincinnati Bengals,25,22,0,Paul Brown Stadium
+2021,5,REG,2021-10-10,Sun,13:00,NE,HOU,New England Patriots,Houston Texans,25,22,0,NRG Stadium
+2021,5,REG,2021-10-10,Sun,13:00,TEN,JAX,Tennessee Titans,Jacksonville Jaguars,37,19,0,TIAA Bank Stadium
+2021,5,REG,2021-10-10,Sun,13:00,DET,MIN,Detroit Lions,Minnesota Vikings,17,19,0,U.S. Bank Stadium
+2021,5,REG,2021-10-10,Sun,13:00,DEN,PIT,Denver Broncos,Pittsburgh Steelers,19,27,0,Heinz Field
+2021,5,REG,2021-10-10,Sun,13:00,MIA,TB,Miami Dolphins,Tampa Bay Buccaneers,17,45,0,Raymond James Stadium
+2021,5,REG,2021-10-10,Sun,13:00,NO,WAS,New Orleans Saints,Washington Football Team,33,22,0,FedExField
+2021,5,REG,2021-10-10,Sun,16:05,CLE,SD,Cleveland Browns,Los Angeles Chargers,42,47,0,SoFi Stadium
+2021,5,REG,2021-10-10,Sun,16:05,CHI,OAK,Chicago Bears,Las Vegas Raiders,20,9,0,Allegiant Stadium
+2021,5,REG,2021-10-10,Sun,16:25,SF,ARI,San Francisco 49ers,Arizona Cardinals,10,17,0,State Farm Stadium
+2021,5,REG,2021-10-10,Sun,16:25,NYG,DAL,New York Giants,Dallas Cowboys,20,44,0,AT&T Stadium
+2021,5,REG,2021-10-10,Sun,20:20,BUF,KC,Buffalo Bills,Kansas City Chiefs,38,20,0,GEHA Field at Arrowhead Stadium
+2021,5,REG,2021-10-11,Mon,20:15,IND,BAL,Indianapolis Colts,Baltimore Ravens,25,31,0,M&T Bank Stadium
+2021,6,REG,2021-10-14,Thu,20:20,TB,PHI,Tampa Bay Buccaneers,Philadelphia Eagles,28,22,0,Lincoln Financial Field
+2021,6,REG,2021-10-17,Sun,09:30,MIA,JAX,Miami Dolphins,Jacksonville Jaguars,20,23,1,Tottenham Stadium
+2021,6,REG,2021-10-17,Sun,13:00,SD,BAL,Los Angeles Chargers,Baltimore Ravens,6,34,0,M&T Bank Stadium
+2021,6,REG,2021-10-17,Sun,13:00,MIN,CAR,Minnesota Vikings,Carolina Panthers,34,28,0,Bank of America Stadium
+2021,6,REG,2021-10-17,Sun,13:00,GB,CHI,Green Bay Packers,Chicago Bears,24,14,0,Soldier Field
+2021,6,REG,2021-10-17,Sun,13:00,CIN,DET,Cincinnati Bengals,Detroit Lions,34,11,0,Ford Field
+2021,6,REG,2021-10-17,Sun,13:00,HOU,IND,Houston Texans,Indianapolis Colts,3,31,0,Lucas Oil Stadium
+2021,6,REG,2021-10-17,Sun,13:00,STL,NYG,Los Angeles Rams,New York Giants,38,11,0,MetLife Stadium
+2021,6,REG,2021-10-17,Sun,13:00,KC,WAS,Kansas City Chiefs,Washington Football Team,31,13,0,FedExField
+2021,6,REG,2021-10-17,Sun,16:05,ARI,CLE,Arizona Cardinals,Cleveland Browns,37,14,0,FirstEnergy Stadium
+2021,6,REG,2021-10-17,Sun,16:25,OAK,DEN,Las Vegas Raiders,Denver Broncos,34,24,0,Empower Field at Mile High
+2021,6,REG,2021-10-17,Sun,16:25,DAL,NE,Dallas Cowboys,New England Patriots,35,29,0,Gillette Stadium
+2021,6,REG,2021-10-17,Sun,20:20,SEA,PIT,Seattle Seahawks,Pittsburgh Steelers,20,23,0,Heinz Field
+2021,6,REG,2021-10-18,Mon,20:15,BUF,TEN,Buffalo Bills,Tennessee Titans,31,34,0,Nissan Stadium
+2021,7,REG,2021-10-21,Thu,20:20,DEN,CLE,Denver Broncos,Cleveland Browns,14,17,0,FirstEnergy Stadium
+2021,7,REG,2021-10-24,Sun,13:00,CIN,BAL,Cincinnati Bengals,Baltimore Ravens,41,17,0,M&T Bank Stadium
+2021,7,REG,2021-10-24,Sun,13:00,WAS,GB,Washington Football Team,Green Bay Packers,10,24,0,Lambeau Field
+2021,7,REG,2021-10-24,Sun,13:00,ATL,MIA,Atlanta Falcons,Miami Dolphins,30,28,0,Hard Rock Stadium
+2021,7,REG,2021-10-24,Sun,13:00,NYJ,NE,New York Jets,New England Patriots,13,54,0,Gillette Stadium
+2021,7,REG,2021-10-24,Sun,13:00,CAR,NYG,Carolina Panthers,New York Giants,3,25,0,MetLife Stadium
+2021,7,REG,2021-10-24,Sun,13:00,KC,TEN,Kansas City Chiefs,Tennessee Titans,3,27,0,Nissan Stadium
+2021,7,REG,2021-10-24,Sun,16:05,DET,STL,Detroit Lions,Los Angeles Rams,19,28,0,SoFi Stadium
+2021,7,REG,2021-10-24,Sun,16:05,PHI,OAK,Philadelphia Eagles,Las Vegas Raiders,22,33,0,Allegiant Stadium
+2021,7,REG,2021-10-24,Sun,16:25,HOU,ARI,Houston Texans,Arizona Cardinals,5,31,0,State Farm Stadium
+2021,7,REG,2021-10-24,Sun,16:25,CHI,TB,Chicago Bears,Tampa Bay Buccaneers,3,38,0,Raymond James Stadium
+2021,7,REG,2021-10-24,Sun,20:20,IND,SF,Indianapolis Colts,San Francisco 49ers,30,18,0,Levi's Stadium
+2021,7,REG,2021-10-25,Mon,20:15,NO,SEA,New Orleans Saints,Seattle Seahawks,13,10,0,Lumen Field
+2021,8,REG,2021-10-28,Thu,20:20,GB,ARI,Green Bay Packers,Arizona Cardinals,24,21,0,State Farm Stadium
+2021,8,REG,2021-10-31,Sun,13:00,CAR,ATL,Carolina Panthers,Atlanta Falcons,19,13,0,Mercedes-Benz Stadium
+2021,8,REG,2021-10-31,Sun,13:00,MIA,BUF,Miami Dolphins,Buffalo Bills,11,26,0,New Era Field
+2021,8,REG,2021-10-31,Sun,13:00,SF,CHI,San Francisco 49ers,Chicago Bears,33,22,0,Soldier Field
+2021,8,REG,2021-10-31,Sun,13:00,PIT,CLE,Pittsburgh Steelers,Cleveland Browns,15,10,0,FirstEnergy Stadium
+2021,8,REG,2021-10-31,Sun,13:00,PHI,DET,Philadelphia Eagles,Detroit Lions,44,6,0,Ford Field
+2021,8,REG,2021-10-31,Sun,13:00,STL,HOU,Los Angeles Rams,Houston Texans,38,22,0,NRG Stadium
+2021,8,REG,2021-10-31,Sun,13:00,TEN,IND,Tennessee Titans,Indianapolis Colts,34,31,0,Lucas Oil Stadium
+2021,8,REG,2021-10-31,Sun,13:00,CIN,NYJ,Cincinnati Bengals,New York Jets,31,34,0,MetLife Stadium
+2021,8,REG,2021-10-31,Sun,16:05,NE,SD,New England Patriots,Los Angeles Chargers,27,24,0,SoFi Stadium
+2021,8,REG,2021-10-31,Sun,16:05,JAX,SEA,Jacksonville Jaguars,Seattle Seahawks,7,31,0,Lumen Field
+2021,8,REG,2021-10-31,Sun,16:25,WAS,DEN,Washington Football Team,Denver Broncos,10,17,0,Empower Field at Mile High
+2021,8,REG,2021-10-31,Sun,16:25,TB,NO,Tampa Bay Buccaneers,New Orleans Saints,27,36,0,Mercedes-Benz Superdome
+2021,8,REG,2021-10-31,Sun,20:20,DAL,MIN,Dallas Cowboys,Minnesota Vikings,20,16,0,U.S. Bank Stadium
+2021,8,REG,2021-11-01,Mon,20:15,NYG,KC,New York Giants,Kansas City Chiefs,17,20,0,GEHA Field at Arrowhead Stadium
+2021,9,REG,2021-11-04,Thu,20:20,NYJ,IND,New York Jets,Indianapolis Colts,30,45,0,Lucas Oil Stadium
+2021,9,REG,2021-11-07,Sun,13:00,MIN,BAL,Minnesota Vikings,Baltimore Ravens,31,34,0,M&T Bank Stadium
+2021,9,REG,2021-11-07,Sun,13:00,NE,CAR,New England Patriots,Carolina Panthers,24,6,0,Bank of America Stadium
+2021,9,REG,2021-11-07,Sun,13:00,CLE,CIN,Cleveland Browns,Cincinnati Bengals,41,16,0,Paul Brown Stadium
+2021,9,REG,2021-11-07,Sun,13:00,DEN,DAL,Denver Broncos,Dallas Cowboys,30,16,0,AT&T Stadium
+2021,9,REG,2021-11-07,Sun,13:00,BUF,JAX,Buffalo Bills,Jacksonville Jaguars,6,9,0,TIAA Bank Stadium
+2021,9,REG,2021-11-07,Sun,13:00,HOU,MIA,Houston Texans,Miami Dolphins,9,17,0,Hard Rock Stadium
+2021,9,REG,2021-11-07,Sun,13:00,ATL,NO,Atlanta Falcons,New Orleans Saints,27,25,0,Mercedes-Benz Superdome
+2021,9,REG,2021-11-07,Sun,13:00,OAK,NYG,Las Vegas Raiders,New York Giants,16,23,0,MetLife Stadium
+2021,9,REG,2021-11-07,Sun,16:05,SD,PHI,Los Angeles Chargers,Philadelphia Eagles,27,24,0,Lincoln Financial Field
+2021,9,REG,2021-11-07,Sun,16:25,GB,KC,Green Bay Packers,Kansas City Chiefs,7,13,0,GEHA Field at Arrowhead Stadium
+2021,9,REG,2021-11-07,Sun,16:25,ARI,SF,Arizona Cardinals,San Francisco 49ers,31,17,0,Levi's Stadium
+2021,9,REG,2021-11-07,Sun,20:20,TEN,STL,Tennessee Titans,Los Angeles Rams,28,16,0,SoFi Stadium
+2021,9,REG,2021-11-08,Mon,20:15,CHI,PIT,Chicago Bears,Pittsburgh Steelers,27,29,0,Heinz Field
+2021,10,REG,2021-11-11,Thu,20:20,BAL,MIA,Baltimore Ravens,Miami Dolphins,10,22,0,Hard Rock Stadium
+2021,10,REG,2021-11-14,Sun,13:00,ATL,DAL,Atlanta Falcons,Dallas Cowboys,3,43,0,AT&T Stadium
+2021,10,REG,2021-11-14,Sun,13:00,JAX,IND,Jacksonville Jaguars,Indianapolis Colts,17,23,0,Lucas Oil Stadium
+2021,10,REG,2021-11-14,Sun,13:00,CLE,NE,Cleveland Browns,New England Patriots,7,45,0,Gillette Stadium
+2021,10,REG,2021-11-14,Sun,13:00,BUF,NYJ,Buffalo Bills,New York Jets,45,17,0,MetLife Stadium
+2021,10,REG,2021-11-14,Sun,13:00,DET,PIT,Detroit Lions,Pittsburgh Steelers,16,16,0,Heinz Field
+2021,10,REG,2021-11-14,Sun,13:00,NO,TEN,New Orleans Saints,Tennessee Titans,21,23,0,Nissan Stadium
+2021,10,REG,2021-11-14,Sun,13:00,TB,WAS,Tampa Bay Buccaneers,Washington Football Team,19,29,0,FedExField
+2021,10,REG,2021-11-14,Sun,16:05,CAR,ARI,Carolina Panthers,Arizona Cardinals,34,10,0,State Farm Stadium
+2021,10,REG,2021-11-14,Sun,16:05,MIN,SD,Minnesota Vikings,Los Angeles Chargers,27,20,0,SoFi Stadium
+2021,10,REG,2021-11-14,Sun,16:25,PHI,DEN,Philadelphia Eagles,Denver Broncos,30,13,0,Empower Field at Mile High
+2021,10,REG,2021-11-14,Sun,16:25,SEA,GB,Seattle Seahawks,Green Bay Packers,0,17,0,Lambeau Field
+2021,10,REG,2021-11-14,Sun,20:20,KC,OAK,Kansas City Chiefs,Las Vegas Raiders,41,14,0,Allegiant Stadium
+2021,10,REG,2021-11-15,Mon,20:15,STL,SF,Los Angeles Rams,San Francisco 49ers,10,31,0,Levi's Stadium
+2021,11,REG,2021-11-18,Thu,20:20,NE,ATL,New England Patriots,Atlanta Falcons,25,0,0,Mercedes-Benz Stadium
+2021,11,REG,2021-11-21,Sun,13:00,IND,BUF,Indianapolis Colts,Buffalo Bills,41,15,0,New Era Field
+2021,11,REG,2021-11-21,Sun,13:00,WAS,CAR,Washington Football Team,Carolina Panthers,27,21,0,Bank of America Stadium
+2021,11,REG,2021-11-21,Sun,13:00,BAL,CHI,Baltimore Ravens,Chicago Bears,16,13,0,Soldier Field
+2021,11,REG,2021-11-21,Sun,13:00,DET,CLE,Detroit Lions,Cleveland Browns,10,13,0,FirstEnergy Stadium
+2021,11,REG,2021-11-21,Sun,13:00,SF,JAX,San Francisco 49ers,Jacksonville Jaguars,30,10,0,TIAA Bank Stadium
+2021,11,REG,2021-11-21,Sun,13:00,GB,MIN,Green Bay Packers,Minnesota Vikings,31,34,0,U.S. Bank Stadium
+2021,11,REG,2021-11-21,Sun,13:00,MIA,NYJ,Miami Dolphins,New York Jets,24,17,0,MetLife Stadium
+2021,11,REG,2021-11-21,Sun,13:00,NO,PHI,New Orleans Saints,Philadelphia Eagles,29,40,0,Lincoln Financial Field
+2021,11,REG,2021-11-21,Sun,13:00,HOU,TEN,Houston Texans,Tennessee Titans,22,13,0,Nissan Stadium
+2021,11,REG,2021-11-21,Sun,16:05,CIN,OAK,Cincinnati Bengals,Las Vegas Raiders,32,13,0,Allegiant Stadium
+2021,11,REG,2021-11-21,Sun,16:25,DAL,KC,Dallas Cowboys,Kansas City Chiefs,9,19,0,GEHA Field at Arrowhead Stadium
+2021,11,REG,2021-11-21,Sun,16:25,ARI,SEA,Arizona Cardinals,Seattle Seahawks,23,13,0,Lumen Field
+2021,11,REG,2021-11-21,Sun,20:20,PIT,SD,Pittsburgh Steelers,Los Angeles Chargers,37,41,0,SoFi Stadium
+2021,11,REG,2021-11-22,Mon,20:15,NYG,TB,New York Giants,Tampa Bay Buccaneers,10,30,0,Raymond James Stadium
+2021,12,REG,2021-11-25,Thu,12:30,CHI,DET,Chicago Bears,Detroit Lions,16,14,0,Ford Field
+2021,12,REG,2021-11-25,Thu,16:30,OAK,DAL,Las Vegas Raiders,Dallas Cowboys,36,33,0,AT&T Stadium
+2021,12,REG,2021-11-25,Thu,20:20,BUF,NO,Buffalo Bills,New Orleans Saints,31,6,0,Mercedes-Benz Superdome
+2021,12,REG,2021-11-28,Sun,13:00,PIT,CIN,Pittsburgh Steelers,Cincinnati Bengals,10,41,0,Paul Brown Stadium
+2021,12,REG,2021-11-28,Sun,13:00,NYJ,HOU,New York Jets,Houston Texans,21,14,0,NRG Stadium
+2021,12,REG,2021-11-28,Sun,13:00,TB,IND,Tampa Bay Buccaneers,Indianapolis Colts,38,31,0,Lucas Oil Stadium
+2021,12,REG,2021-11-28,Sun,13:00,ATL,JAX,Atlanta Falcons,Jacksonville Jaguars,21,14,0,TIAA Bank Stadium
+2021,12,REG,2021-11-28,Sun,13:00,CAR,MIA,Carolina Panthers,Miami Dolphins,10,33,0,Hard Rock Stadium
+2021,12,REG,2021-11-28,Sun,13:00,TEN,NE,Tennessee Titans,New England Patriots,13,36,0,Gillette Stadium
+2021,12,REG,2021-11-28,Sun,13:00,PHI,NYG,Philadelphia Eagles,New York Giants,7,13,0,MetLife Stadium
+2021,12,REG,2021-11-28,Sun,16:05,SD,DEN,Los Angeles Chargers,Denver Broncos,13,28,0,Empower Field at Mile High
+2021,12,REG,2021-11-28,Sun,16:25,STL,GB,Los Angeles Rams,Green Bay Packers,28,36,0,Lambeau Field
+2021,12,REG,2021-11-28,Sun,16:25,MIN,SF,Minnesota Vikings,San Francisco 49ers,26,34,0,Levi's Stadium
+2021,12,REG,2021-11-28,Sun,20:20,CLE,BAL,Cleveland Browns,Baltimore Ravens,10,16,0,M&T Bank Stadium
+2021,12,REG,2021-11-29,Mon,20:15,SEA,WAS,Seattle Seahawks,Washington Football Team,15,17,0,FedExField
+2021,13,REG,2021-12-02,Thu,20:20,DAL,NO,Dallas Cowboys,New Orleans Saints,27,17,0,Mercedes-Benz Superdome
+2021,13,REG,2021-12-05,Sun,13:00,TB,ATL,Tampa Bay Buccaneers,Atlanta Falcons,30,17,0,Mercedes-Benz Stadium
+2021,13,REG,2021-12-05,Sun,13:00,ARI,CHI,Arizona Cardinals,Chicago Bears,33,22,0,Soldier Field
+2021,13,REG,2021-12-05,Sun,13:00,SD,CIN,Los Angeles Chargers,Cincinnati Bengals,41,22,0,Paul Brown Stadium
+2021,13,REG,2021-12-05,Sun,13:00,MIN,DET,Minnesota Vikings,Detroit Lions,27,29,0,Ford Field
+2021,13,REG,2021-12-05,Sun,13:00,IND,HOU,Indianapolis Colts,Houston Texans,31,0,0,NRG Stadium
+2021,13,REG,2021-12-05,Sun,13:00,NYG,MIA,New York Giants,Miami Dolphins,9,20,0,Hard Rock Stadium
+2021,13,REG,2021-12-05,Sun,13:00,PHI,NYJ,Philadelphia Eagles,New York Jets,33,18,0,MetLife Stadium
+2021,13,REG,2021-12-05,Sun,16:05,JAX,STL,Jacksonville Jaguars,Los Angeles Rams,7,37,0,SoFi Stadium
+2021,13,REG,2021-12-05,Sun,16:05,WAS,OAK,Washington Football Team,Las Vegas Raiders,17,15,0,Allegiant Stadium
+2021,13,REG,2021-12-05,Sun,16:25,BAL,PIT,Baltimore Ravens,Pittsburgh Steelers,19,20,0,Heinz Field
+2021,13,REG,2021-12-05,Sun,16:25,SF,SEA,San Francisco 49ers,Seattle Seahawks,23,30,0,Lumen Field
+2021,13,REG,2021-12-05,Sun,20:20,DEN,KC,Denver Broncos,Kansas City Chiefs,9,22,0,GEHA Field at Arrowhead Stadium
+2021,13,REG,2021-12-06,Mon,20:15,NE,BUF,New England Patriots,Buffalo Bills,14,10,0,New Era Field
+2021,14,REG,2021-12-09,Thu,20:20,PIT,MIN,Pittsburgh Steelers,Minnesota Vikings,28,36,0,U.S. Bank Stadium
+2021,14,REG,2021-12-12,Sun,13:00,ATL,CAR,Atlanta Falcons,Carolina Panthers,29,21,0,Bank of America Stadium
+2021,14,REG,2021-12-12,Sun,13:00,BAL,CLE,Baltimore Ravens,Cleveland Browns,22,24,0,FirstEnergy Stadium
+2021,14,REG,2021-12-12,Sun,13:00,SEA,HOU,Seattle Seahawks,Houston Texans,33,13,0,NRG Stadium
+2021,14,REG,2021-12-12,Sun,13:00,OAK,KC,Las Vegas Raiders,Kansas City Chiefs,9,48,0,GEHA Field at Arrowhead Stadium
+2021,14,REG,2021-12-12,Sun,13:00,NO,NYJ,New Orleans Saints,New York Jets,30,9,0,MetLife Stadium
+2021,14,REG,2021-12-12,Sun,13:00,JAX,TEN,Jacksonville Jaguars,Tennessee Titans,0,20,0,Nissan Stadium
+2021,14,REG,2021-12-12,Sun,13:00,DAL,WAS,Dallas Cowboys,Washington Football Team,27,20,0,FedExField
+2021,14,REG,2021-12-12,Sun,16:05,DET,DEN,Detroit Lions,Denver Broncos,10,38,0,Empower Field at Mile High
+2021,14,REG,2021-12-12,Sun,16:05,NYG,SD,New York Giants,Los Angeles Chargers,21,37,0,SoFi Stadium
+2021,14,REG,2021-12-12,Sun,16:25,SF,CIN,San Francisco 49ers,Cincinnati Bengals,26,23,0,Paul Brown Stadium
+2021,14,REG,2021-12-12,Sun,16:25,BUF,TB,Buffalo Bills,Tampa Bay Buccaneers,27,33,0,Raymond James Stadium
+2021,14,REG,2021-12-12,Sun,20:20,CHI,GB,Chicago Bears,Green Bay Packers,30,45,0,Lambeau Field
+2021,14,REG,2021-12-13,Mon,20:15,STL,ARI,Los Angeles Rams,Arizona Cardinals,30,23,0,State Farm Stadium
+2021,15,REG,2021-12-16,Thu,20:20,KC,SD,Kansas City Chiefs,Los Angeles Chargers,34,28,0,SoFi Stadium
+2021,15,REG,2021-12-18,Sat,20:20,NE,IND,New England Patriots,Indianapolis Colts,17,27,0,Lucas Oil Stadium
+2021,15,REG,2021-12-19,Sun,13:00,CAR,BUF,Carolina Panthers,Buffalo Bills,14,31,0,New Era Field
+2021,15,REG,2021-12-19,Sun,13:00,ARI,DET,Arizona Cardinals,Detroit Lions,12,30,0,Ford Field
+2021,15,REG,2021-12-19,Sun,13:00,HOU,JAX,Houston Texans,Jacksonville Jaguars,30,16,0,TIAA Bank Stadium
+2021,15,REG,2021-12-19,Sun,13:00,NYJ,MIA,New York Jets,Miami Dolphins,24,31,0,Hard Rock Stadium
+2021,15,REG,2021-12-19,Sun,13:00,DAL,NYG,Dallas Cowboys,New York Giants,21,6,0,MetLife Stadium
+2021,15,REG,2021-12-19,Sun,13:00,TEN,PIT,Tennessee Titans,Pittsburgh Steelers,13,19,0,Heinz Field
+2021,15,REG,2021-12-19,Sun,16:05,CIN,DEN,Cincinnati Bengals,Denver Broncos,15,10,0,Empower Field at Mile High
+2021,15,REG,2021-12-19,Sun,16:05,ATL,SF,Atlanta Falcons,San Francisco 49ers,13,31,0,Levi's Stadium
+2021,15,REG,2021-12-19,Sun,16:25,GB,BAL,Green Bay Packers,Baltimore Ravens,31,30,0,M&T Bank Stadium
+2021,15,REG,2021-12-19,Sun,20:20,NO,TB,New Orleans Saints,Tampa Bay Buccaneers,9,0,0,Raymond James Stadium
+2021,15,REG,2021-12-20,Mon,17:00,OAK,CLE,Las Vegas Raiders,Cleveland Browns,16,14,0,FirstEnergy Stadium
+2021,15,REG,2021-12-20,Mon,20:15,MIN,CHI,Minnesota Vikings,Chicago Bears,17,9,0,Soldier Field
+2021,15,REG,2021-12-21,Tue,19:00,SEA,STL,Seattle Seahawks,Los Angeles Rams,10,20,0,SoFi Stadium
+2021,15,REG,2021-12-21,Tue,19:00,WAS,PHI,Washington Football Team,Philadelphia Eagles,17,27,0,Lincoln Financial Field
+2021,16,REG,2021-12-23,Thu,20:20,SF,TEN,San Francisco 49ers,Tennessee Titans,17,20,0,Nissan Stadium
+2021,16,REG,2021-12-25,Sat,16:30,CLE,GB,Cleveland Browns,Green Bay Packers,22,24,0,Lambeau Field
+2021,16,REG,2021-12-25,Sat,20:15,IND,ARI,Indianapolis Colts,Arizona Cardinals,22,16,0,State Farm Stadium
+2021,16,REG,2021-12-26,Sun,13:00,DET,ATL,Detroit Lions,Atlanta Falcons,16,20,0,Mercedes-Benz Stadium
+2021,16,REG,2021-12-26,Sun,13:00,TB,CAR,Tampa Bay Buccaneers,Carolina Panthers,32,6,0,Bank of America Stadium
+2021,16,REG,2021-12-26,Sun,13:00,BAL,CIN,Baltimore Ravens,Cincinnati Bengals,21,41,0,Paul Brown Stadium
+2021,16,REG,2021-12-26,Sun,13:00,SD,HOU,Los Angeles Chargers,Houston Texans,29,41,0,NRG Stadium
+2021,16,REG,2021-12-26,Sun,13:00,STL,MIN,Los Angeles Rams,Minnesota Vikings,30,23,0,U.S. Bank Stadium
+2021,16,REG,2021-12-26,Sun,13:00,BUF,NE,Buffalo Bills,New England Patriots,33,21,0,Gillette Stadium
+2021,16,REG,2021-12-26,Sun,13:00,JAX,NYJ,Jacksonville Jaguars,New York Jets,21,26,0,MetLife Stadium
+2021,16,REG,2021-12-26,Sun,13:00,NYG,PHI,New York Giants,Philadelphia Eagles,10,34,0,Lincoln Financial Field
+2021,16,REG,2021-12-26,Sun,16:05,CHI,SEA,Chicago Bears,Seattle Seahawks,25,24,0,Lumen Field
+2021,16,REG,2021-12-26,Sun,16:25,PIT,KC,Pittsburgh Steelers,Kansas City Chiefs,10,36,0,GEHA Field at Arrowhead Stadium
+2021,16,REG,2021-12-26,Sun,16:25,DEN,OAK,Denver Broncos,Las Vegas Raiders,13,17,0,Allegiant Stadium
+2021,16,REG,2021-12-26,Sun,20:20,WAS,DAL,Washington Football Team,Dallas Cowboys,14,56,0,AT&T Stadium
+2021,16,REG,2021-12-27,Mon,20:15,MIA,NO,Miami Dolphins,New Orleans Saints,20,3,0,Mercedes-Benz Superdome
+2021,17,REG,2022-01-02,Sun,13:00,STL,BAL,Los Angeles Rams,Baltimore Ravens,20,19,0,M&T Bank Stadium
+2021,17,REG,2022-01-02,Sun,13:00,ATL,BUF,Atlanta Falcons,Buffalo Bills,15,29,0,New Era Field
+2021,17,REG,2022-01-02,Sun,13:00,NYG,CHI,New York Giants,Chicago Bears,3,29,0,Soldier Field
+2021,17,REG,2022-01-02,Sun,13:00,KC,CIN,Kansas City Chiefs,Cincinnati Bengals,31,34,0,Paul Brown Stadium
+2021,17,REG,2022-01-02,Sun,13:00,OAK,IND,Las Vegas Raiders,Indianapolis Colts,23,20,0,Lucas Oil Stadium
+2021,17,REG,2022-01-02,Sun,13:00,JAX,NE,Jacksonville Jaguars,New England Patriots,10,50,0,Gillette Stadium
+2021,17,REG,2022-01-02,Sun,13:00,TB,NYJ,Tampa Bay Buccaneers,New York Jets,28,24,0,MetLife Stadium
+2021,17,REG,2022-01-02,Sun,13:00,MIA,TEN,Miami Dolphins,Tennessee Titans,3,34,0,Nissan Stadium
+2021,17,REG,2022-01-02,Sun,13:00,PHI,WAS,Philadelphia Eagles,Washington Football Team,20,16,0,FedExField
+2021,17,REG,2022-01-02,Sun,16:05,DEN,SD,Denver Broncos,Los Angeles Chargers,13,34,0,SoFi Stadium
+2021,17,REG,2022-01-02,Sun,16:05,HOU,SF,Houston Texans,San Francisco 49ers,7,23,0,Levi's Stadium
+2021,17,REG,2022-01-02,Sun,16:25,ARI,DAL,Arizona Cardinals,Dallas Cowboys,25,22,0,AT&T Stadium
+2021,17,REG,2022-01-02,Sun,16:25,CAR,NO,Carolina Panthers,New Orleans Saints,10,18,0,Mercedes-Benz Superdome
+2021,17,REG,2022-01-02,Sun,16:25,DET,SEA,Detroit Lions,Seattle Seahawks,29,51,0,Lumen Field
+2021,17,REG,2022-01-02,Sun,20:20,MIN,GB,Minnesota Vikings,Green Bay Packers,10,37,0,Lambeau Field
+2021,17,REG,2022-01-03,Mon,20:15,CLE,PIT,Cleveland Browns,Pittsburgh Steelers,14,26,0,Heinz Field
+2021,18,REG,2022-01-08,Sat,16:30,KC,DEN,Kansas City Chiefs,Denver Broncos,28,24,0,Empower Field at Mile High
+2021,18,REG,2022-01-08,Sat,20:15,DAL,PHI,Dallas Cowboys,Philadelphia Eagles,51,26,0,Lincoln Financial Field
+2021,18,REG,2022-01-09,Sun,13:00,PIT,BAL,Pittsburgh Steelers,Baltimore Ravens,16,13,0,M&T Bank Stadium
+2021,18,REG,2022-01-09,Sun,13:00,CIN,CLE,Cincinnati Bengals,Cleveland Browns,16,21,0,FirstEnergy Stadium
+2021,18,REG,2022-01-09,Sun,13:00,GB,DET,Green Bay Packers,Detroit Lions,30,37,0,Ford Field
+2021,18,REG,2022-01-09,Sun,13:00,TEN,HOU,Tennessee Titans,Houston Texans,28,25,0,NRG Stadium
+2021,18,REG,2022-01-09,Sun,13:00,IND,JAX,Indianapolis Colts,Jacksonville Jaguars,11,26,0,TIAA Bank Stadium
+2021,18,REG,2022-01-09,Sun,13:00,CHI,MIN,Chicago Bears,Minnesota Vikings,17,31,0,U.S. Bank Stadium
+2021,18,REG,2022-01-09,Sun,13:00,WAS,NYG,Washington Football Team,New York Giants,22,7,0,MetLife Stadium
+2021,18,REG,2022-01-09,Sun,16:25,SEA,ARI,Seattle Seahawks,Arizona Cardinals,38,30,0,State Farm Stadium
+2021,18,REG,2022-01-09,Sun,16:25,NO,ATL,New Orleans Saints,Atlanta Falcons,30,20,0,Mercedes-Benz Stadium
+2021,18,REG,2022-01-09,Sun,16:25,NYJ,BUF,New York Jets,Buffalo Bills,10,27,0,New Era Field
+2021,18,REG,2022-01-09,Sun,16:25,SF,STL,San Francisco 49ers,Los Angeles Rams,27,24,0,SoFi Stadium
+2021,18,REG,2022-01-09,Sun,16:25,NE,MIA,New England Patriots,Miami Dolphins,24,33,0,Hard Rock Stadium
+2021,18,REG,2022-01-09,Sun,16:25,CAR,TB,Carolina Panthers,Tampa Bay Buccaneers,17,41,0,Raymond James Stadium
+2021,18,REG,2022-01-09,Sun,20:20,SD,OAK,Los Angeles Chargers,Las Vegas Raiders,32,35,0,Allegiant Stadium
+2021,19,WC,2022-01-15,Sat,16:30,OAK,CIN,Las Vegas Raiders,Cincinnati Bengals,19,26,0,Paul Brown Stadium
+2021,19,WC,2022-01-15,Sat,20:15,NE,BUF,New England Patriots,Buffalo Bills,17,47,0,New Era Field
+2021,19,WC,2022-01-16,Sun,13:00,PHI,TB,Philadelphia Eagles,Tampa Bay Buccaneers,15,31,0,Raymond James Stadium
+2021,19,WC,2022-01-16,Sun,16:30,SF,DAL,San Francisco 49ers,Dallas Cowboys,23,17,0,AT&T Stadium
+2021,19,WC,2022-01-16,Sun,20:15,PIT,KC,Pittsburgh Steelers,Kansas City Chiefs,21,42,0,GEHA Field at Arrowhead Stadium
+2021,19,WC,2022-01-17,Mon,20:15,ARI,STL,Arizona Cardinals,Los Angeles Rams,11,34,0,SoFi Stadium
+2021,20,DIV,2022-01-22,Sat,16:30,CIN,TEN,Cincinnati Bengals,Tennessee Titans,19,16,0,Nissan Stadium
+2021,20,DIV,2022-01-22,Sat,20:15,SF,GB,San Francisco 49ers,Green Bay Packers,13,10,0,Lambeau Field
+2021,20,DIV,2022-01-23,Sun,15:00,STL,TB,Los Angeles Rams,Tampa Bay Buccaneers,30,27,0,Raymond James Stadium
+2021,20,DIV,2022-01-23,Sun,18:30,BUF,KC,Buffalo Bills,Kansas City Chiefs,36,42,0,GEHA Field at Arrowhead Stadium
+2021,21,CON,2022-01-30,Sun,15:00,CIN,KC,Cincinnati Bengals,Kansas City Chiefs,27,24,0,GEHA Field at Arrowhead Stadium
+2021,21,CON,2022-01-30,Sun,18:30,SF,STL,San Francisco 49ers,Los Angeles Rams,17,20,0,SoFi Stadium
+2021,22,SB,2022-02-13,Sun,18:30,STL,CIN,Los Angeles Rams,Cincinnati Bengals,23,20,1,SoFi Stadium

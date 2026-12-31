@@ -2,3 +2,16 @@ __pycache__/
 *.ROS
 *.FXG
 *.pyc
+
+# game files stay on your own PC
+*.xex
+*.iso
+0A
+0B
+1A
+1B
+*.apfeqp
+*.apfstr
+*.exe
+*.dll
+*.mp3

@@ -21,7 +21,7 @@ import apf_franchise_v3 as B
 import season_reader_v1 as SR
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SAVE_DIR = os.path.join(B.HOME, 'Documents', 'apf2k8', 'B13EBABEBABEBABE', '54540807', '00000001')
+SAVE_DIR = os.path.join(B.SAVES, 'B13EBABEBABEBABE', '54540807', '00000001')
 POOL0, POOL1 = 0x1F4798, 0x230300            # the roster's string pool (names, bios, team text)
 CATALOG, NCAT = 0x1ECAB8, 204                # team nickname catalog (Season mode looks names up here)
 STAD0, NSTAD = 0xB7C1C, 31
@@ -116,11 +116,40 @@ class Franchise4(B.Franchise):
         files = glob.glob(os.path.join(SAVE_DIR, 'Season*.FXG', 'Season*.FXG'))
         return max(files, key=os.path.getmtime) if files else None
 
+    def full_season(self, path):
+        """The 32-team season (18 weeks and 17 games since 2021, 17 weeks and 16 games before; then four playoff rounds) is written beside the save by the game:
+        bin/seasons/<save>.txt. Returns (year, results, champion) or None when there is no such file."""
+        f = os.path.join(os.path.dirname(B.SAVES), 'seasons', os.path.basename(path) + '.txt')
+        if not os.path.exists(f): return None
+        L = open(f, encoding='utf-8', errors='replace').read().split('\n')
+        if not L[0].startswith('APF-SEASON'): return None
+        year = int(next(x for x in L if x.startswith('year ')).split()[1])
+        nick = {n.split()[-1].lower(): t for t, n in B.TEAM_NAME.items()}
+        slot = {}
+        for x in L:
+            if x.startswith('slot '): _, _, s, n = x.split(' ', 3); slot[int(s)] = nick[n.split()[-1].lower()]
+        i = next(k for k, x in enumerate(L) if x.startswith('records ')); n = int(L[i].split()[1])
+        out, left, champ = {}, 0, None
+        old = n < 280      # seasons saved before the 18th week was added: 17 weeks, playoffs right after
+        for x in L[i + 1:i + 1 + n]:
+            b = bytes.fromhex(x); h, a, wk = int.from_bytes(b[2:4], 'big'), int.from_bytes(b[4:6], 'big'), b[20]
+            if h == 0xFFFF or a == 0xFFFF or b[0] != 3: left += 1; continue
+            hs, as_ = sum(b[6:11]), sum(b[11:16]); w = wk if wk < 17 or not old else wk + 1
+            out[f'{w}:{slot[h]}:{slot[a]}'] = [hs, as_]
+            if w == 21: champ = slot[h] if hs > as_ else slot[a]
+        if not champ or left: raise ValueError(f'That season is not finished yet: {left} games are left. Play or simulate them all, the playoffs too, then save.')
+        return year, out, champ
+
     def import_game_season(self, path=None):
         st = self.state
         path = path or self.newest_season_file()
         if not path: raise ValueError('No Season save found. Play a Season in the game and save it first.')
-        games = SR.games(path); rows = SR.read(path)
+        old = st.get('game_season') or {}
+        if old.get('file') == path and old.get('saved') == os.path.getmtime(path):
+            raise ValueError('That season is already in. Play or simulate a new Season in the game, save it, then import again.')
+        full = self.full_season(path); rows = SR.read(path)
+        if full: return self.take_season(path, rows, *full)
+        games = SR.games(path)
         if len([g for g in games if not g['playoff']]) < 192:
             raise ValueError('That season is not finished yet: sim/play the whole regular season and the playoffs, then save.')
         champ_game = next((g for g in games if g['n'] == 198), None)
@@ -135,8 +164,12 @@ class Franchise4(B.Franchise):
             h, a = slot_team[g['home']], slot_team[g['away']]
             w = g['n'] // 12 if not g['playoff'] else (18 if g['n'] < 196 else 19 if g['n'] < 198 else 20)
             results[f'{w}:{h}:{a}'] = [g['hs'], g['as_']]
-        st['results'] = results
         champ = slot_team[champ_game['home']] if champ_game['hs'] > champ_game['as_'] else slot_team[champ_game['away']]
+        return self.take_season(path, rows, season, results, champ)
+
+    def take_season(self, path, rows, year, results, champ):
+        st = self.state; me = st['team']; season = st['season']; games = results
+        st['results'] = results
         # real player stats -> this season's stats bucket
         bucket = st.setdefault('stats', {})[str(season)] = {'regular': {}, 'team': {}, 'source': 'game'}
         for r in rows:
@@ -144,7 +177,7 @@ class Franchise4(B.Franchise):
             bucket['regular'][k] = {x: v for x, v in r.items() if x not in ('id', 'team')}
             bucket['team'][k] = r['team']
         st['phase'] = 'offseason'; st['champion'] = champ; st['week'] = 21
-        st['game_season'] = dict(file=path, imported=str(datetime.datetime.now()), games=len(games))
+        st['game_season'] = dict(file=path, imported=str(datetime.datetime.now()), games=len(games), saved=os.path.getmtime(path))
         aw = self.season_awards()
         st['history'].append(dict(season=season, champion=champ, my_record=self.record(me), awards=aw, source='game'))
         st['log'].append(f"{season}: season imported from the game. Champion: {B.TEAM_NAME[champ]}." +
