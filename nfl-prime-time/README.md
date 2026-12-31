@@ -13,7 +13,7 @@ A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC, built on top of a f
 - Season fixes: simulating a week no longer closes the game, Play Game opens the right matchup, season games are played in the real stadium
 - Its own main menu, pause menu, play-call screen, title screen and launcher
 - Madden-style controls: turbo, juke, truck, step back
-- Towels, weather choice (clear, rain, snow), standing grass, 60 fps replays
+- White towels (plain cloth here), weather choice (clear, rain, snow), standing grass, 60 fps replays
 - Optional ray tracing (DXR 1.1): shadows, bounced light, helmet reflections. Off by default
 - Its own gameplay sliders and 300 player hair styles
 - Franchise office (`../franchise`): contracts, free agency, draft, create-a-player, historical years
@@ -53,7 +53,7 @@ A 2026 NFL mod for **All-Pro Football 2K8** on a Windows PC, built on top of a f
 
 - **All-Pro Football 2K8 files**, the built game `.exe`, rosters (`.ROS`) and saves: these are the game or are made from it.
 - **The base mod**: it belongs to its author.
-- **Uniforms, helmets, stadiums, field and snow pictures** made from Madden or 2K files. The scripts that make them from your own games are in `files/tools`; they were written for one PC, so expect to edit paths.
+- **Team uniforms, helmets, the 29 Madden 17 stadiums, field and snow pictures**: made from Madden or 2K files. The scripts that make them from your own games are in `files/tools`; they were written for one PC, so expect to edit paths.
 - **Player face photos and music**: they belong to other people. Put your own MP3s in the `music` folder.
 
 Without those, the game uses the base mod's own looks and roster.

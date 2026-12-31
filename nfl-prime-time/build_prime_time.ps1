@@ -19,6 +19,9 @@ if (-not $LauncherOnly) {
   $failed = $LASTEXITCODE
   if (Test-Path $built) { Move-Item -Force $built $game }
   if ($failed) { throw 'The game did not build. See build.log.' }
+  # Standing grass is part of the mod: on unless it was already chosen. To turn it off: npt_grass = 0 in bin\video.toml.
+  $video = Join-Path $bin 'video.toml'
+  if (-not (Select-String -Path $video -Pattern '^npt_grass' -Quiet -ErrorAction SilentlyContinue)) { [IO.File]::AppendAllText($video, "`nnpt_grass = 1`n") }
 }
 $l = Join-Path $root 'launcher'; $f = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319"
 $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
